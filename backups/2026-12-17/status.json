@@ -6,7 +6,7 @@
       "model_signature": "b7aa76d478b36eaf",
       "area_sq_mi": 8.887,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -24543,7 +24543,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -24577,7 +24577,7 @@
       "cumulative_refill_evidence": {
         "event_count": 57,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -24612,7 +24612,7 @@
       "model_signature": "c04a664aa7ede4bb",
       "area_sq_mi": 1.399,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -30433,7 +30433,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-24T00:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -30467,7 +30467,7 @@
       "cumulative_refill_evidence": {
         "event_count": 49,
         "period_start_utc": "2026-07-17T01:10:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -30502,7 +30502,7 @@
       "model_signature": "08299c603300e4b8",
       "area_sq_mi": 262.582,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": 18.5,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -854873,7 +854873,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-18T13:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -854907,13 +854907,13 @@
       "cumulative_refill_evidence": {
         "event_count": 140,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 104683,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 104677,
         "ratio": 0.4,
         "percent": 40,
         "overflow_ft3": 5873374,
-        "modeled_loss_ft3": 355547,
-        "loss_since_latest_event_ft3": 3236,
+        "modeled_loss_ft3": 355552,
+        "loss_since_latest_event_ft3": 3241,
         "milestones_utc": {
           "25": "2026-07-22T05:15:00Z",
           "50": "2026-07-22T05:15:00Z",
@@ -854942,7 +854942,7 @@
       "model_signature": "cc1087494960237e",
       "area_sq_mi": 3.89,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -878224,7 +878224,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-29T20:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -878258,13 +878258,13 @@
       "cumulative_refill_evidence": {
         "event_count": 81,
         "period_start_utc": "2026-07-16T06:00:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 10183,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 10177,
         "ratio": 0.04,
         "percent": 4,
         "overflow_ft3": 2222758,
-        "modeled_loss_ft3": 369183,
-        "loss_since_latest_event_ft3": 73634,
+        "modeled_loss_ft3": 369189,
+        "loss_since_latest_event_ft3": 73640,
         "milestones_utc": {
           "25": "2026-07-17T01:20:00Z",
           "50": "2026-07-22T05:55:00Z",
@@ -878293,7 +878293,7 @@
       "model_signature": "6dec4bd06db4841f",
       "area_sq_mi": 0.365,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -882776,7 +882776,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-23T01:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -882810,13 +882810,13 @@
       "cumulative_refill_evidence": {
         "event_count": 39,
         "period_start_utc": "2026-07-17T01:20:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 371,
         "ratio": 0.02,
         "percent": 2,
         "overflow_ft3": 19147,
         "modeled_loss_ft3": 29212,
-        "loss_since_latest_event_ft3": 9630,
+        "loss_since_latest_event_ft3": 9631,
         "milestones_utc": {
           "25": "2026-07-20T06:30:00Z",
           "50": "2026-07-20T06:30:00Z",
@@ -882845,7 +882845,7 @@
       "model_signature": "31ead494ddc1c3ba",
       "area_sq_mi": 77.36,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1022151,7 +1022151,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-31T01:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1022185,13 +1022185,13 @@
       "cumulative_refill_evidence": {
         "event_count": 98,
         "period_start_utc": "2026-07-16T11:25:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 18467,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 18461,
         "ratio": 0.07,
         "percent": 7,
         "overflow_ft3": 7484822,
-        "modeled_loss_ft3": 365993,
-        "loss_since_latest_event_ft3": 12170,
+        "modeled_loss_ft3": 365999,
+        "loss_since_latest_event_ft3": 12176,
         "milestones_utc": {
           "25": "2026-07-20T02:05:00Z",
           "50": "2026-07-20T02:05:00Z",
@@ -1022220,7 +1022220,7 @@
       "model_signature": "34afd8ea1effb390",
       "area_sq_mi": 1.786,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1066472,7 +1066472,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-07-22T04:30:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1066506,7 +1066506,7 @@
       "cumulative_refill_evidence": {
         "event_count": 121,
         "period_start_utc": "2026-07-16T20:40:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1066541,7 +1066541,7 @@
       "model_signature": "2a3cf369373e1a51",
       "area_sq_mi": 1.488,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1074364,7 +1074364,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1074398,7 +1074398,7 @@
       "cumulative_refill_evidence": {
         "event_count": 44,
         "period_start_utc": "2026-07-16T05:40:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1074430,7 +1074430,7 @@
       "model_signature": "236e1696ea8f87fa",
       "area_sq_mi": 0.188,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1082962,7 +1082962,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-19T06:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1082996,7 +1082996,7 @@
       "cumulative_refill_evidence": {
         "event_count": 36,
         "period_start_utc": "2026-07-16T05:35:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 843,
         "ratio": 0.22,
         "percent": 22,
@@ -1083031,7 +1083031,7 @@
       "model_signature": "0fa08cdfd258847d",
       "area_sq_mi": 1.117,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1089461,7 +1089461,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-19T07:05:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1089495,7 +1089495,7 @@
       "cumulative_refill_evidence": {
         "event_count": 42,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 1533,
         "ratio": 0.22,
         "percent": 22,
@@ -1089530,7 +1089530,7 @@
       "model_signature": "a9291232a94d24e3",
       "area_sq_mi": 6.265,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1143199,7 +1143199,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-10-22T10:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1143233,13 +1143233,13 @@
       "cumulative_refill_evidence": {
         "event_count": 92,
         "period_start_utc": "2026-07-16T09:20:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 58996,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 58993,
         "ratio": 0.53,
         "percent": 53,
         "overflow_ft3": 73431,
-        "modeled_loss_ft3": 107739,
-        "loss_since_latest_event_ft3": 13898,
+        "modeled_loss_ft3": 107742,
+        "loss_since_latest_event_ft3": 13900,
         "milestones_utc": {
           "25": "2026-08-31T00:00:00Z",
           "50": "2026-08-31T00:00:00Z",
@@ -1143268,7 +1143268,7 @@
       "model_signature": "09a9d5343e966f2b",
       "area_sq_mi": 0.34,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1149182,7 +1149182,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1149216,7 +1149216,7 @@
       "cumulative_refill_evidence": {
         "event_count": 41,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1149248,7 +1149248,7 @@
       "model_signature": "3dfd56e239f93766",
       "area_sq_mi": 3.254,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1159954,7 +1159954,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-30T21:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1159988,13 +1159988,13 @@
       "cumulative_refill_evidence": {
         "event_count": 54,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 11136,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 11135,
         "ratio": 0.21,
         "percent": 21,
         "overflow_ft3": 738247,
-        "modeled_loss_ft3": 71551,
-        "loss_since_latest_event_ft3": 18945,
+        "modeled_loss_ft3": 71553,
+        "loss_since_latest_event_ft3": 18946,
         "milestones_utc": {
           "25": "2026-07-21T09:45:00Z",
           "50": "2026-07-21T09:45:00Z",
@@ -1160023,7 +1160023,7 @@
       "model_signature": "5150cc71d5bedcf0",
       "area_sq_mi": 1.526,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1184860,7 +1184860,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1184894,7 +1184894,7 @@
       "cumulative_refill_evidence": {
         "event_count": 65,
         "period_start_utc": "2026-07-16T08:20:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1184926,7 +1184926,7 @@
       "model_signature": "2554f85b6c6ace3e",
       "area_sq_mi": 0.701,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1219243,7 +1219243,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-31T00:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1219277,7 +1219277,7 @@
       "cumulative_refill_evidence": {
         "event_count": 97,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 1490,
         "ratio": 0.28,
         "percent": 28,
@@ -1219312,7 +1219312,7 @@
       "model_signature": "7e9fef3ebfb69343",
       "area_sq_mi": 0.822,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1229006,7 +1229006,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-29T20:55:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1229040,13 +1229040,13 @@
       "cumulative_refill_evidence": {
         "event_count": 61,
         "period_start_utc": "2026-07-16T05:50:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 4304,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 4301,
         "ratio": 0.04,
         "percent": 4,
         "overflow_ft3": 298855,
-        "modeled_loss_ft3": 115636,
-        "loss_since_latest_event_ft3": 31214,
+        "modeled_loss_ft3": 115639,
+        "loss_since_latest_event_ft3": 31217,
         "milestones_utc": {
           "25": "2026-08-29T20:55:00Z",
           "50": "2026-08-29T20:55:00Z",
@@ -1229075,7 +1229075,7 @@
       "model_signature": "827264741cdd7f64",
       "area_sq_mi": 7.028,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1259397,7 +1259397,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-22T15:35:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1259431,13 +1259431,13 @@
       "cumulative_refill_evidence": {
         "event_count": 87,
         "period_start_utc": "2026-07-16T05:55:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 38630,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 38626,
         "ratio": 0.25,
         "percent": 25,
         "overflow_ft3": 6538340,
-        "modeled_loss_ft3": 215352,
-        "loss_since_latest_event_ft3": 42949,
+        "modeled_loss_ft3": 215355,
+        "loss_since_latest_event_ft3": 42952,
         "milestones_utc": {
           "25": "2026-07-17T01:25:00Z",
           "50": "2026-07-17T01:25:00Z",
@@ -1259466,7 +1259466,7 @@
       "model_signature": "f7d44ec246ce90d4",
       "area_sq_mi": 3.581,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1272885,7 +1272885,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-31T01:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1272919,13 +1272919,13 @@
       "cumulative_refill_evidence": {
         "event_count": 55,
         "period_start_utc": "2026-07-17T03:00:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 20452,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 20451,
         "ratio": 0.24,
         "percent": 24,
         "overflow_ft3": 2688572,
-        "modeled_loss_ft3": 114479,
-        "loss_since_latest_event_ft3": 30302,
+        "modeled_loss_ft3": 114481,
+        "loss_since_latest_event_ft3": 30304,
         "milestones_utc": {
           "25": "2026-07-21T09:15:00Z",
           "50": "2026-07-21T09:15:00Z",
@@ -1272954,7 +1272954,7 @@
       "model_signature": "f05270fe56ed2c43",
       "area_sq_mi": 0.581,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1290546,7 +1290546,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-22T18:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1290580,12 +1290580,12 @@
       "cumulative_refill_evidence": {
         "event_count": 88,
         "period_start_utc": "2026-07-16T10:55:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 6075,
         "ratio": 0.31,
         "percent": 31,
         "overflow_ft3": 1320540,
-        "modeled_loss_ft3": 25607,
+        "modeled_loss_ft3": 25608,
         "loss_since_latest_event_ft3": 5453,
         "milestones_utc": {
           "25": "2026-07-25T19:40:00Z",
@@ -1290615,7 +1290615,7 @@
       "model_signature": "706e99825657d6f8",
       "area_sq_mi": 0.477,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1297121,7 +1297121,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-09-19T06:40:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1297155,12 +1297155,12 @@
       "cumulative_refill_evidence": {
         "event_count": 37,
         "period_start_utc": "2026-07-16T06:20:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "balance_ft3": 6718,
         "ratio": 0.38,
         "percent": 38,
         "overflow_ft3": 231800,
-        "modeled_loss_ft3": 17869,
+        "modeled_loss_ft3": 17870,
         "loss_since_latest_event_ft3": 6296,
         "milestones_utc": {
           "25": "2026-08-30T22:35:00Z",
@@ -1297190,7 +1297190,7 @@
       "model_signature": "cd534ffbb9ac6c88",
       "area_sq_mi": 4.446,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1386127,7 +1386127,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-11-17T18:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1386161,12 +1386161,12 @@
       "cumulative_refill_evidence": {
         "event_count": 143,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 22873,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 22872,
         "ratio": 0.82,
         "percent": 82,
         "overflow_ft3": 19122528,
-        "modeled_loss_ft3": 39351,
+        "modeled_loss_ft3": 39352,
         "loss_since_latest_event_ft3": 405,
         "milestones_utc": {
           "25": "2026-07-17T03:45:00Z",
@@ -1386196,7 +1386196,7 @@
       "model_signature": "c5774006d8524ec9",
       "area_sq_mi": 1.359,
       "latest_analysis": {
-        "frame_utc": "2026-12-17T02:50:00Z",
+        "frame_utc": "2026-12-17T02:55:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1392777,7 +1392777,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-17T02:59:18Z",
+        "through_utc": "2026-12-17T03:03:06Z",
         "last_meaningful_event_utc": "2026-08-30T21:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1392811,13 +1392811,13 @@
       "cumulative_refill_evidence": {
         "event_count": 42,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2026-12-17T02:59:18Z",
-        "balance_ft3": 13174,
+        "through_utc": "2026-12-17T03:03:06Z",
+        "balance_ft3": 13173,
         "ratio": 0.25,
         "percent": 25,
         "overflow_ft3": 842117,
-        "modeled_loss_ft3": 71544,
-        "loss_since_latest_event_ft3": 24741,
+        "modeled_loss_ft3": 71545,
+        "loss_since_latest_event_ft3": 24742,
         "milestones_utc": {
           "25": "2026-07-21T09:30:00Z",
           "50": "2026-07-21T09:30:00Z",
@@ -1392841,7 +1392841,7 @@
       }
     }
   },
-  "earliest_missing_archive_frame_utc": "2026-12-17T00:55:00Z",
+  "earliest_missing_archive_frame_utc": null,
   "frame_ledger": {
     "2026-12-14T02:40:00Z": {
       "confirmed": true,
@@ -1600845,7 +1600845,7 @@
       "frame_utc": "2026-12-16T22:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:55Z",
+      "processed_utc": "2026-12-17T03:02:10Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1601096,7 +1601096,7 @@
       "frame_utc": "2026-12-16T23:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:55Z",
+      "processed_utc": "2026-12-17T03:02:11Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1601347,7 +1601347,7 @@
       "frame_utc": "2026-12-16T23:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:56Z",
+      "processed_utc": "2026-12-17T03:02:12Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1601598,7 +1601598,7 @@
       "frame_utc": "2026-12-16T23:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:56Z",
+      "processed_utc": "2026-12-17T03:02:13Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1601849,7 +1601849,7 @@
       "frame_utc": "2026-12-16T23:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:57Z",
+      "processed_utc": "2026-12-17T03:02:13Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1602100,7 +1602100,7 @@
       "frame_utc": "2026-12-16T23:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:57Z",
+      "processed_utc": "2026-12-17T03:02:14Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1602351,7 +1602351,7 @@
       "frame_utc": "2026-12-16T23:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:58Z",
+      "processed_utc": "2026-12-17T03:02:14Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1602602,7 +1602602,7 @@
       "frame_utc": "2026-12-16T23:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:58Z",
+      "processed_utc": "2026-12-17T03:02:15Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1602853,7 +1602853,7 @@
       "frame_utc": "2026-12-16T23:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:59Z",
+      "processed_utc": "2026-12-17T03:02:16Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1603104,7 +1603104,7 @@
       "frame_utc": "2026-12-16T23:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:55:59Z",
+      "processed_utc": "2026-12-17T03:02:16Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1603355,7 +1603355,7 @@
       "frame_utc": "2026-12-16T23:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:00Z",
+      "processed_utc": "2026-12-17T03:02:16Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1603606,7 +1603606,7 @@
       "frame_utc": "2026-12-16T23:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:00Z",
+      "processed_utc": "2026-12-17T03:02:17Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1603857,7 +1603857,7 @@
       "frame_utc": "2026-12-16T23:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:00Z",
+      "processed_utc": "2026-12-17T03:02:18Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1604108,7 +1604108,7 @@
       "frame_utc": "2026-12-17T00:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:01Z",
+      "processed_utc": "2026-12-17T03:02:18Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1604359,7 +1604359,7 @@
       "frame_utc": "2026-12-17T00:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:02Z",
+      "processed_utc": "2026-12-17T03:02:18Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1604610,7 +1604610,7 @@
       "frame_utc": "2026-12-17T00:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:02Z",
+      "processed_utc": "2026-12-17T03:02:19Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1604861,7 +1604861,7 @@
       "frame_utc": "2026-12-17T00:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:02Z",
+      "processed_utc": "2026-12-17T03:02:20Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1605112,7 +1605112,7 @@
       "frame_utc": "2026-12-17T00:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:03Z",
+      "processed_utc": "2026-12-17T03:02:20Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1605363,7 +1605363,7 @@
       "frame_utc": "2026-12-17T00:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:03Z",
+      "processed_utc": "2026-12-17T03:02:20Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1605614,7 +1605614,7 @@
       "frame_utc": "2026-12-17T00:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:35Z",
+      "processed_utc": "2026-12-17T03:02:21Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1605865,7 +1605865,7 @@
       "frame_utc": "2026-12-17T00:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:35Z",
+      "processed_utc": "2026-12-17T03:02:21Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1606116,7 +1606116,7 @@
       "frame_utc": "2026-12-17T00:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:36Z",
+      "processed_utc": "2026-12-17T03:02:22Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1606367,7 +1606367,7 @@
       "frame_utc": "2026-12-17T00:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:36Z",
+      "processed_utc": "2026-12-17T03:02:22Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1606618,7 +1606618,7 @@
       "frame_utc": "2026-12-17T00:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:56:37Z",
+      "processed_utc": "2026-12-17T03:02:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1606869,7 +1606869,7 @@
       "frame_utc": "2026-12-17T01:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:58:35Z",
+      "processed_utc": "2026-12-17T03:02:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1607120,7 +1607120,7 @@
       "frame_utc": "2026-12-17T01:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:58:35Z",
+      "processed_utc": "2026-12-17T03:02:24Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1607371,7 +1607371,7 @@
       "frame_utc": "2026-12-17T01:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:58:35Z",
+      "processed_utc": "2026-12-17T03:02:24Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1607622,7 +1607622,7 @@
       "frame_utc": "2026-12-17T01:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:58:36Z",
+      "processed_utc": "2026-12-17T03:02:25Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1607873,7 +1607873,7 @@
       "frame_utc": "2026-12-17T01:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:58:36Z",
+      "processed_utc": "2026-12-17T03:02:25Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1608124,7 +1608124,7 @@
       "frame_utc": "2026-12-17T01:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:08Z",
+      "processed_utc": "2026-12-17T03:02:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1608375,7 +1608375,7 @@
       "frame_utc": "2026-12-17T01:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:08Z",
+      "processed_utc": "2026-12-17T03:02:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1608626,7 +1608626,7 @@
       "frame_utc": "2026-12-17T01:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:09Z",
+      "processed_utc": "2026-12-17T03:02:27Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1608877,7 +1608877,7 @@
       "frame_utc": "2026-12-17T01:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:09Z",
+      "processed_utc": "2026-12-17T03:02:27Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1609128,7 +1609128,7 @@
       "frame_utc": "2026-12-17T01:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:10Z",
+      "processed_utc": "2026-12-17T03:02:27Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1609379,7 +1609379,7 @@
       "frame_utc": "2026-12-17T01:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:10Z",
+      "processed_utc": "2026-12-17T03:02:28Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1609791,7 +1609791,7 @@
       "frame_utc": "2026-12-17T01:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:11Z",
+      "processed_utc": "2026-12-17T03:02:28Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1610042,7 +1610042,7 @@
       "frame_utc": "2026-12-17T02:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:11Z",
+      "processed_utc": "2026-12-17T03:02:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1610293,7 +1610293,7 @@
       "frame_utc": "2026-12-17T02:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:12Z",
+      "processed_utc": "2026-12-17T03:02:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1610544,7 +1610544,7 @@
       "frame_utc": "2026-12-17T02:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:12Z",
+      "processed_utc": "2026-12-17T03:02:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1610795,7 +1610795,7 @@
       "frame_utc": "2026-12-17T02:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:13Z",
+      "processed_utc": "2026-12-17T03:02:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1611046,7 +1611046,7 @@
       "frame_utc": "2026-12-17T02:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:13Z",
+      "processed_utc": "2026-12-17T03:02:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1611297,7 +1611297,7 @@
       "frame_utc": "2026-12-17T02:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:14Z",
+      "processed_utc": "2026-12-17T03:02:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1611548,7 +1611548,7 @@
       "frame_utc": "2026-12-17T02:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:14Z",
+      "processed_utc": "2026-12-17T03:02:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1611960,7 +1611960,7 @@
       "frame_utc": "2026-12-17T02:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:15Z",
+      "processed_utc": "2026-12-17T03:02:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1612211,7 +1612211,7 @@
       "frame_utc": "2026-12-17T02:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-17T02:59:15Z",
+      "processed_utc": "2026-12-17T03:02:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1612621,9 +1612621,260 @@
     },
     "2026-12-17T02:45:00Z": {
       "frame_utc": "2026-12-17T02:45:00Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2026-12-17T03:02:32Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {}
+    },
+    "2026-12-17T02:50:00Z": {
+      "frame_utc": "2026-12-17T02:50:00Z",
       "source": "provisional",
       "confirmed": false,
-      "processed_utc": "2026-12-17T02:59:15Z",
+      "processed_utc": "2026-12-17T03:02:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1612870,11 +1613121,262 @@
       },
       "wet_canyons": {}
     },
-    "2026-12-17T02:50:00Z": {
-      "frame_utc": "2026-12-17T02:50:00Z",
+    "2026-12-17T00:55:00Z": {
+      "frame_utc": "2026-12-17T00:55:00Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2026-12-17T03:02:23Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {}
+    },
+    "2026-12-17T02:55:00Z": {
+      "frame_utc": "2026-12-17T02:55:00Z",
       "source": "provisional",
       "confirmed": false,
-      "processed_utc": "2026-12-17T02:59:16Z",
+      "processed_utc": "2026-12-17T03:03:04Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1613123,25 +1613625,20 @@
     }
   },
   "health": {
-    "ok": false,
-    "message": "All expected five-minute radar frames are archive-confirmed through 2026-12-17T00:50:00Z. 1 archive frame is missing. 16 newer live frames are awaiting archive confirmation.; 1 frame retrieval failure queued for retry",
-    "latest_iem_frame_utc": "2026-12-17T02:50:00Z",
+    "ok": true,
+    "message": "All expected five-minute radar frames are archive-confirmed through 2026-12-17T02:45:00Z. 0 archive frames are missing. 16 newer live frames are awaiting archive confirmation.",
+    "latest_iem_frame_utc": "2026-12-17T02:55:00Z",
     "archive_confirmation_delay_minutes": 10,
-    "missing_archive_frame_count": 1,
-    "stale_missing_archive_frame_count": 1,
+    "missing_archive_frame_count": 0,
+    "stale_missing_archive_frame_count": 0,
     "provisional_frame_count": 16,
-    "earliest_missing_archive_frame_utc": "2026-12-17T00:55:00Z",
-    "manual_replay_from_utc": "2026-12-17T00:55:00Z",
-    "frame_ledger_count": 859,
+    "earliest_missing_archive_frame_utc": null,
+    "manual_replay_from_utc": null,
+    "frame_ledger_count": 861,
     "frames_attempted": 49,
-    "frames_processed": 48,
-    "frames_replaced": 48,
-    "current_run_failures": [
-      {
-        "frame_utc": "2026-12-17T00:55:00Z",
-        "error": "Unable to retrieve radar frame 2026-12-17T00:55:00Z: <urlopen error _ssl.c:994: The handshake operation timed out>"
-      }
-    ]
+    "frames_processed": 49,
+    "frames_replaced": 49,
+    "current_run_failures": []
   },
   "health_notification": {
     "last_email_sent_utc": "2026-12-15T23:04:15Z",
@@ -1805555,22 +1806052,18 @@
       "source_commit": "cd0cb928e2fb38ed47017c694fb748f6cdfc2951"
     }
   },
-  "last_checked_utc": "2026-12-17T02:59:16Z",
+  "last_checked_utc": "2026-12-17T03:03:04Z",
   "last_run_trigger": "workflow_dispatch",
   "last_scheduled_run_utc": "2026-12-14T13:55:30Z",
-  "latest_archive_confirmed_frame_utc": "2026-12-17T00:50:00Z",
-  "latest_frame_utc": "2026-12-17T02:50:00Z",
-  "latest_provisional_frame_utc": "2026-12-17T02:50:00Z",
+  "latest_archive_confirmed_frame_utc": "2026-12-17T02:45:00Z",
+  "latest_frame_utc": "2026-12-17T02:55:00Z",
+  "latest_provisional_frame_utc": "2026-12-17T02:55:00Z",
   "ledger_started_utc": "2026-12-14T02:40:00Z",
-  "manual_replay_from_utc": "2026-12-17T00:55:00Z",
-  "missing_archive_frames_utc": [
-    "2026-12-17T00:55:00Z"
-  ],
+  "manual_replay_from_utc": null,
+  "missing_archive_frames_utc": [],
   "monitoring_started_utc": "2026-07-22T22:15:00Z",
   "schema_version": 5,
-  "stale_missing_archive_frames_utc": [
-    "2026-12-17T00:55:00Z"
-  ],
+  "stale_missing_archive_frames_utc": [],
   "state_restoration": {
     "validated": true,
     "source": "/home/runner/work/cca-radar-tracker/cca-radar-tracker/cca-radar-tracker/docs/data/status.json"
