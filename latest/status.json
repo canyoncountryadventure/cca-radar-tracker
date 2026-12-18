@@ -6,7 +6,7 @@
       "model_signature": "b7aa76d478b36eaf",
       "area_sq_mi": 8.887,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -24543,7 +24543,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -24577,7 +24577,7 @@
       "cumulative_refill_evidence": {
         "event_count": 57,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -24612,7 +24612,7 @@
       "model_signature": "c04a664aa7ede4bb",
       "area_sq_mi": 1.399,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -29876,7 +29876,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-24T00:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -29910,7 +29910,7 @@
       "cumulative_refill_evidence": {
         "event_count": 48,
         "period_start_utc": "2026-07-17T01:10:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -29945,7 +29945,7 @@
       "model_signature": "08299c603300e4b8",
       "area_sq_mi": 262.582,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -811909,7 +811909,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-07-22T05:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -811943,7 +811943,7 @@
       "cumulative_refill_evidence": {
         "event_count": 138,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -811978,7 +811978,7 @@
       "model_signature": "cc1087494960237e",
       "area_sq_mi": 3.89,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -834407,7 +834407,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-29T20:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -834441,13 +834441,13 @@
       "cumulative_refill_evidence": {
         "event_count": 80,
         "period_start_utc": "2026-07-16T06:00:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
-        "balance_ft3": 7619,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 7594,
         "ratio": 0.03,
         "percent": 3,
         "overflow_ft3": 2222758,
-        "modeled_loss_ft3": 371747,
-        "loss_since_latest_event_ft3": 76198,
+        "modeled_loss_ft3": 371771,
+        "loss_since_latest_event_ft3": 76222,
         "milestones_utc": {
           "25": "2026-07-17T01:20:00Z",
           "50": "2026-07-22T05:55:00Z",
@@ -834476,7 +834476,7 @@
       "model_signature": "6dec4bd06db4841f",
       "area_sq_mi": 0.365,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -838514,7 +838514,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-23T01:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -838548,7 +838548,7 @@
       "cumulative_refill_evidence": {
         "event_count": 38,
         "period_start_utc": "2026-07-17T01:20:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -838583,7 +838583,7 @@
       "model_signature": "31ead494ddc1c3ba",
       "area_sq_mi": 77.36,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -969943,7 +969943,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-31T01:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -969977,13 +969977,13 @@
       "cumulative_refill_evidence": {
         "event_count": 96,
         "period_start_utc": "2026-07-16T11:25:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
-        "balance_ft3": 15868,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 15844,
         "ratio": 0.06,
         "percent": 6,
         "overflow_ft3": 7484822,
-        "modeled_loss_ft3": 368591,
-        "loss_since_latest_event_ft3": 14769,
+        "modeled_loss_ft3": 368616,
+        "loss_since_latest_event_ft3": 14793,
         "milestones_utc": {
           "25": "2026-07-20T02:05:00Z",
           "50": "2026-07-20T02:05:00Z",
@@ -970012,7 +970012,7 @@
       "model_signature": "34afd8ea1effb390",
       "area_sq_mi": 1.786,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1014264,7 +1014264,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-07-22T04:30:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1014298,7 +1014298,7 @@
       "cumulative_refill_evidence": {
         "event_count": 121,
         "period_start_utc": "2026-07-16T20:40:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1014333,7 +1014333,7 @@
       "model_signature": "2a3cf369373e1a51",
       "area_sq_mi": 1.488,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1021619,7 +1021619,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1021653,7 +1021653,7 @@
       "cumulative_refill_evidence": {
         "event_count": 43,
         "period_start_utc": "2026-07-16T05:40:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1021685,7 +1021685,7 @@
       "model_signature": "236e1696ea8f87fa",
       "area_sq_mi": 0.188,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1029181,7 +1029181,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1029215,7 +1029215,7 @@
       "cumulative_refill_evidence": {
         "event_count": 35,
         "period_start_utc": "2026-07-16T05:35:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1029250,7 +1029250,7 @@
       "model_signature": "0fa08cdfd258847d",
       "area_sq_mi": 1.117,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1029728,468 +1029728,7 @@
           "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
         }
       },
-      "last_qualifying_event": {
-        "accumulated_rain_grid_inches": [
-          [
-            0.1676,
-            0.1813,
-            0.1972,
-            0.1682,
-            0.1759,
-            0.1876,
-            0.2165,
-            0.1994
-          ],
-          [
-            0.1676,
-            0.1809,
-            0.1998,
-            0.1905,
-            0.1834,
-            0.1887,
-            0.224,
-            0.2177
-          ],
-          [
-            0.1896,
-            0.1771,
-            0.1987,
-            0.1961,
-            0.1885,
-            0.1989,
-            0.2357,
-            0.2687
-          ],
-          [
-            0.1982,
-            0.2107,
-            0.2689,
-            0.2261,
-            0.2019,
-            0.2386,
-            0.2457,
-            0.316
-          ],
-          [
-            0.1824,
-            0.2265,
-            0.2591,
-            0.2359,
-            0.1804,
-            0.2416,
-            0.232,
-            0.3226
-          ],
-          [
-            0.1966,
-            0.2316,
-            0.2636,
-            0.1793,
-            0.2322,
-            0.1861,
-            0.2671,
-            0.2725
-          ],
-          [
-            0.2198,
-            0.252,
-            0.2716,
-            0.4284,
-            0.2674,
-            0.2431,
-            0.2448,
-            0.2236
-          ],
-          [
-            0.2757,
-            0.288,
-            0.2598,
-            0.4304,
-            0.2326,
-            0.2366,
-            0.2523,
-            0.2198
-          ],
-          [
-            0.2793,
-            0.3057,
-            0.2748,
-            0.4294,
-            0.2268,
-            0.2382,
-            0.2524,
-            0.1972
-          ],
-          [
-            0.3287,
-            0.3508,
-            0.3637,
-            0.394,
-            0.6012,
-            0.3367,
-            0.2812,
-            0.2306
-          ]
-        ],
-        "accumulation_grid_area_weighted_mean_inches": 0.2485,
-        "accumulation_grid_mean_consistent": true,
-        "accumulation_grid_mean_difference_inches": 0.0004,
-        "antecedent_condition": "normal (central estimate)",
-        "atlas14_basis": "watershed-average radar rainfall",
-        "atlas14_depth_inches": 0.2481,
-        "atlas14_duration_minutes": 175,
-        "atlas14_return_period_years": 0.6,
-        "basin_rain_inches": 0.2481,
-        "classification": "full_flush",
-        "classification_explanation": "Strong flush evidence passed the duration check. This is supported by estimated watershed runoff at least twice the provisional empty-storage target. The logger-derived core threshold is provisional field calibration, not a direct observation of every pool.",
-        "classification_label": "Strong refill/flush potential \u2014 full pools possible",
-        "condition_statement": "Strong refill/flush potential \u2014 full pools possible",
-        "decision_tests": {
-          "storage_target_met": true,
-          "flush_target_met": true,
-          "heavy_rain_footprint_observed": false,
-          "minimum_wet_duration_met": true,
-          "minimum_wet_frames_required": 2,
-          "zero_g_field_core_major_met": false,
-          "zero_g_field_core_flush_met": false
-        },
-        "delivered_runoff_ft3": null,
-        "delivery_explanation": "Generated watershed runoff is reported separately because channel infiltration, seepage, upstream storage, routing, and attenuation have not been calibrated for this canyon.",
-        "delivery_status": "not_calibrated",
-        "direct_runoff_ft3": 16575,
-        "direct_runoff_ft3_range": {
-          "dry": 321,
-          "normal": 16575,
-          "wet": 93273
-        },
-        "end_utc": "2026-09-19T07:05:00Z",
-        "estimated_hidden_storage_ft3": null,
-        "experimental_model_applied": false,
-        "fill_ratio": 2.37,
-        "fill_ratio_range": {
-          "dry": 0.05,
-          "normal": 2.37,
-          "wet": 13.34
-        },
-        "flush_target_ft3": 13984,
-        "frames": 32,
-        "generated_runoff_ft3": 16575,
-        "generated_runoff_ft3_range": {
-          "dry": 321,
-          "normal": 16575,
-          "wet": 93273
-        },
-        "grid_bbox": [
-          -110.54249999999999,
-          38.012499999999996,
-          -110.5025,
-          38.0625
-        ],
-        "hydrograph_method": "NRCS curve-number direct runoff + volume-conserving triangular routing",
-        "hydrology_available": true,
-        "iem_archive_url": "https://mesonet.agron.iastate.edu/current/mcview.phtml?prod=usrad&java=script&mode=archive&frames=38&interval=5&year=2026&month=9&day=19&hour=5&minute=45",
-        "initial_abstraction_inches": {
-          "dry": 0.343,
-          "normal": 0.1336,
-          "wet": 0.0497
-        },
-        "last_rain_utc": "2026-09-19T07:05:00Z",
-        "lumped_direct_runoff_ft3_range": {
-          "dry": 0,
-          "normal": 12208,
-          "wet": 85737
-        },
-        "lumped_runoff_depth_inches": {
-          "dry": 0.0,
-          "normal": 0.0047,
-          "wet": 0.033
-        },
-        "max_pixel_storm_inches": 0.601,
-        "maximum_watershed_cell_storm_inches": 0.43,
-        "peak_coverage_percent": {
-          "50": 0.0,
-          "55": 0.0,
-          "60": 0.0
-        },
-        "peak_covered_area_sq_mi": {
-          "50": 0.0,
-          "55": 0.0,
-          "60": 0.0
-        },
-        "peak_dbz": 49.5,
-        "peak_dbz_distribution": [
-          {
-            "label": "No echo / <5 dBZ",
-            "minimum_dbz": null,
-            "maximum_dbz_exclusive": 5.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "5\u2013<10 dBZ",
-            "minimum_dbz": 5.0,
-            "maximum_dbz_exclusive": 10.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "10\u2013<15 dBZ",
-            "minimum_dbz": 10.0,
-            "maximum_dbz_exclusive": 15.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "15\u2013<20 dBZ",
-            "minimum_dbz": 15.0,
-            "maximum_dbz_exclusive": 20.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "20\u2013<25 dBZ",
-            "minimum_dbz": 20.0,
-            "maximum_dbz_exclusive": 25.0,
-            "percent": 8.1,
-            "area_sq_mi": 0.091
-          },
-          {
-            "label": "25\u2013<30 dBZ",
-            "minimum_dbz": 25.0,
-            "maximum_dbz_exclusive": 30.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "30\u2013<35 dBZ",
-            "minimum_dbz": 30.0,
-            "maximum_dbz_exclusive": 35.0,
-            "percent": 29.4,
-            "area_sq_mi": 0.328
-          },
-          {
-            "label": "35\u2013<40 dBZ",
-            "minimum_dbz": 35.0,
-            "maximum_dbz_exclusive": 40.0,
-            "percent": 42.4,
-            "area_sq_mi": 0.473
-          },
-          {
-            "label": "40\u2013<45 dBZ",
-            "minimum_dbz": 40.0,
-            "maximum_dbz_exclusive": 45.0,
-            "percent": 8.5,
-            "area_sq_mi": 0.095
-          },
-          {
-            "label": "45\u2013<50 dBZ",
-            "minimum_dbz": 45.0,
-            "maximum_dbz_exclusive": 50.0,
-            "percent": 11.6,
-            "area_sq_mi": 0.13
-          },
-          {
-            "label": "50\u2013<55 dBZ",
-            "minimum_dbz": 50.0,
-            "maximum_dbz_exclusive": 55.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "55\u2013<60 dBZ",
-            "minimum_dbz": 55.0,
-            "maximum_dbz_exclusive": 60.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "60\u2013<65 dBZ",
-            "minimum_dbz": 60.0,
-            "maximum_dbz_exclusive": 65.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "65\u2013<70 dBZ",
-            "minimum_dbz": 65.0,
-            "maximum_dbz_exclusive": 70.0,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          },
-          {
-            "label": "70+ dBZ",
-            "minimum_dbz": 70.0,
-            "maximum_dbz_exclusive": null,
-            "percent": 0.0,
-            "area_sq_mi": 0.0
-          }
-        ],
-        "peak_flow_factor": null,
-        "peak_flow_status": "uncalibrated_experimental",
-        "peak_frame_maximum_dbz": 49.5,
-        "peak_frame_rain_volume_ft3": 100977,
-        "peak_frame_utc": "2026-09-19T05:45:00Z",
-        "peak_grid_dbz": [
-          [
-            20.0,
-            21.5,
-            29.5,
-            28.0,
-            28.5,
-            25.0,
-            30.5,
-            29.5
-          ],
-          [
-            19.5,
-            21.5,
-            22.0,
-            30.0,
-            30.5,
-            24.5,
-            25.0,
-            30.0
-          ],
-          [
-            19.5,
-            20.0,
-            22.0,
-            33.0,
-            34.0,
-            35.0,
-            34.5,
-            28.0
-          ],
-          [
-            33.5,
-            31.5,
-            35.5,
-            35.5,
-            30.0,
-            35.0,
-            32.5,
-            27.5
-          ],
-          [
-            33.5,
-            31.5,
-            35.5,
-            35.5,
-            30.0,
-            35.0,
-            32.5,
-            27.5
-          ],
-          [
-            29.5,
-            36.0,
-            35.5,
-            22.0,
-            33.0,
-            34.0,
-            32.5,
-            34.5
-          ],
-          [
-            29.5,
-            36.0,
-            35.5,
-            49.5,
-            42.5,
-            41.5,
-            44.0,
-            37.5
-          ],
-          [
-            41.5,
-            40.5,
-            41.0,
-            49.5,
-            39.5,
-            41.5,
-            44.0,
-            37.5
-          ],
-          [
-            41.5,
-            40.5,
-            41.0,
-            49.5,
-            39.5,
-            42.5,
-            45.0,
-            37.5
-          ],
-          [
-            42.0,
-            38.0,
-            46.5,
-            44.0,
-            52.0,
-            43.0,
-            45.5,
-            40.5
-          ]
-        ],
-        "radar_rain_volume_ft3": 644394,
-        "rain_frames": 32,
-        "rainfall_depth_source": "base_reflectivity_zr_screening",
-        "retention_s05_inches": {
-          "dry": 6.86,
-          "normal": 2.6721,
-          "wet": 0.9934
-        },
-        "routed_peak_cfs": 2.34,
-        "routed_peak_cfs_range": {
-          "dry": 0.05,
-          "normal": 2.34,
-          "wet": 13.16
-        },
-        "runoff_depth_inches": {
-          "dry": 0.0001,
-          "normal": 0.0064,
-          "wet": 0.0359
-        },
-        "runoff_method_version": "spatial_nrcs_all_canyons_v1",
-        "runoff_spatialization_applied": true,
-        "runoff_spatialization_basis": "Spatial NRCS: runoff applied cell-by-cell to accumulated radar rainfall before watershed weighting",
-        "spatial_direct_runoff_ft3_range": {
-          "dry": 321,
-          "normal": 16575,
-          "wet": 93273
-        },
-        "spatial_gate_seen": false,
-        "spatial_runoff_depth_inches": {
-          "dry": 0.0001,
-          "normal": 0.0064,
-          "wet": 0.0359
-        },
-        "start_utc": "2026-09-19T04:15:00Z",
-        "storage_deficit_ft3": 0,
-        "storage_excess_ft3": 9583,
-        "storage_target_ft3": 6992,
-        "storage_uncertainty": "normalized total; visible and hidden components not yet surveyed",
-        "storm_core_evidence_source": "base_reflectivity",
-        "storm_duration_minutes": 175,
-        "uncalibrated_routed_peak_cfs": 2.34,
-        "uncalibrated_routed_peak_cfs_range": {
-          "dry": 0.05,
-          "normal": 2.34,
-          "wet": 13.16
-        },
-        "visible_storage_ft3": null,
-        "wet_duration_minutes": 135,
-        "wet_frames": 27,
-        "zero_g_field_core_evidence": {
-          "available": false,
-          "maximum_in_basin_storm_inches": null,
-          "major_threshold_inches": 0.2,
-          "flush_threshold_inches": 1.0,
-          "major_threshold_met": false,
-          "flush_threshold_met": false,
-          "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
-        }
-      },
+      "last_qualifying_event": null,
       "events": [
         {
           "accumulated_rain_grid_inches": [
@@ -1034810,468 +1034349,6 @@
             "flush_threshold_met": false,
             "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
           }
-        },
-        {
-          "accumulated_rain_grid_inches": [
-            [
-              0.1676,
-              0.1813,
-              0.1972,
-              0.1682,
-              0.1759,
-              0.1876,
-              0.2165,
-              0.1994
-            ],
-            [
-              0.1676,
-              0.1809,
-              0.1998,
-              0.1905,
-              0.1834,
-              0.1887,
-              0.224,
-              0.2177
-            ],
-            [
-              0.1896,
-              0.1771,
-              0.1987,
-              0.1961,
-              0.1885,
-              0.1989,
-              0.2357,
-              0.2687
-            ],
-            [
-              0.1982,
-              0.2107,
-              0.2689,
-              0.2261,
-              0.2019,
-              0.2386,
-              0.2457,
-              0.316
-            ],
-            [
-              0.1824,
-              0.2265,
-              0.2591,
-              0.2359,
-              0.1804,
-              0.2416,
-              0.232,
-              0.3226
-            ],
-            [
-              0.1966,
-              0.2316,
-              0.2636,
-              0.1793,
-              0.2322,
-              0.1861,
-              0.2671,
-              0.2725
-            ],
-            [
-              0.2198,
-              0.252,
-              0.2716,
-              0.4284,
-              0.2674,
-              0.2431,
-              0.2448,
-              0.2236
-            ],
-            [
-              0.2757,
-              0.288,
-              0.2598,
-              0.4304,
-              0.2326,
-              0.2366,
-              0.2523,
-              0.2198
-            ],
-            [
-              0.2793,
-              0.3057,
-              0.2748,
-              0.4294,
-              0.2268,
-              0.2382,
-              0.2524,
-              0.1972
-            ],
-            [
-              0.3287,
-              0.3508,
-              0.3637,
-              0.394,
-              0.6012,
-              0.3367,
-              0.2812,
-              0.2306
-            ]
-          ],
-          "accumulation_grid_area_weighted_mean_inches": 0.2485,
-          "accumulation_grid_mean_consistent": true,
-          "accumulation_grid_mean_difference_inches": 0.0004,
-          "antecedent_condition": "normal (central estimate)",
-          "atlas14_basis": "watershed-average radar rainfall",
-          "atlas14_depth_inches": 0.2481,
-          "atlas14_duration_minutes": 175,
-          "atlas14_return_period_years": 0.6,
-          "basin_rain_inches": 0.2481,
-          "classification": "full_flush",
-          "classification_explanation": "Strong flush evidence passed the duration check. This is supported by estimated watershed runoff at least twice the provisional empty-storage target. The logger-derived core threshold is provisional field calibration, not a direct observation of every pool.",
-          "classification_label": "Strong refill/flush potential \u2014 full pools possible",
-          "condition_statement": "Strong refill/flush potential \u2014 full pools possible",
-          "decision_tests": {
-            "storage_target_met": true,
-            "flush_target_met": true,
-            "heavy_rain_footprint_observed": false,
-            "minimum_wet_duration_met": true,
-            "minimum_wet_frames_required": 2,
-            "zero_g_field_core_major_met": false,
-            "zero_g_field_core_flush_met": false
-          },
-          "delivered_runoff_ft3": null,
-          "delivery_explanation": "Generated watershed runoff is reported separately because channel infiltration, seepage, upstream storage, routing, and attenuation have not been calibrated for this canyon.",
-          "delivery_status": "not_calibrated",
-          "direct_runoff_ft3": 16575,
-          "direct_runoff_ft3_range": {
-            "dry": 321,
-            "normal": 16575,
-            "wet": 93273
-          },
-          "end_utc": "2026-09-19T07:05:00Z",
-          "estimated_hidden_storage_ft3": null,
-          "experimental_model_applied": false,
-          "fill_ratio": 2.37,
-          "fill_ratio_range": {
-            "dry": 0.05,
-            "normal": 2.37,
-            "wet": 13.34
-          },
-          "flush_target_ft3": 13984,
-          "frames": 32,
-          "generated_runoff_ft3": 16575,
-          "generated_runoff_ft3_range": {
-            "dry": 321,
-            "normal": 16575,
-            "wet": 93273
-          },
-          "grid_bbox": [
-            -110.54249999999999,
-            38.012499999999996,
-            -110.5025,
-            38.0625
-          ],
-          "hydrograph_method": "NRCS curve-number direct runoff + volume-conserving triangular routing",
-          "hydrology_available": true,
-          "iem_archive_url": "https://mesonet.agron.iastate.edu/current/mcview.phtml?prod=usrad&java=script&mode=archive&frames=38&interval=5&year=2026&month=9&day=19&hour=5&minute=45",
-          "initial_abstraction_inches": {
-            "dry": 0.343,
-            "normal": 0.1336,
-            "wet": 0.0497
-          },
-          "last_rain_utc": "2026-09-19T07:05:00Z",
-          "lumped_direct_runoff_ft3_range": {
-            "dry": 0,
-            "normal": 12208,
-            "wet": 85737
-          },
-          "lumped_runoff_depth_inches": {
-            "dry": 0.0,
-            "normal": 0.0047,
-            "wet": 0.033
-          },
-          "max_pixel_storm_inches": 0.601,
-          "maximum_watershed_cell_storm_inches": 0.43,
-          "peak_coverage_percent": {
-            "50": 0.0,
-            "55": 0.0,
-            "60": 0.0
-          },
-          "peak_covered_area_sq_mi": {
-            "50": 0.0,
-            "55": 0.0,
-            "60": 0.0
-          },
-          "peak_dbz": 49.5,
-          "peak_dbz_distribution": [
-            {
-              "label": "No echo / <5 dBZ",
-              "minimum_dbz": null,
-              "maximum_dbz_exclusive": 5.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "5\u2013<10 dBZ",
-              "minimum_dbz": 5.0,
-              "maximum_dbz_exclusive": 10.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "10\u2013<15 dBZ",
-              "minimum_dbz": 10.0,
-              "maximum_dbz_exclusive": 15.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "15\u2013<20 dBZ",
-              "minimum_dbz": 15.0,
-              "maximum_dbz_exclusive": 20.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "20\u2013<25 dBZ",
-              "minimum_dbz": 20.0,
-              "maximum_dbz_exclusive": 25.0,
-              "percent": 8.1,
-              "area_sq_mi": 0.091
-            },
-            {
-              "label": "25\u2013<30 dBZ",
-              "minimum_dbz": 25.0,
-              "maximum_dbz_exclusive": 30.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "30\u2013<35 dBZ",
-              "minimum_dbz": 30.0,
-              "maximum_dbz_exclusive": 35.0,
-              "percent": 29.4,
-              "area_sq_mi": 0.328
-            },
-            {
-              "label": "35\u2013<40 dBZ",
-              "minimum_dbz": 35.0,
-              "maximum_dbz_exclusive": 40.0,
-              "percent": 42.4,
-              "area_sq_mi": 0.473
-            },
-            {
-              "label": "40\u2013<45 dBZ",
-              "minimum_dbz": 40.0,
-              "maximum_dbz_exclusive": 45.0,
-              "percent": 8.5,
-              "area_sq_mi": 0.095
-            },
-            {
-              "label": "45\u2013<50 dBZ",
-              "minimum_dbz": 45.0,
-              "maximum_dbz_exclusive": 50.0,
-              "percent": 11.6,
-              "area_sq_mi": 0.13
-            },
-            {
-              "label": "50\u2013<55 dBZ",
-              "minimum_dbz": 50.0,
-              "maximum_dbz_exclusive": 55.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "55\u2013<60 dBZ",
-              "minimum_dbz": 55.0,
-              "maximum_dbz_exclusive": 60.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "60\u2013<65 dBZ",
-              "minimum_dbz": 60.0,
-              "maximum_dbz_exclusive": 65.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "65\u2013<70 dBZ",
-              "minimum_dbz": 65.0,
-              "maximum_dbz_exclusive": 70.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "70+ dBZ",
-              "minimum_dbz": 70.0,
-              "maximum_dbz_exclusive": null,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            }
-          ],
-          "peak_flow_factor": null,
-          "peak_flow_status": "uncalibrated_experimental",
-          "peak_frame_maximum_dbz": 49.5,
-          "peak_frame_rain_volume_ft3": 100977,
-          "peak_frame_utc": "2026-09-19T05:45:00Z",
-          "peak_grid_dbz": [
-            [
-              20.0,
-              21.5,
-              29.5,
-              28.0,
-              28.5,
-              25.0,
-              30.5,
-              29.5
-            ],
-            [
-              19.5,
-              21.5,
-              22.0,
-              30.0,
-              30.5,
-              24.5,
-              25.0,
-              30.0
-            ],
-            [
-              19.5,
-              20.0,
-              22.0,
-              33.0,
-              34.0,
-              35.0,
-              34.5,
-              28.0
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              22.0,
-              33.0,
-              34.0,
-              32.5,
-              34.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              49.5,
-              42.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              42.5,
-              45.0,
-              37.5
-            ],
-            [
-              42.0,
-              38.0,
-              46.5,
-              44.0,
-              52.0,
-              43.0,
-              45.5,
-              40.5
-            ]
-          ],
-          "radar_rain_volume_ft3": 644394,
-          "rain_frames": 32,
-          "rainfall_depth_source": "base_reflectivity_zr_screening",
-          "retention_s05_inches": {
-            "dry": 6.86,
-            "normal": 2.6721,
-            "wet": 0.9934
-          },
-          "routed_peak_cfs": 2.34,
-          "routed_peak_cfs_range": {
-            "dry": 0.05,
-            "normal": 2.34,
-            "wet": 13.16
-          },
-          "runoff_depth_inches": {
-            "dry": 0.0001,
-            "normal": 0.0064,
-            "wet": 0.0359
-          },
-          "runoff_method_version": "spatial_nrcs_all_canyons_v1",
-          "runoff_spatialization_applied": true,
-          "runoff_spatialization_basis": "Spatial NRCS: runoff applied cell-by-cell to accumulated radar rainfall before watershed weighting",
-          "spatial_direct_runoff_ft3_range": {
-            "dry": 321,
-            "normal": 16575,
-            "wet": 93273
-          },
-          "spatial_gate_seen": false,
-          "spatial_runoff_depth_inches": {
-            "dry": 0.0001,
-            "normal": 0.0064,
-            "wet": 0.0359
-          },
-          "start_utc": "2026-09-19T04:15:00Z",
-          "storage_deficit_ft3": 0,
-          "storage_excess_ft3": 9583,
-          "storage_target_ft3": 6992,
-          "storage_uncertainty": "normalized total; visible and hidden components not yet surveyed",
-          "storm_core_evidence_source": "base_reflectivity",
-          "storm_duration_minutes": 175,
-          "uncalibrated_routed_peak_cfs": 2.34,
-          "uncalibrated_routed_peak_cfs_range": {
-            "dry": 0.05,
-            "normal": 2.34,
-            "wet": 13.16
-          },
-          "visible_storage_ft3": null,
-          "wet_duration_minutes": 135,
-          "wet_frames": 27,
-          "zero_g_field_core_evidence": {
-            "available": false,
-            "maximum_in_basin_storm_inches": null,
-            "major_threshold_inches": 0.2,
-            "flush_threshold_inches": 1.0,
-            "major_threshold_met": false,
-            "flush_threshold_met": false,
-            "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
-          }
         }
       ],
       "refill_history": [
@@ -1035284,10 +1034361,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 98,
-          "balance_before_ft3": 4743,
-          "cumulative_balance_ft3": 4743,
-          "cumulative_ratio": 0.68,
-          "cumulative_percent": 68,
+          "balance_before_ft3": 2423,
+          "cumulative_balance_ft3": 2423,
+          "cumulative_ratio": 0.35,
+          "cumulative_percent": 35,
           "overflow_ft3": 0
         },
         {
@@ -1035299,10 +1034376,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 16,
-          "balance_before_ft3": 4841,
-          "cumulative_balance_ft3": 4841,
-          "cumulative_ratio": 0.69,
-          "cumulative_percent": 69,
+          "balance_before_ft3": 2521,
+          "cumulative_balance_ft3": 2521,
+          "cumulative_ratio": 0.36,
+          "cumulative_percent": 36,
           "overflow_ft3": 0
         },
         {
@@ -1035314,10 +1034391,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 6,
-          "balance_before_ft3": 4857,
-          "cumulative_balance_ft3": 4857,
-          "cumulative_ratio": 0.69,
-          "cumulative_percent": 69,
+          "balance_before_ft3": 2537,
+          "cumulative_balance_ft3": 2537,
+          "cumulative_ratio": 0.36,
+          "cumulative_percent": 36,
           "overflow_ft3": 0
         },
         {
@@ -1035329,10 +1034406,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 20,
-          "balance_before_ft3": 4863,
-          "cumulative_balance_ft3": 4863,
-          "cumulative_ratio": 0.7,
-          "cumulative_percent": 70,
+          "balance_before_ft3": 2542,
+          "cumulative_balance_ft3": 2542,
+          "cumulative_ratio": 0.36,
+          "cumulative_percent": 36,
           "overflow_ft3": 0
         },
         {
@@ -1035344,10 +1034421,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 6,
-          "balance_before_ft3": 4882,
-          "cumulative_balance_ft3": 4882,
-          "cumulative_ratio": 0.7,
-          "cumulative_percent": 70,
+          "balance_before_ft3": 2562,
+          "cumulative_balance_ft3": 2562,
+          "cumulative_ratio": 0.37,
+          "cumulative_percent": 37,
           "overflow_ft3": 0
         },
         {
@@ -1035359,10 +1034436,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 232,
-          "balance_before_ft3": 4889,
-          "cumulative_balance_ft3": 4889,
-          "cumulative_ratio": 0.7,
-          "cumulative_percent": 70,
+          "balance_before_ft3": 2568,
+          "cumulative_balance_ft3": 2568,
+          "cumulative_ratio": 0.37,
+          "cumulative_percent": 37,
           "overflow_ft3": 0
         },
         {
@@ -1035374,10 +1034451,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 479,
-          "balance_before_ft3": 5121,
-          "cumulative_balance_ft3": 5121,
-          "cumulative_ratio": 0.73,
-          "cumulative_percent": 73,
+          "balance_before_ft3": 2801,
+          "cumulative_balance_ft3": 2801,
+          "cumulative_ratio": 0.4,
+          "cumulative_percent": 40,
           "overflow_ft3": 0
         },
         {
@@ -1035389,10 +1034466,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 949,
-          "balance_before_ft3": 5600,
-          "cumulative_balance_ft3": 5600,
-          "cumulative_ratio": 0.8,
-          "cumulative_percent": 80,
+          "balance_before_ft3": 3280,
+          "cumulative_balance_ft3": 3280,
+          "cumulative_ratio": 0.47,
+          "cumulative_percent": 47,
           "overflow_ft3": 0
         },
         {
@@ -1035404,10 +1034481,10 @@
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
           "modeled_loss_since_prior_event_ft3": 140,
-          "balance_before_ft3": 6549,
-          "cumulative_balance_ft3": 6549,
-          "cumulative_ratio": 0.94,
-          "cumulative_percent": 94,
+          "balance_before_ft3": 4229,
+          "cumulative_balance_ft3": 4229,
+          "cumulative_ratio": 0.6,
+          "cumulative_percent": 60,
           "overflow_ft3": 0
         },
         {
@@ -1035418,270 +1034495,43 @@
           "basin_rain_inches": 0.0312,
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
-          "modeled_loss_since_prior_event_ft3": 303,
-          "balance_before_ft3": 6689,
-          "cumulative_balance_ft3": 6689,
-          "cumulative_ratio": 0.96,
-          "cumulative_percent": 96,
+          "modeled_loss_since_prior_event_ft3": 1533,
+          "balance_before_ft3": 4369,
+          "cumulative_balance_ft3": 4369,
+          "cumulative_ratio": 0.62,
+          "cumulative_percent": 62,
           "overflow_ft3": 0
-        },
-        {
-          "start_utc": "2026-09-19T04:15:00Z",
-          "end_utc": "2026-09-19T07:05:00Z",
-          "classification": "full_flush",
-          "classification_label": "Strong refill/flush potential \u2014 full pools possible",
-          "basin_rain_inches": 0.2481,
-          "direct_runoff_ft3": 16575,
-          "event_fill_ratio": 2.37,
-          "modeled_loss_since_prior_event_ft3": 1230,
-          "balance_before_ft3": 4672,
-          "cumulative_balance_ft3": 6992,
-          "cumulative_ratio": 1.0,
-          "cumulative_percent": 100,
-          "overflow_ft3": 14255
         }
       ],
       "historical_records": {
         "peak_individual_event": {
-          "start_utc": "2026-09-19T04:15:00Z",
-          "end_utc": "2026-09-19T07:05:00Z",
-          "peak_frame_utc": "2026-09-19T05:45:00Z",
-          "fill_ratio": 2.37,
-          "percent": 100,
-          "classification_label": "Strong refill/flush potential \u2014 full pools possible",
-          "basin_rain_inches": 0.2481,
-          "direct_runoff_ft3": 16575,
-          "peak_dbz": 49.5,
-          "peak_grid_dbz": [
-            [
-              20.0,
-              21.5,
-              29.5,
-              28.0,
-              28.5,
-              25.0,
-              30.5,
-              29.5
-            ],
-            [
-              19.5,
-              21.5,
-              22.0,
-              30.0,
-              30.5,
-              24.5,
-              25.0,
-              30.0
-            ],
-            [
-              19.5,
-              20.0,
-              22.0,
-              33.0,
-              34.0,
-              35.0,
-              34.5,
-              28.0
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              22.0,
-              33.0,
-              34.0,
-              32.5,
-              34.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              49.5,
-              42.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              42.5,
-              45.0,
-              37.5
-            ],
-            [
-              42.0,
-              38.0,
-              46.5,
-              44.0,
-              52.0,
-              43.0,
-              45.5,
-              40.5
-            ]
-          ],
-          "grid_bbox": [
-            -110.54249999999999,
-            38.012499999999996,
-            -110.5025,
-            38.0625
-          ]
+          "start_utc": "2026-07-24T22:00:00Z",
+          "end_utc": "2026-07-24T23:15:00Z",
+          "peak_frame_utc": "2026-07-24T22:35:00Z",
+          "fill_ratio": 0.97,
+          "percent": 97,
+          "classification_label": "Large partial refill possible \u2014 full pools uncertain",
+          "basin_rain_inches": 0.2187,
+          "direct_runoff_ft3": 6816,
+          "peak_dbz": 49.0,
+          "peak_grid_dbz": null,
+          "grid_bbox": null
         },
         "peak_seven_day_evidence": {
-          "through_utc": "2026-09-19T07:05:00Z",
-          "ratio": 2.37,
+          "through_utc": "2026-07-24T23:15:00Z",
+          "ratio": 1.349,
           "percent": 100,
-          "peak_frame_utc": "2026-09-19T05:45:00Z",
-          "peak_grid_dbz": [
-            [
-              20.0,
-              21.5,
-              29.5,
-              28.0,
-              28.5,
-              25.0,
-              30.5,
-              29.5
-            ],
-            [
-              19.5,
-              21.5,
-              22.0,
-              30.0,
-              30.5,
-              24.5,
-              25.0,
-              30.0
-            ],
-            [
-              19.5,
-              20.0,
-              22.0,
-              33.0,
-              34.0,
-              35.0,
-              34.5,
-              28.0
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              33.5,
-              31.5,
-              35.5,
-              35.5,
-              30.0,
-              35.0,
-              32.5,
-              27.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              22.0,
-              33.0,
-              34.0,
-              32.5,
-              34.5
-            ],
-            [
-              29.5,
-              36.0,
-              35.5,
-              49.5,
-              42.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              41.5,
-              44.0,
-              37.5
-            ],
-            [
-              41.5,
-              40.5,
-              41.0,
-              49.5,
-              39.5,
-              42.5,
-              45.0,
-              37.5
-            ],
-            [
-              42.0,
-              38.0,
-              46.5,
-              44.0,
-              52.0,
-              43.0,
-              45.5,
-              40.5
-            ]
-          ],
-          "grid_bbox": [
-            -110.54249999999999,
-            38.012499999999996,
-            -110.5025,
-            38.0625
-          ]
+          "peak_frame_utc": "2026-07-24T22:35:00Z",
+          "peak_grid_dbz": null,
+          "grid_bbox": null
         }
       },
       "recent_refill_evidence": {
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:57Z",
-        "last_meaningful_event_utc": "2026-09-19T07:05:00Z",
+        "through_utc": "2026-12-18T07:06:46Z",
+        "last_meaningful_event_utc": "2026-07-24T23:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
       },
@@ -1035700,8 +1034550,8 @@
           "description": "Full after prolonged hurricane-remnant rainfall",
           "notes": "Base-reflectivity radar materially undercounted the prolonged low-dBZ rainfall. This is a one-time 100% condition reset; the normal seasonal recession model remains active after the anchor."
         },
-        "last_refill_utc": "2026-09-19T07:05:00Z",
-        "last_meaningful_refill_utc": "2026-09-19T07:05:00Z",
+        "last_refill_utc": "2026-08-31T15:30:00Z",
+        "last_meaningful_refill_utc": "2026-08-31T15:30:00Z",
         "loss_model": "zero_g_mx2001_et_plus_navajo",
         "decay_percentage_points_per_day": 0.842,
         "eto_inches_per_day": 0.034,
@@ -1035712,15 +1034562,15 @@
         "loss_calibration_note": "Reference rate comes from the unmoved lower Zero G logger; the upper logger moved on 2026-08-08 and is retained only as an exposed/high-loss bound. This reference recession is transferred to all modeled canyons."
       },
       "cumulative_refill_evidence": {
-        "event_count": 42,
+        "event_count": 41,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2026-12-18T06:50:57Z",
-        "balance_ft3": 1465,
-        "ratio": 0.21,
-        "percent": 21,
-        "overflow_ft3": 17865,
-        "modeled_loss_ft3": 9687,
-        "loss_since_latest_event_ft3": 3279,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 0,
+        "ratio": 0.0,
+        "percent": 0,
+        "overflow_ft3": 3610,
+        "modeled_loss_ft3": 8831,
+        "loss_since_latest_event_ft3": 2423,
         "milestones_utc": {
           "25": "2026-07-23T02:15:00Z",
           "50": "2026-07-23T02:15:00Z",
@@ -1035749,7 +1034599,7 @@
       "model_signature": "a9291232a94d24e3",
       "area_sq_mi": 6.265,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1088497,7 +1087347,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-10-22T10:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1088531,13 +1087381,13 @@
       "cumulative_refill_evidence": {
         "event_count": 91,
         "period_start_utc": "2026-07-16T09:20:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 54709,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 54698,
         "ratio": 0.49,
         "percent": 49,
         "overflow_ft3": 50899,
-        "modeled_loss_ft3": 108833,
-        "loss_since_latest_event_ft3": 14992,
+        "modeled_loss_ft3": 108844,
+        "loss_since_latest_event_ft3": 15002,
         "milestones_utc": {
           "25": "2026-08-31T00:00:00Z",
           "50": "2026-08-31T00:00:00Z",
@@ -1088566,7 +1087416,7 @@
       "model_signature": "09a9d5343e966f2b",
       "area_sq_mi": 0.34,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1093671,430 +1092521,6 @@
             "flush_threshold_met": false,
             "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
           }
-        },
-        {
-          "accumulated_rain_grid_inches": [
-            [
-              0.1499,
-              0.1309,
-              0.1873,
-              0.2187,
-              0.1998,
-              0.2447,
-              0.1893
-            ],
-            [
-              0.1682,
-              0.1759,
-              0.1876,
-              0.2165,
-              0.1994,
-              0.2407,
-              0.1964
-            ],
-            [
-              0.1905,
-              0.1834,
-              0.1887,
-              0.224,
-              0.2177,
-              0.2021,
-              0.1738
-            ],
-            [
-              0.1961,
-              0.1885,
-              0.1989,
-              0.2357,
-              0.2687,
-              0.2301,
-              0.3688
-            ],
-            [
-              0.2261,
-              0.2019,
-              0.2386,
-              0.2457,
-              0.316,
-              0.2052,
-              0.365
-            ],
-            [
-              0.2359,
-              0.1804,
-              0.2416,
-              0.232,
-              0.3226,
-              0.2657,
-              0.3606
-            ],
-            [
-              0.1793,
-              0.2322,
-              0.1861,
-              0.2671,
-              0.2725,
-              0.2043,
-              0.3206
-            ],
-            [
-              0.4284,
-              0.2674,
-              0.2431,
-              0.2448,
-              0.2236,
-              0.1803,
-              0.2677
-            ],
-            [
-              0.4304,
-              0.2326,
-              0.2366,
-              0.2523,
-              0.2198,
-              0.1804,
-              0.2687
-            ]
-          ],
-          "accumulation_grid_area_weighted_mean_inches": 0.2381,
-          "accumulation_grid_mean_consistent": true,
-          "accumulation_grid_mean_difference_inches": 0.0002,
-          "antecedent_condition": "normal (central estimate)",
-          "atlas14_basis": "watershed-average radar rainfall",
-          "atlas14_depth_inches": 0.2379,
-          "atlas14_duration_minutes": 175,
-          "atlas14_return_period_years": 0.6,
-          "basin_rain_inches": 0.2379,
-          "classification": "minor",
-          "classification_explanation": "Estimated watershed runoff was below 25% of the provisional empty-storage target.",
-          "classification_label": "No meaningful pool refill indicated",
-          "condition_statement": "No meaningful pool refill indicated",
-          "decision_tests": {
-            "storage_target_met": false,
-            "flush_target_met": false,
-            "heavy_rain_footprint_observed": false,
-            "minimum_wet_duration_met": true,
-            "minimum_wet_frames_required": 2,
-            "zero_g_field_core_major_met": false,
-            "zero_g_field_core_flush_met": false
-          },
-          "delivered_runoff_ft3": null,
-          "delivery_explanation": "Generated watershed runoff is reported separately because channel infiltration, seepage, upstream storage, routing, and attenuation have not been calibrated for this canyon.",
-          "delivery_status": "not_calibrated",
-          "direct_runoff_ft3": 1898,
-          "direct_runoff_ft3_range": {
-            "dry": 0,
-            "normal": 1898,
-            "wet": 19498
-          },
-          "end_utc": "2026-09-19T07:05:00Z",
-          "estimated_hidden_storage_ft3": null,
-          "experimental_model_applied": false,
-          "fill_ratio": 0.08,
-          "fill_ratio_range": {
-            "dry": 0.0,
-            "normal": 0.08,
-            "wet": 0.82
-          },
-          "flush_target_ft3": 47548,
-          "frames": 32,
-          "generated_runoff_ft3": 1898,
-          "generated_runoff_ft3_range": {
-            "dry": 0,
-            "normal": 1898,
-            "wet": 19498
-          },
-          "grid_bbox": [
-            -110.5275,
-            38.022499999999994,
-            -110.49249999999999,
-            38.067499999999995
-          ],
-          "hydrograph_method": "NRCS curve-number direct runoff + volume-conserving triangular routing",
-          "hydrology_available": true,
-          "iem_archive_url": "https://mesonet.agron.iastate.edu/current/mcview.phtml?prod=usrad&java=script&mode=archive&frames=38&interval=5&year=2026&month=9&day=19&hour=5&minute=25",
-          "initial_abstraction_inches": {
-            "dry": 0.3927,
-            "normal": 0.1529,
-            "wet": 0.0575
-          },
-          "last_rain_utc": "2026-09-19T07:05:00Z",
-          "lumped_direct_runoff_ft3_range": {
-            "dry": 0,
-            "normal": 1815,
-            "wet": 19316
-          },
-          "lumped_runoff_depth_inches": {
-            "dry": 0.0,
-            "normal": 0.0023,
-            "wet": 0.0245
-          },
-          "max_pixel_storm_inches": 0.43,
-          "maximum_watershed_cell_storm_inches": 0.316,
-          "peak_coverage_percent": {
-            "50": 0.0,
-            "55": 0.0,
-            "60": 0.0
-          },
-          "peak_covered_area_sq_mi": {
-            "50": 0.0,
-            "55": 0.0,
-            "60": 0.0
-          },
-          "peak_dbz": 47.5,
-          "peak_dbz_distribution": [
-            {
-              "label": "No echo / <5 dBZ",
-              "minimum_dbz": null,
-              "maximum_dbz_exclusive": 5.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "5\u2013<10 dBZ",
-              "minimum_dbz": 5.0,
-              "maximum_dbz_exclusive": 10.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "10\u2013<15 dBZ",
-              "minimum_dbz": 10.0,
-              "maximum_dbz_exclusive": 15.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "15\u2013<20 dBZ",
-              "minimum_dbz": 15.0,
-              "maximum_dbz_exclusive": 20.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "20\u2013<25 dBZ",
-              "minimum_dbz": 20.0,
-              "maximum_dbz_exclusive": 25.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "25\u2013<30 dBZ",
-              "minimum_dbz": 25.0,
-              "maximum_dbz_exclusive": 30.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "30\u2013<35 dBZ",
-              "minimum_dbz": 30.0,
-              "maximum_dbz_exclusive": 35.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "35\u2013<40 dBZ",
-              "minimum_dbz": 35.0,
-              "maximum_dbz_exclusive": 40.0,
-              "percent": 0.6,
-              "area_sq_mi": 0.002
-            },
-            {
-              "label": "40\u2013<45 dBZ",
-              "minimum_dbz": 40.0,
-              "maximum_dbz_exclusive": 45.0,
-              "percent": 98.0,
-              "area_sq_mi": 0.333
-            },
-            {
-              "label": "45\u2013<50 dBZ",
-              "minimum_dbz": 45.0,
-              "maximum_dbz_exclusive": 50.0,
-              "percent": 1.4,
-              "area_sq_mi": 0.005
-            },
-            {
-              "label": "50\u2013<55 dBZ",
-              "minimum_dbz": 50.0,
-              "maximum_dbz_exclusive": 55.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "55\u2013<60 dBZ",
-              "minimum_dbz": 55.0,
-              "maximum_dbz_exclusive": 60.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "60\u2013<65 dBZ",
-              "minimum_dbz": 60.0,
-              "maximum_dbz_exclusive": 65.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "65\u2013<70 dBZ",
-              "minimum_dbz": 65.0,
-              "maximum_dbz_exclusive": 70.0,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            },
-            {
-              "label": "70+ dBZ",
-              "minimum_dbz": 70.0,
-              "maximum_dbz_exclusive": null,
-              "percent": 0.0,
-              "area_sq_mi": 0.0
-            }
-          ],
-          "peak_flow_factor": null,
-          "peak_flow_status": "uncalibrated_experimental",
-          "peak_frame_maximum_dbz": 47.5,
-          "peak_frame_rain_volume_ft3": 52522,
-          "peak_frame_utc": "2026-09-19T05:25:00Z",
-          "peak_grid_dbz": [
-            [
-              34.0,
-              30.0,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              36.5,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              40.0,
-              36.5,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              42.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              42.5,
-              33.0
-            ],
-            [
-              38.0,
-              33.5,
-              36.0,
-              43.0,
-              44.0,
-              37.0,
-              37.0
-            ],
-            [
-              35.5,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ],
-            [
-              37.0,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ]
-          ],
-          "radar_rain_volume_ft3": 188035,
-          "rain_frames": 32,
-          "rainfall_depth_source": "base_reflectivity_zr_screening",
-          "retention_s05_inches": {
-            "dry": 7.854,
-            "normal": 3.0582,
-            "wet": 1.1503
-          },
-          "routed_peak_cfs": 0.27,
-          "routed_peak_cfs_range": {
-            "dry": 0.0,
-            "normal": 0.27,
-            "wet": 2.77
-          },
-          "runoff_depth_inches": {
-            "dry": 0.0,
-            "normal": 0.0024,
-            "wet": 0.0247
-          },
-          "runoff_method_version": "spatial_nrcs_all_canyons_v1",
-          "runoff_spatialization_applied": true,
-          "runoff_spatialization_basis": "Spatial NRCS: runoff applied cell-by-cell to accumulated radar rainfall before watershed weighting",
-          "spatial_direct_runoff_ft3_range": {
-            "dry": 0,
-            "normal": 1898,
-            "wet": 19498
-          },
-          "spatial_gate_seen": false,
-          "spatial_runoff_depth_inches": {
-            "dry": 0.0,
-            "normal": 0.0024,
-            "wet": 0.0247
-          },
-          "start_utc": "2026-09-19T04:15:00Z",
-          "storage_deficit_ft3": 21876,
-          "storage_excess_ft3": 0,
-          "storage_target_ft3": 23774,
-          "storage_uncertainty": "normalized total; visible and hidden components not yet surveyed",
-          "storm_core_evidence_source": "base_reflectivity",
-          "storm_duration_minutes": 175,
-          "uncalibrated_routed_peak_cfs": 0.27,
-          "uncalibrated_routed_peak_cfs_range": {
-            "dry": 0.0,
-            "normal": 0.27,
-            "wet": 2.77
-          },
-          "visible_storage_ft3": null,
-          "wet_duration_minutes": 125,
-          "wet_frames": 25,
-          "zero_g_field_core_evidence": {
-            "available": false,
-            "maximum_in_basin_storm_inches": null,
-            "major_threshold_inches": 0.2,
-            "flush_threshold_inches": 1.0,
-            "major_threshold_met": false,
-            "flush_threshold_met": false,
-            "basis": "Paired Zero G MX2001 logger anchors: Aug 21 small response at 0.0779 in maximum in-basin accumulated radar rain; Aug 12 major refill at 0.2123 in; Aug 29 major refill at 0.5101 in; Aug 30 strong flush at 1.1051 in; Aug 31 secondary rise at 0.0574 in is not treated as a new-rain refill."
-          }
         }
       ],
       "refill_history": [
@@ -1094226,7 +1092652,7 @@
           "basin_rain_inches": 0.0173,
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
-          "modeled_loss_since_prior_event_ft3": 392,
+          "modeled_loss_since_prior_event_ft3": 0,
           "balance_before_ft3": 0,
           "cumulative_balance_ft3": 0,
           "cumulative_ratio": 0.0,
@@ -1094241,11 +1092667,11 @@
           "basin_rain_inches": 0.0246,
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
-          "modeled_loss_since_prior_event_ft3": 475,
-          "balance_before_ft3": 392,
-          "cumulative_balance_ft3": 392,
-          "cumulative_ratio": 0.02,
-          "cumulative_percent": 2,
+          "modeled_loss_since_prior_event_ft3": 0,
+          "balance_before_ft3": 0,
+          "cumulative_balance_ft3": 0,
+          "cumulative_ratio": 0.0,
+          "cumulative_percent": 0,
           "overflow_ft3": 0
         },
         {
@@ -1094256,231 +1092682,42 @@
           "basin_rain_inches": 0.0328,
           "direct_runoff_ft3": 0,
           "event_fill_ratio": 0.0,
-          "modeled_loss_since_prior_event_ft3": 1030,
-          "balance_before_ft3": 868,
-          "cumulative_balance_ft3": 868,
-          "cumulative_ratio": 0.04,
-          "cumulative_percent": 4,
-          "overflow_ft3": 0
-        },
-        {
-          "start_utc": "2026-09-19T04:15:00Z",
-          "end_utc": "2026-09-19T07:05:00Z",
-          "classification": "minor",
-          "classification_label": "No meaningful pool refill indicated",
-          "basin_rain_inches": 0.2379,
-          "direct_runoff_ft3": 1898,
-          "event_fill_ratio": 0.08,
           "modeled_loss_since_prior_event_ft3": 178,
           "balance_before_ft3": 0,
-          "cumulative_balance_ft3": 1898,
-          "cumulative_ratio": 0.08,
-          "cumulative_percent": 8,
+          "cumulative_balance_ft3": 0,
+          "cumulative_ratio": 0.0,
+          "cumulative_percent": 0,
           "overflow_ft3": 0
         }
       ],
       "historical_records": {
         "peak_individual_event": {
-          "start_utc": "2026-09-19T04:15:00Z",
-          "end_utc": "2026-09-19T07:05:00Z",
-          "peak_frame_utc": "2026-09-19T05:25:00Z",
-          "fill_ratio": 0.08,
-          "percent": 8,
+          "start_utc": "2026-07-24T22:05:00Z",
+          "end_utc": "2026-07-24T23:20:00Z",
+          "peak_frame_utc": "2026-07-24T22:35:00Z",
+          "fill_ratio": 0.02,
+          "percent": 2,
           "classification_label": "No meaningful pool refill indicated",
-          "basin_rain_inches": 0.2379,
-          "direct_runoff_ft3": 1898,
-          "peak_dbz": 47.5,
-          "peak_grid_dbz": [
-            [
-              34.0,
-              30.0,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              36.5,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              40.0,
-              36.5,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              42.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              42.5,
-              33.0
-            ],
-            [
-              38.0,
-              33.5,
-              36.0,
-              43.0,
-              44.0,
-              37.0,
-              37.0
-            ],
-            [
-              35.5,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ],
-            [
-              37.0,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ]
-          ],
-          "grid_bbox": [
-            -110.5275,
-            38.022499999999994,
-            -110.49249999999999,
-            38.067499999999995
-          ]
+          "basin_rain_inches": 0.1996,
+          "direct_runoff_ft3": 555,
+          "peak_dbz": 45.5,
+          "peak_grid_dbz": null,
+          "grid_bbox": null
         },
         "peak_seven_day_evidence": {
-          "through_utc": "2026-09-19T07:05:00Z",
-          "ratio": 0.08,
-          "percent": 8,
-          "peak_frame_utc": "2026-09-19T05:25:00Z",
-          "peak_grid_dbz": [
-            [
-              34.0,
-              30.0,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              36.5,
-              41.5,
-              37.0,
-              37.0,
-              37.0,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              40.0,
-              36.5,
-              38.0
-            ],
-            [
-              37.0,
-              38.0,
-              41.5,
-              43.5,
-              42.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              37.5,
-              33.0
-            ],
-            [
-              38.5,
-              36.0,
-              43.0,
-              43.0,
-              47.5,
-              42.5,
-              33.0
-            ],
-            [
-              38.0,
-              33.5,
-              36.0,
-              43.0,
-              44.0,
-              37.0,
-              37.0
-            ],
-            [
-              35.5,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ],
-            [
-              37.0,
-              36.0,
-              35.5,
-              36.5,
-              40.0,
-              35.0,
-              36.5
-            ]
-          ],
-          "grid_bbox": [
-            -110.5275,
-            38.022499999999994,
-            -110.49249999999999,
-            38.067499999999995
-          ]
+          "through_utc": "2026-07-24T23:20:00Z",
+          "ratio": 0.027,
+          "percent": 3,
+          "peak_frame_utc": "2026-07-24T22:35:00Z",
+          "peak_grid_dbz": null,
+          "grid_bbox": null
         }
       },
       "recent_refill_evidence": {
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1094500,8 +1092737,8 @@
           "description": "Full after prolonged hurricane-remnant rainfall",
           "notes": "Base-reflectivity radar materially undercounted the prolonged low-dBZ rainfall. This is a one-time 100% condition reset; the normal seasonal recession model remains active after the anchor."
         },
-        "last_refill_utc": "2026-09-19T07:05:00Z",
-        "last_meaningful_refill_utc": "2026-09-19T07:05:00Z",
+        "last_refill_utc": "2026-08-31T15:35:00Z",
+        "last_meaningful_refill_utc": "2026-08-31T15:35:00Z",
         "loss_model": "zero_g_mx2001_et_plus_navajo",
         "decay_percentage_points_per_day": 0.842,
         "eto_inches_per_day": 0.034,
@@ -1094512,14 +1092749,14 @@
         "loss_calibration_note": "Reference rate comes from the unmoved lower Zero G logger; the upper logger moved on 2026-08-08 and is retained only as an exposed/high-loss bound. This reference recession is transferred to all modeled canyons."
       },
       "cumulative_refill_evidence": {
-        "event_count": 41,
+        "event_count": 40,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
         "overflow_ft3": 0,
-        "modeled_loss_ft3": 3331,
+        "modeled_loss_ft3": 1433,
         "loss_since_latest_event_ft3": 0,
         "milestones_utc": {
           "25": null,
@@ -1094546,7 +1092783,7 @@
       "model_signature": "3dfd56e239f93766",
       "area_sq_mi": 3.254,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1105252,7 +1103489,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-30T21:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1105286,13 +1103523,13 @@
       "cumulative_refill_evidence": {
         "event_count": 54,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 10623,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 10618,
         "ratio": 0.2,
         "percent": 20,
         "overflow_ft3": 738247,
-        "modeled_loss_ft3": 72064,
-        "loss_since_latest_event_ft3": 19458,
+        "modeled_loss_ft3": 72069,
+        "loss_since_latest_event_ft3": 19463,
         "milestones_utc": {
           "25": "2026-07-21T09:45:00Z",
           "50": "2026-07-21T09:45:00Z",
@@ -1105321,7 +1103558,7 @@
       "model_signature": "5150cc71d5bedcf0",
       "area_sq_mi": 1.526,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1128992,7 +1127229,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1129026,7 +1127263,7 @@
       "cumulative_refill_evidence": {
         "event_count": 63,
         "period_start_utc": "2026-07-16T08:20:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1129058,7 +1127295,7 @@
       "model_signature": "2554f85b6c6ace3e",
       "area_sq_mi": 0.701,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1163375,7 +1161612,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-31T00:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1163409,12 +1161646,12 @@
       "cumulative_refill_evidence": {
         "event_count": 97,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 1439,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 1438,
         "ratio": 0.27,
         "percent": 27,
         "overflow_ft3": 346304,
-        "modeled_loss_ft3": 7427,
+        "modeled_loss_ft3": 7428,
         "loss_since_latest_event_ft3": 583,
         "milestones_utc": {
           "25": "2026-07-17T04:45:00Z",
@@ -1163444,7 +1161681,7 @@
       "model_signature": "7e9fef3ebfb69343",
       "area_sq_mi": 0.822,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1172641,7 +1170878,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-29T20:55:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1172675,13 +1170912,13 @@
       "cumulative_refill_evidence": {
         "event_count": 60,
         "period_start_utc": "2026-07-16T05:50:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 3215,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 3205,
         "ratio": 0.03,
         "percent": 3,
         "overflow_ft3": 298855,
-        "modeled_loss_ft3": 116724,
-        "loss_since_latest_event_ft3": 32301,
+        "modeled_loss_ft3": 116734,
+        "loss_since_latest_event_ft3": 32312,
         "milestones_utc": {
           "25": "2026-08-29T20:55:00Z",
           "50": "2026-08-29T20:55:00Z",
@@ -1172710,7 +1170947,7 @@
       "model_signature": "827264741cdd7f64",
       "area_sq_mi": 7.028,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1201987,7 +1200224,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-09-22T15:35:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1202021,13 +1200258,13 @@
       "cumulative_refill_evidence": {
         "event_count": 86,
         "period_start_utc": "2026-07-16T05:55:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 37134,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 37120,
         "ratio": 0.24,
         "percent": 24,
         "overflow_ft3": 6538340,
-        "modeled_loss_ft3": 216847,
-        "loss_since_latest_event_ft3": 44444,
+        "modeled_loss_ft3": 216862,
+        "loss_since_latest_event_ft3": 44459,
         "milestones_utc": {
           "25": "2026-07-17T01:25:00Z",
           "50": "2026-07-17T01:25:00Z",
@@ -1202056,7 +1200293,7 @@
       "model_signature": "f7d44ec246ce90d4",
       "area_sq_mi": 3.581,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1215475,7 +1213712,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-31T01:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1215509,13 +1213746,13 @@
       "cumulative_refill_evidence": {
         "event_count": 55,
         "period_start_utc": "2026-07-17T03:00:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 19632,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 19624,
         "ratio": 0.23,
         "percent": 23,
         "overflow_ft3": 2688572,
-        "modeled_loss_ft3": 115299,
-        "loss_since_latest_event_ft3": 31123,
+        "modeled_loss_ft3": 115307,
+        "loss_since_latest_event_ft3": 31131,
         "milestones_utc": {
           "25": "2026-07-21T09:15:00Z",
           "50": "2026-07-21T09:15:00Z",
@@ -1215544,7 +1213781,7 @@
       "model_signature": "f05270fe56ed2c43",
       "area_sq_mi": 0.581,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1233136,7 +1231373,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-09-22T18:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1233170,13 +1231407,13 @@
       "cumulative_refill_evidence": {
         "event_count": 88,
         "period_start_utc": "2026-07-16T10:55:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 5885,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 5883,
         "ratio": 0.3,
         "percent": 30,
         "overflow_ft3": 1320540,
-        "modeled_loss_ft3": 25797,
-        "loss_since_latest_event_ft3": 5642,
+        "modeled_loss_ft3": 25799,
+        "loss_since_latest_event_ft3": 5644,
         "milestones_utc": {
           "25": "2026-07-25T19:40:00Z",
           "50": "2026-07-25T19:40:00Z",
@@ -1233205,7 +1231442,7 @@
       "model_signature": "706e99825657d6f8",
       "area_sq_mi": 0.477,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1239294,7 +1237531,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-30T22:35:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1239328,13 +1237565,13 @@
       "cumulative_refill_evidence": {
         "event_count": 36,
         "period_start_utc": "2026-07-16T06:20:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 3353,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 3352,
         "ratio": 0.19,
         "percent": 19,
         "overflow_ft3": 228446,
-        "modeled_loss_ft3": 18040,
-        "loss_since_latest_event_ft3": 6467,
+        "modeled_loss_ft3": 18042,
+        "loss_since_latest_event_ft3": 6468,
         "milestones_utc": {
           "25": "2026-08-30T22:35:00Z",
           "50": "2026-08-30T22:35:00Z",
@@ -1239363,20 +1237600,451 @@
       "model_signature": "cd534ffbb9ac6c88",
       "area_sq_mi": 4.446,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
-        "maximum_dbz": null,
-        "coverage_percent": {},
-        "spatial_rules": [],
+        "maximum_dbz": 20.5,
+        "dbz_distribution": [
+          {
+            "label": "No echo / <5 dBZ",
+            "minimum_dbz": null,
+            "maximum_dbz_exclusive": 5.0,
+            "percent": 64.7,
+            "area_sq_mi": 2.876
+          },
+          {
+            "label": "5\u2013<10 dBZ",
+            "minimum_dbz": 5.0,
+            "maximum_dbz_exclusive": 10.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "10\u2013<15 dBZ",
+            "minimum_dbz": 10.0,
+            "maximum_dbz_exclusive": 15.0,
+            "percent": 6.3,
+            "area_sq_mi": 0.28
+          },
+          {
+            "label": "15\u2013<20 dBZ",
+            "minimum_dbz": 15.0,
+            "maximum_dbz_exclusive": 20.0,
+            "percent": 12.0,
+            "area_sq_mi": 0.535
+          },
+          {
+            "label": "20\u2013<25 dBZ",
+            "minimum_dbz": 20.0,
+            "maximum_dbz_exclusive": 25.0,
+            "percent": 17.0,
+            "area_sq_mi": 0.755
+          },
+          {
+            "label": "25\u2013<30 dBZ",
+            "minimum_dbz": 25.0,
+            "maximum_dbz_exclusive": 30.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "30\u2013<35 dBZ",
+            "minimum_dbz": 30.0,
+            "maximum_dbz_exclusive": 35.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "35\u2013<40 dBZ",
+            "minimum_dbz": 35.0,
+            "maximum_dbz_exclusive": 40.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "40\u2013<45 dBZ",
+            "minimum_dbz": 40.0,
+            "maximum_dbz_exclusive": 45.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "45\u2013<50 dBZ",
+            "minimum_dbz": 45.0,
+            "maximum_dbz_exclusive": 50.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "50\u2013<55 dBZ",
+            "minimum_dbz": 50.0,
+            "maximum_dbz_exclusive": 55.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "55\u2013<60 dBZ",
+            "minimum_dbz": 55.0,
+            "maximum_dbz_exclusive": 60.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "60\u2013<65 dBZ",
+            "minimum_dbz": 60.0,
+            "maximum_dbz_exclusive": 65.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "65\u2013<70 dBZ",
+            "minimum_dbz": 65.0,
+            "maximum_dbz_exclusive": 70.0,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          },
+          {
+            "label": "70+ dBZ",
+            "minimum_dbz": 70.0,
+            "maximum_dbz_exclusive": null,
+            "percent": 0.0,
+            "area_sq_mi": 0.0
+          }
+        ],
+        "coverage_percent": {
+          "50": 0.0,
+          "55": 0.0,
+          "60": 0.0
+        },
+        "spatial_rules": [
+          {
+            "dbz": 50.0,
+            "minimum_area_sq_mi": 2.223,
+            "minimum_coverage_percent": 50.0,
+            "coverage_percent": 0.0,
+            "covered_area_sq_mi": 0.0,
+            "qualified": false
+          },
+          {
+            "dbz": 55.0,
+            "minimum_area_sq_mi": 1.111,
+            "minimum_coverage_percent": 25.0,
+            "coverage_percent": 0.0,
+            "covered_area_sq_mi": 0.0,
+            "qualified": false
+          },
+          {
+            "dbz": 60.0,
+            "minimum_area_sq_mi": 0.445,
+            "minimum_coverage_percent": 10.0,
+            "coverage_percent": 0.0,
+            "covered_area_sq_mi": 0.0,
+            "qualified": false
+          }
+        ],
         "spatial_gate": false,
-        "frame_basin_rain_inches": 0.0,
-        "frame_rain_volume_ft3": 0,
+        "frame_basin_rain_inches": 0.0004,
+        "frame_rain_volume_ft3": 4476,
         "wet": false,
-        "rain_detected": false,
+        "rain_detected": true,
         "unknown_watershed_percent": 0.0,
         "radar_data_quality": "valid",
         "radar_data_sufficient": true,
-        "grid_dbz": null,
-        "grid_bbox": null
+        "grid_bbox": [
+          -113.5075,
+          37.207499999999996,
+          -113.4325,
+          37.2925
+        ],
+        "frame_utc": "2026-12-18T07:00:00Z",
+        "grid_dbz": [
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -7.5,
+            -7.5,
+            -5.0,
+            4.0,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -1.5,
+            -2.5,
+            -8.0,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            -4.0,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            -2.5
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            16.0
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            17.0,
+            16.5,
+            16.5
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18.5,
+            13.5,
+            null,
+            null,
+            17.0,
+            null
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            18.5,
+            13.5,
+            null,
+            18.0,
+            17.0
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            15.5,
+            20.0,
+            19.5,
+            null,
+            null,
+            18.5,
+            null,
+            null,
+            18.0
+          ],
+          [
+            null,
+            null,
+            null,
+            null,
+            null,
+            20.5,
+            null,
+            14.0,
+            20.0,
+            null,
+            null,
+            null,
+            13.5,
+            null,
+            null
+          ],
+          [
+            null,
+            null,
+            20.0,
+            20.0,
+            null,
+            20.5,
+            20.5,
+            null,
+            14.0,
+            19.5,
+            null,
+            null,
+            18.5,
+            null,
+            null
+          ],
+          [
+            19.0,
+            null,
+            14.0,
+            18.5,
+            20.0,
+            null,
+            20.5,
+            20.5,
+            15.5,
+            14.0,
+            19.5,
+            null,
+            null,
+            18.5,
+            13.5
+          ],
+          [
+            19.0,
+            19.0,
+            18.0,
+            14.0,
+            18.5,
+            null,
+            null,
+            20.5,
+            null,
+            15.5,
+            20.0,
+            19.5,
+            null,
+            -2.5,
+            null
+          ],
+          [
+            null,
+            19.0,
+            null,
+            14.0,
+            14.0,
+            20.0,
+            null,
+            null,
+            20.5,
+            null,
+            14.0,
+            20.0,
+            null,
+            null,
+            -6.0
+          ],
+          [
+            null,
+            null,
+            19.0,
+            18.0,
+            18.0,
+            18.5,
+            20.0,
+            null,
+            20.5,
+            20.5,
+            null,
+            null,
+            null,
+            null,
+            -8.0
+          ],
+          [
+            16.5,
+            null,
+            null,
+            19.0,
+            null,
+            18.0,
+            18.5,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null,
+            null
+          ]
+        ]
       },
       "open_event": null,
       "last_rain_event": {
@@ -1329155,7 +1327823,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-11-17T18:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1329189,13 +1327857,13 @@
       "cumulative_refill_evidence": {
         "event_count": 144,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 22599,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 22596,
         "ratio": 0.81,
         "percent": 81,
         "overflow_ft3": 19122528,
-        "modeled_loss_ft3": 39625,
-        "loss_since_latest_event_ft3": 197,
+        "modeled_loss_ft3": 39627,
+        "loss_since_latest_event_ft3": 200,
         "milestones_utc": {
           "25": "2026-07-17T03:45:00Z",
           "50": "2026-07-17T03:45:00Z",
@@ -1329224,7 +1327892,7 @@
       "model_signature": "c5774006d8524ec9",
       "area_sq_mi": 1.359,
       "latest_analysis": {
-        "frame_utc": "2026-12-18T06:45:00Z",
+        "frame_utc": "2026-12-18T07:00:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1335805,7 +1334473,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2026-12-18T06:50:58Z",
+        "through_utc": "2026-12-18T07:06:46Z",
         "last_meaningful_event_utc": "2026-08-30T21:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1335839,13 +1334507,13 @@
       "cumulative_refill_evidence": {
         "event_count": 42,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2026-12-18T06:50:58Z",
-        "balance_ft3": 12661,
+        "through_utc": "2026-12-18T07:06:46Z",
+        "balance_ft3": 12656,
         "ratio": 0.24,
         "percent": 24,
         "overflow_ft3": 842117,
-        "modeled_loss_ft3": 72057,
-        "loss_since_latest_event_ft3": 25253,
+        "modeled_loss_ft3": 72062,
+        "loss_since_latest_event_ft3": 25258,
         "milestones_utc": {
           "25": "2026-07-21T09:30:00Z",
           "50": "2026-07-21T09:30:00Z",
@@ -1335871,759 +1334539,6 @@
   },
   "earliest_missing_archive_frame_utc": null,
   "frame_ledger": {
-    "2026-12-15T06:45:00Z": {
-      "confirmed": true,
-      "frame_utc": "2026-12-15T06:45:00Z",
-      "processed_utc": "2026-12-15T11:00:45Z",
-      "source": "historical",
-      "summary": {
-        "alcatraz": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "angel-cove": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "black-hole-white-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 352,
-          "maximum_dbz": 12.0,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "cable-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "constrychnine": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "eardley": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "entrajo": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hog-canyons": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hogwarts": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "leprechaun": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "neon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "no-kidding": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "north-fork-iron-wash": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "poe": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "pool-arch": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "quandary": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "the-squeeze": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "upper-greasewood": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "wonderland-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "woody": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "yankee-doodle": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": -4.5,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "zerog": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        }
-      },
-      "wet_canyons": {}
-    },
-    "2026-12-15T06:50:00Z": {
-      "confirmed": true,
-      "frame_utc": "2026-12-15T06:50:00Z",
-      "processed_utc": "2026-12-15T11:00:47Z",
-      "source": "historical",
-      "summary": {
-        "alcatraz": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "angel-cove": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "black-hole-white-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "cable-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "constrychnine": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "eardley": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "entrajo": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hog-canyons": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hogwarts": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "leprechaun": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "neon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "no-kidding": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "north-fork-iron-wash": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "poe": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "pool-arch": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "quandary": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "the-squeeze": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "upper-greasewood": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "wonderland-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "woody": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "yankee-doodle": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "zerog": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        }
-      },
-      "wet_canyons": {}
-    },
-    "2026-12-15T06:55:00Z": {
-      "confirmed": true,
-      "frame_utc": "2026-12-15T06:55:00Z",
-      "processed_utc": "2026-12-15T11:00:48Z",
-      "source": "historical",
-      "summary": {
-        "alcatraz": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "angel-cove": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "black-hole-white-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "cable-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "constrychnine": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "eardley": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "entrajo": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hog-canyons": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "hogwarts": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "leprechaun": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "neon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "no-kidding": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "north-fork-iron-wash": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "poe": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "pool-arch": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "quandary": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "the-squeeze": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "upper-greasewood": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "wonderland-canyon": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "woody": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "yankee-doodle": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        },
-        "zerog": {
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "maximum_dbz": null,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true,
-          "rain_detected": false,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false
-        }
-      },
-      "wet_canyons": {}
-    },
     "2026-12-15T07:00:00Z": {
       "confirmed": true,
       "frame_utc": "2026-12-15T07:00:00Z",
@@ -1545109,7 +1543024,7 @@
       "frame_utc": "2026-12-18T03:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:38Z",
+      "processed_utc": "2026-12-18T07:06:21Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1545360,7 +1543275,7 @@
       "frame_utc": "2026-12-18T03:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:39Z",
+      "processed_utc": "2026-12-18T07:06:21Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1545611,7 +1543526,7 @@
       "frame_utc": "2026-12-18T03:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:39Z",
+      "processed_utc": "2026-12-18T07:06:22Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1545862,7 +1543777,7 @@
       "frame_utc": "2026-12-18T03:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:39Z",
+      "processed_utc": "2026-12-18T07:06:22Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1546113,7 +1544028,7 @@
       "frame_utc": "2026-12-18T03:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:40Z",
+      "processed_utc": "2026-12-18T07:06:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1546364,7 +1544279,7 @@
       "frame_utc": "2026-12-18T03:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:40Z",
+      "processed_utc": "2026-12-18T07:06:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1546615,7 +1544530,7 @@
       "frame_utc": "2026-12-18T03:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:41Z",
+      "processed_utc": "2026-12-18T07:06:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1546866,7 +1544781,7 @@
       "frame_utc": "2026-12-18T03:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:41Z",
+      "processed_utc": "2026-12-18T07:06:24Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1547117,7 +1545032,7 @@
       "frame_utc": "2026-12-18T03:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:41Z",
+      "processed_utc": "2026-12-18T07:06:24Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1547368,7 +1545283,7 @@
       "frame_utc": "2026-12-18T03:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:42Z",
+      "processed_utc": "2026-12-18T07:06:25Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1547619,7 +1545534,7 @@
       "frame_utc": "2026-12-18T03:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:42Z",
+      "processed_utc": "2026-12-18T07:06:25Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1547870,7 +1545785,7 @@
       "frame_utc": "2026-12-18T03:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:42Z",
+      "processed_utc": "2026-12-18T07:06:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1548121,7 +1546036,7 @@
       "frame_utc": "2026-12-18T04:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:43Z",
+      "processed_utc": "2026-12-18T07:06:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1548372,7 +1546287,7 @@
       "frame_utc": "2026-12-18T04:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:43Z",
+      "processed_utc": "2026-12-18T07:06:27Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1548623,7 +1546538,7 @@
       "frame_utc": "2026-12-18T04:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:44Z",
+      "processed_utc": "2026-12-18T07:06:27Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1548874,7 +1546789,7 @@
       "frame_utc": "2026-12-18T04:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:44Z",
+      "processed_utc": "2026-12-18T07:06:28Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1549125,7 +1547040,7 @@
       "frame_utc": "2026-12-18T04:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:44Z",
+      "processed_utc": "2026-12-18T07:06:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1549376,7 +1547291,7 @@
       "frame_utc": "2026-12-18T04:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:45Z",
+      "processed_utc": "2026-12-18T07:06:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1549627,7 +1547542,7 @@
       "frame_utc": "2026-12-18T04:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:45Z",
+      "processed_utc": "2026-12-18T07:06:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1549878,7 +1547793,7 @@
       "frame_utc": "2026-12-18T04:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:45Z",
+      "processed_utc": "2026-12-18T07:06:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1550129,7 +1548044,7 @@
       "frame_utc": "2026-12-18T04:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:46Z",
+      "processed_utc": "2026-12-18T07:06:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1550380,7 +1548295,7 @@
       "frame_utc": "2026-12-18T04:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:46Z",
+      "processed_utc": "2026-12-18T07:06:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1550631,7 +1548546,7 @@
       "frame_utc": "2026-12-18T04:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:47Z",
+      "processed_utc": "2026-12-18T07:06:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1550882,7 +1548797,7 @@
       "frame_utc": "2026-12-18T04:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:47Z",
+      "processed_utc": "2026-12-18T07:06:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1551133,7 +1549048,7 @@
       "frame_utc": "2026-12-18T05:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:47Z",
+      "processed_utc": "2026-12-18T07:06:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1551384,7 +1549299,7 @@
       "frame_utc": "2026-12-18T05:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:48Z",
+      "processed_utc": "2026-12-18T07:06:33Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1551635,7 +1549550,7 @@
       "frame_utc": "2026-12-18T05:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:48Z",
+      "processed_utc": "2026-12-18T07:06:33Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1551886,7 +1549801,7 @@
       "frame_utc": "2026-12-18T05:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:48Z",
+      "processed_utc": "2026-12-18T07:06:34Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1552137,7 +1550052,7 @@
       "frame_utc": "2026-12-18T05:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:49Z",
+      "processed_utc": "2026-12-18T07:06:34Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1552388,7 +1550303,7 @@
       "frame_utc": "2026-12-18T05:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:49Z",
+      "processed_utc": "2026-12-18T07:06:35Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1552639,7 +1550554,7 @@
       "frame_utc": "2026-12-18T05:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:49Z",
+      "processed_utc": "2026-12-18T07:06:36Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1552890,7 +1550805,7 @@
       "frame_utc": "2026-12-18T05:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:50Z",
+      "processed_utc": "2026-12-18T07:06:36Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1553141,7 +1551056,7 @@
       "frame_utc": "2026-12-18T05:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:50Z",
+      "processed_utc": "2026-12-18T07:06:37Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1553392,7 +1551307,7 @@
       "frame_utc": "2026-12-18T05:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:51Z",
+      "processed_utc": "2026-12-18T07:06:37Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1553643,7 +1551558,7 @@
       "frame_utc": "2026-12-18T05:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:51Z",
+      "processed_utc": "2026-12-18T07:06:38Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1553894,7 +1551809,7 @@
       "frame_utc": "2026-12-18T05:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:51Z",
+      "processed_utc": "2026-12-18T07:06:38Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1554145,7 +1552060,7 @@
       "frame_utc": "2026-12-18T06:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:52Z",
+      "processed_utc": "2026-12-18T07:06:39Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1554396,7 +1552311,7 @@
       "frame_utc": "2026-12-18T06:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:52Z",
+      "processed_utc": "2026-12-18T07:06:39Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1554647,7 +1552562,7 @@
       "frame_utc": "2026-12-18T06:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:52Z",
+      "processed_utc": "2026-12-18T07:06:40Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1554898,7 +1552813,7 @@
       "frame_utc": "2026-12-18T06:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:53Z",
+      "processed_utc": "2026-12-18T07:06:40Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1555149,7 +1553064,7 @@
       "frame_utc": "2026-12-18T06:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:53Z",
+      "processed_utc": "2026-12-18T07:06:41Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1555400,7 +1553315,7 @@
       "frame_utc": "2026-12-18T06:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:53Z",
+      "processed_utc": "2026-12-18T07:06:41Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1555651,7 +1553566,7 @@
       "frame_utc": "2026-12-18T06:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:54Z",
+      "processed_utc": "2026-12-18T07:06:42Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1555902,7 +1553817,7 @@
       "frame_utc": "2026-12-18T06:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2026-12-18T06:50:54Z",
+      "processed_utc": "2026-12-18T07:06:42Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1556151,9 +1554066,9 @@
     },
     "2026-12-18T06:40:00Z": {
       "frame_utc": "2026-12-18T06:40:00Z",
-      "source": "provisional",
-      "confirmed": false,
-      "processed_utc": "2026-12-18T06:50:54Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2026-12-18T07:06:43Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1556402,9 +1554317,9 @@
     },
     "2026-12-18T06:45:00Z": {
       "frame_utc": "2026-12-18T06:45:00Z",
-      "source": "provisional",
-      "confirmed": false,
-      "processed_utc": "2026-12-18T06:50:55Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2026-12-18T07:06:43Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1556650,12 +1554565,926 @@
         }
       },
       "wet_canyons": {}
+    },
+    "2026-12-18T06:50:00Z": {
+      "frame_utc": "2026-12-18T06:50:00Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2026-12-18T07:06:44Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {}
+    },
+    "2026-12-18T06:55:00Z": {
+      "frame_utc": "2026-12-18T06:55:00Z",
+      "source": "provisional",
+      "confirmed": false,
+      "processed_utc": "2026-12-18T07:06:44Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {}
+    },
+    "2026-12-18T07:00:00Z": {
+      "frame_utc": "2026-12-18T07:00:00Z",
+      "source": "provisional",
+      "confirmed": false,
+      "processed_utc": "2026-12-18T07:06:45Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": 20.5,
+          "frame_basin_rain_inches": 0.0004,
+          "frame_rain_volume_ft3": 4476,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": true,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {
+        "yankee-doodle": {
+          "analysis": {
+            "maximum_dbz": 20.5,
+            "dbz_distribution": [
+              {
+                "label": "No echo / <5 dBZ",
+                "minimum_dbz": null,
+                "maximum_dbz_exclusive": 5.0,
+                "percent": 64.7,
+                "area_sq_mi": 2.876
+              },
+              {
+                "label": "5\u2013<10 dBZ",
+                "minimum_dbz": 5.0,
+                "maximum_dbz_exclusive": 10.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "10\u2013<15 dBZ",
+                "minimum_dbz": 10.0,
+                "maximum_dbz_exclusive": 15.0,
+                "percent": 6.3,
+                "area_sq_mi": 0.28
+              },
+              {
+                "label": "15\u2013<20 dBZ",
+                "minimum_dbz": 15.0,
+                "maximum_dbz_exclusive": 20.0,
+                "percent": 12.0,
+                "area_sq_mi": 0.535
+              },
+              {
+                "label": "20\u2013<25 dBZ",
+                "minimum_dbz": 20.0,
+                "maximum_dbz_exclusive": 25.0,
+                "percent": 17.0,
+                "area_sq_mi": 0.755
+              },
+              {
+                "label": "25\u2013<30 dBZ",
+                "minimum_dbz": 25.0,
+                "maximum_dbz_exclusive": 30.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "30\u2013<35 dBZ",
+                "minimum_dbz": 30.0,
+                "maximum_dbz_exclusive": 35.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "35\u2013<40 dBZ",
+                "minimum_dbz": 35.0,
+                "maximum_dbz_exclusive": 40.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "40\u2013<45 dBZ",
+                "minimum_dbz": 40.0,
+                "maximum_dbz_exclusive": 45.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "45\u2013<50 dBZ",
+                "minimum_dbz": 45.0,
+                "maximum_dbz_exclusive": 50.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "50\u2013<55 dBZ",
+                "minimum_dbz": 50.0,
+                "maximum_dbz_exclusive": 55.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "55\u2013<60 dBZ",
+                "minimum_dbz": 55.0,
+                "maximum_dbz_exclusive": 60.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "60\u2013<65 dBZ",
+                "minimum_dbz": 60.0,
+                "maximum_dbz_exclusive": 65.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "65\u2013<70 dBZ",
+                "minimum_dbz": 65.0,
+                "maximum_dbz_exclusive": 70.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "70+ dBZ",
+                "minimum_dbz": 70.0,
+                "maximum_dbz_exclusive": null,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              }
+            ],
+            "coverage_percent": {
+              "50": 0.0,
+              "55": 0.0,
+              "60": 0.0
+            },
+            "spatial_rules": [
+              {
+                "dbz": 50.0,
+                "minimum_area_sq_mi": 2.223,
+                "minimum_coverage_percent": 50.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 55.0,
+                "minimum_area_sq_mi": 1.111,
+                "minimum_coverage_percent": 25.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 60.0,
+                "minimum_area_sq_mi": 0.445,
+                "minimum_coverage_percent": 10.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              }
+            ],
+            "spatial_gate": false,
+            "frame_basin_rain_inches": 0.0004,
+            "frame_rain_volume_ft3": 4476,
+            "wet": false,
+            "rain_detected": true,
+            "unknown_watershed_percent": 0.0,
+            "radar_data_quality": "valid",
+            "radar_data_sufficient": true,
+            "grid_bbox": [
+              -113.5075,
+              37.207499999999996,
+              -113.4325,
+              37.2925
+            ],
+            "frame_utc": "2026-12-18T07:00:00Z"
+          },
+          "grid_dbz_zlib": "eNrFk1EOwiAMhi8EhE5x9SzLbrD45v1tO1GohQV98GF/stB+7V/Kstzu2+aa4ueQnpJCdGf6WrGrO2CNyCjMA7c4seBHjw2Y77mxq1CBv9psClxC/BEGM42DOElkFAbIiScSRfzapiIC3ysTD2GQKGeKHH6t+0H924URItfmTRGiLlUZrmAS/s4RmCJ22yMYnccyHLMvRRTDTSL3mGG7yCRfRNOwMUJ5XaVN3Z4xpP4IvV7aoj3sGTbf5n6bssCKWOwPNrKtt7k+AFwdqAY=",
+          "rain_grid_zlib": "eNrt00sOgCAMBNALETNF8XMW4/2voUkRKNQaXLsg3djHZNR9xwD38Rzu3+4/wPoNALa4382APO8EBexL01IgipotAQs/HnhMCluYzxhozuZcmPK2oL+vdH+oPI19ysgkaGw2vInfHVj+lVzwaVB7kVqJUXOuQsmudvladt2uCHsP/1p5S8YP3SmBBWv+qscJh5fr9w=="
+        }
+      }
     }
   },
   "health": {
     "ok": true,
-    "message": "All expected five-minute radar frames are archive-confirmed through 2026-12-18T06:35:00Z. 0 archive frames are missing. 10 newer live frames are awaiting archive confirmation.",
-    "latest_iem_frame_utc": "2026-12-18T06:45:00Z",
+    "message": "All expected five-minute radar frames are archive-confirmed through 2026-12-18T06:50:00Z. 0 archive frames are missing. 10 newer live frames are awaiting archive confirmation.",
+    "latest_iem_frame_utc": "2026-12-18T07:00:00Z",
     "archive_confirmation_delay_minutes": 10,
     "missing_archive_frame_count": 0,
     "stale_missing_archive_frame_count": 0,
@@ -1749080,13 +1747909,13 @@
       "source_commit": "cd0cb928e2fb38ed47017c694fb748f6cdfc2951"
     }
   },
-  "last_checked_utc": "2026-12-18T06:50:55Z",
+  "last_checked_utc": "2026-12-18T07:06:45Z",
   "last_run_trigger": "workflow_dispatch",
   "last_scheduled_run_utc": "2026-12-14T13:55:30Z",
-  "latest_archive_confirmed_frame_utc": "2026-12-18T06:35:00Z",
-  "latest_frame_utc": "2026-12-18T06:45:00Z",
-  "latest_provisional_frame_utc": "2026-12-18T06:45:00Z",
-  "ledger_started_utc": "2026-12-15T06:45:00Z",
+  "latest_archive_confirmed_frame_utc": "2026-12-18T06:50:00Z",
+  "latest_frame_utc": "2026-12-18T07:00:00Z",
+  "latest_provisional_frame_utc": "2026-12-18T07:00:00Z",
+  "ledger_started_utc": "2026-12-15T07:00:00Z",
   "manual_replay_from_utc": null,
   "missing_archive_frames_utc": [],
   "monitoring_started_utc": "2026-07-22T22:15:00Z",
