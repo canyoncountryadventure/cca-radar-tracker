@@ -135,8 +135,8 @@
     }
   },
   "health_notification": {
-    "last_email_sent_utc": "2026-12-17T03:00:52Z",
-    "last_missing_signature": "2026-12-17T00:55:00Z",
+    "last_email_sent_utc": "2026-12-18T02:52:46Z",
+    "last_missing_signature": "2026-12-18T01:50:00Z",
     "missing_count": 1,
     "recipient": "canyoncountryadventure@gmail.com"
   },
