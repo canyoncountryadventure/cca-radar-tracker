@@ -135,9 +135,9 @@
     }
   },
   "health_notification": {
-    "last_email_sent_utc": "2026-12-20T12:55:41Z",
-    "last_missing_signature": "2026-12-20T11:20:00Z",
-    "missing_count": 1,
+    "last_email_sent_utc": "2026-12-23T13:40:22Z",
+    "last_missing_signature": "2026-12-23T08:05:00Z|2026-12-23T08:10:00Z|2026-12-23T08:15:00Z|2026-12-23T08:20:00Z|2026-12-23T08:25:00Z|2026-12-23T08:30:00Z|2026-12-23T08:35:00Z|2026-12-23T08:40:00Z|2026-12-23T08:45:00Z|2026-12-23T08:50:00Z|2026-12-23T08:55:00Z|2026-12-23T09:00:00Z|2026-12-23T09:05:00Z|2026-12-23T09:10:00Z|2026-12-23T09:15:00Z|2026-12-23T09:20:00Z",
+    "missing_count": 16,
     "recipient": "canyoncountryadventure@gmail.com"
   },
   "schema_version": 1
