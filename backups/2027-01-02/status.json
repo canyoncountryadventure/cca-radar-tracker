@@ -6,7 +6,7 @@
       "model_signature": "b7aa76d478b36eaf",
       "area_sq_mi": 8.887,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -21480,7 +21480,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -21514,7 +21514,7 @@
       "cumulative_refill_evidence": {
         "event_count": 54,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -21549,7 +21549,7 @@
       "model_signature": "c04a664aa7ede4bb",
       "area_sq_mi": 1.399,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -26256,7 +26256,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-24T00:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -26290,7 +26290,7 @@
       "cumulative_refill_evidence": {
         "event_count": 47,
         "period_start_utc": "2026-07-17T01:10:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -26325,7 +26325,7 @@
       "model_signature": "08299c603300e4b8",
       "area_sq_mi": 262.582,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -850928,7 +850928,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-07-22T05:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -850962,7 +850962,7 @@
       "cumulative_refill_evidence": {
         "event_count": 141,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -850997,7 +850997,7 @@
       "model_signature": "cc1087494960237e",
       "area_sq_mi": 3.89,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -867455,7 +867455,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-29T20:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -867489,7 +867489,7 @@
       "cumulative_refill_evidence": {
         "event_count": 73,
         "period_start_utc": "2026-07-16T06:00:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -867524,7 +867524,7 @@
       "model_signature": "6dec4bd06db4841f",
       "area_sq_mi": 0.365,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -870672,7 +870672,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-23T01:20:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -870706,7 +870706,7 @@
       "cumulative_refill_evidence": {
         "event_count": 36,
         "period_start_utc": "2026-07-17T01:20:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -870741,7 +870741,7 @@
       "model_signature": "31ead494ddc1c3ba",
       "area_sq_mi": 77.36,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -970317,7 +970317,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-31T01:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -970351,7 +970351,7 @@
       "cumulative_refill_evidence": {
         "event_count": 88,
         "period_start_utc": "2026-07-16T11:25:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -970386,7 +970386,7 @@
       "model_signature": "34afd8ea1effb390",
       "area_sq_mi": 1.786,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1007397,7 +1007397,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-07-22T04:30:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1007431,7 +1007431,7 @@
       "cumulative_refill_evidence": {
         "event_count": 108,
         "period_start_utc": "2026-07-16T20:40:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1007466,7 +1007466,7 @@
       "model_signature": "2a3cf369373e1a51",
       "area_sq_mi": 1.488,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1013141,7 +1013141,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1013175,7 +1013175,7 @@
       "cumulative_refill_evidence": {
         "event_count": 40,
         "period_start_utc": "2026-07-16T05:40:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1013207,7 +1013207,7 @@
       "model_signature": "236e1696ea8f87fa",
       "area_sq_mi": 0.188,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1020264,7 +1020264,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1020298,7 +1020298,7 @@
       "cumulative_refill_evidence": {
         "event_count": 34,
         "period_start_utc": "2026-07-16T05:35:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1020333,7 +1020333,7 @@
       "model_signature": "0fa08cdfd258847d",
       "area_sq_mi": 1.117,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1024659,7 +1024659,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-07-24T23:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1024693,7 +1024693,7 @@
       "cumulative_refill_evidence": {
         "event_count": 39,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1024728,7 +1024728,7 @@
       "model_signature": "a9291232a94d24e3",
       "area_sq_mi": 6.265,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1066424,7 +1066424,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-10-22T10:15:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1066458,13 +1066458,13 @@
       "cumulative_refill_evidence": {
         "event_count": 79,
         "period_start_utc": "2026-07-16T09:20:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
-        "balance_ft3": 37725,
+        "through_utc": "2027-01-02T05:28:43Z",
+        "balance_ft3": 37712,
         "ratio": 0.34,
         "percent": 34,
         "overflow_ft3": 50899,
-        "modeled_loss_ft3": 122907,
-        "loss_since_latest_event_ft3": 29066,
+        "modeled_loss_ft3": 122920,
+        "loss_since_latest_event_ft3": 29078,
         "milestones_utc": {
           "25": "2026-08-31T00:00:00Z",
           "50": "2026-08-31T00:00:00Z",
@@ -1066493,7 +1066493,7 @@
       "model_signature": "09a9d5343e966f2b",
       "area_sq_mi": 0.34,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1070916,7 +1070916,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1070950,7 +1070950,7 @@
       "cumulative_refill_evidence": {
         "event_count": 38,
         "period_start_utc": "2026-07-16T05:30:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1070982,7 +1070982,7 @@
       "model_signature": "3dfd56e239f93766",
       "area_sq_mi": 3.254,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1078900,7 +1078900,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-30T21:45:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1078934,7 +1078934,7 @@
       "cumulative_refill_evidence": {
         "event_count": 50,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1078969,7 +1078969,7 @@
       "model_signature": "5150cc71d5bedcf0",
       "area_sq_mi": 1.526,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1099725,7 +1099725,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": null,
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1099759,7 +1099759,7 @@
       "cumulative_refill_evidence": {
         "event_count": 58,
         "period_start_utc": "2026-07-16T08:20:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1099791,7 +1099791,7 @@
       "model_signature": "2554f85b6c6ace3e",
       "area_sq_mi": 0.701,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1127595,7 +1127595,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-31T00:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1127629,8 +1127629,8 @@
       "cumulative_refill_evidence": {
         "event_count": 84,
         "period_start_utc": "2026-07-17T00:10:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
-        "balance_ft3": 679,
+        "through_utc": "2027-01-02T05:28:43Z",
+        "balance_ft3": 678,
         "ratio": 0.13,
         "percent": 13,
         "overflow_ft3": 346304,
@@ -1127664,7 +1127664,7 @@
       "model_signature": "7e9fef3ebfb69343",
       "area_sq_mi": 0.822,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1133879,7 +1133879,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-29T20:55:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1133913,7 +1133913,7 @@
       "cumulative_refill_evidence": {
         "event_count": 54,
         "period_start_utc": "2026-07-16T05:50:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1133948,7 +1133948,7 @@
       "model_signature": "827264741cdd7f64",
       "area_sq_mi": 7.028,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1155099,7 +1155099,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-30T20:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1155133,7 +1155133,7 @@
       "cumulative_refill_evidence": {
         "event_count": 79,
         "period_start_utc": "2026-07-16T05:55:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1155168,7 +1155168,7 @@
       "model_signature": "f7d44ec246ce90d4",
       "area_sq_mi": 3.581,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1164472,7 +1164472,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-31T01:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1164506,7 +1164506,7 @@
       "cumulative_refill_evidence": {
         "event_count": 50,
         "period_start_utc": "2026-07-17T03:00:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1164541,7 +1164541,7 @@
       "model_signature": "f05270fe56ed2c43",
       "area_sq_mi": 0.581,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1179042,7 +1179042,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-24T23:25:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1179076,7 +1179076,7 @@
       "cumulative_refill_evidence": {
         "event_count": 82,
         "period_start_utc": "2026-07-16T10:55:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1179111,7 +1179111,7 @@
       "model_signature": "706e99825657d6f8",
       "area_sq_mi": 0.477,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1184366,7 +1184366,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-30T22:35:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1184400,13 +1184400,13 @@
       "cumulative_refill_evidence": {
         "event_count": 34,
         "period_start_utc": "2026-07-16T06:20:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
-        "balance_ft3": 1154,
+        "through_utc": "2027-01-02T05:28:43Z",
+        "balance_ft3": 1152,
         "ratio": 0.07,
         "percent": 7,
         "overflow_ft3": 228446,
-        "modeled_loss_ft3": 20239,
-        "loss_since_latest_event_ft3": 8666,
+        "modeled_loss_ft3": 20241,
+        "loss_since_latest_event_ft3": 8668,
         "milestones_utc": {
           "25": "2026-08-30T22:35:00Z",
           "50": "2026-08-30T22:35:00Z",
@@ -1184435,7 +1184435,7 @@
       "model_signature": "cd534ffbb9ac6c88",
       "area_sq_mi": 4.446,
       "latest_analysis": {
-        "maximum_dbz": 31.5,
+        "maximum_dbz": 30.0,
         "dbz_distribution": [
           {
             "label": "No echo / <5 dBZ",
@@ -1184469,22 +1184469,22 @@
             "label": "20\u2013<25 dBZ",
             "minimum_dbz": 20.0,
             "maximum_dbz_exclusive": 25.0,
-            "percent": 3.6,
-            "area_sq_mi": 0.16
+            "percent": 15.3,
+            "area_sq_mi": 0.68
           },
           {
             "label": "25\u2013<30 dBZ",
             "minimum_dbz": 25.0,
             "maximum_dbz_exclusive": 30.0,
-            "percent": 71.8,
-            "area_sq_mi": 3.193
+            "percent": 84.7,
+            "area_sq_mi": 3.764
           },
           {
             "label": "30\u2013<35 dBZ",
             "minimum_dbz": 30.0,
             "maximum_dbz_exclusive": 35.0,
-            "percent": 24.6,
-            "area_sq_mi": 1.093
+            "percent": 0.0,
+            "area_sq_mi": 0.001
           },
           {
             "label": "35\u2013<40 dBZ",
@@ -1184575,8 +1184575,8 @@
           }
         ],
         "spatial_gate": false,
-        "frame_basin_rain_inches": 0.0061,
-        "frame_rain_volume_ft3": 63099,
+        "frame_basin_rain_inches": 0.0043,
+        "frame_rain_volume_ft3": 44464,
         "wet": true,
         "rain_detected": true,
         "unknown_watershed_percent": 0.0,
@@ -1184588,306 +1184588,306 @@
           -113.4325,
           37.2925
         ],
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "grid_dbz": [
           [
-            29.0,
-            26.5,
-            30.5,
-            28.5,
-            30.0,
-            31.5,
-            28.5,
-            28.5,
-            30.0,
-            27.0,
-            26.0,
-            30.5,
-            29.0,
-            27.0,
-            30.0
-          ],
-          [
-            32.5,
             25.5,
-            30.0,
-            26.5,
-            29.0,
-            29.0,
-            28.5,
-            28.5,
-            28.0,
-            26.5,
-            27.0,
-            29.0,
-            29.0,
-            30.5,
-            33.0
-          ],
-          [
-            28.0,
-            27.0,
-            29.5,
+            27.5,
             28.0,
             27.5,
-            28.5,
-            26.5,
             30.5,
-            28.5,
-            31.5,
-            30.5,
-            28.5,
-            29.0,
-            32.0,
-            27.5
-          ],
-          [
+            24.5,
             28.0,
-            29.5,
+            28.0,
+            30.0,
+            27.5,
             26.0,
-            30.0,
-            29.5,
-            29.0,
-            27.5,
-            27.5,
-            32.0,
-            28.5,
-            32.0,
-            30.5,
-            30.5,
-            23.5,
-            29.5
-          ],
-          [
-            29.0,
-            33.0,
-            26.5,
-            31.5,
-            27.0,
-            30.0,
-            30.5,
-            30.5,
+            24.5,
+            22.5,
             26.0,
-            31.5,
-            30.0,
-            32.5,
-            28.5,
-            28.0,
-            29.5
-          ],
-          [
-            27.5,
-            29.0,
-            31.5,
-            28.5,
-            27.5,
-            29.0,
-            27.5,
-            34.0,
-            30.5,
-            30.0,
-            28.5,
-            28.5,
-            30.5,
-            28.0,
-            27.5
-          ],
-          [
-            27.5,
-            27.0,
-            28.0,
-            27.0,
-            30.5,
-            28.5,
-            27.5,
-            27.5,
-            27.5,
-            28.5,
-            30.5,
-            30.0,
-            32.5,
-            29.0,
             24.0
           ],
           [
-            29.0,
-            27.5,
-            29.5,
-            29.5,
-            27.0,
-            27.0,
-            27.5,
-            27.5,
-            27.0,
             28.5,
-            29.5,
             25.0,
-            25.0,
-            22.0,
-            27.0
-          ],
-          [
-            33.0,
             30.0,
-            32.5,
-            29.0,
-            27.5,
-            27.5,
-            29.5,
             28.0,
-            28.5,
+            25.5,
+            28.0,
             27.0,
-            27.0,
-            24.5,
-            28.5,
-            26.0,
-            25.0
-          ],
-          [
-            29.0,
-            31.5,
-            30.5,
-            29.5,
-            28.5,
-            28.5,
-            26.5,
-            26.0,
-            29.5,
-            27.0,
-            28.5,
-            28.5,
+            25.0,
+            25.5,
             24.0,
-            33.0,
+            24.5,
+            26.5,
+            26.5,
+            23.5,
             26.0
           ],
           [
-            29.5,
-            32.0,
-            29.0,
-            33.0,
+            24.5,
+            24.5,
+            28.0,
+            30.0,
+            28.0,
             25.5,
-            26.5,
             27.0,
+            23.5,
             27.0,
-            30.5,
-            27.5,
-            31.5,
-            31.5,
-            26.5,
-            28.5,
-            29.0
-          ],
-          [
-            28.0,
-            29.0,
-            29.0,
-            26.5,
-            31.5,
             24.5,
-            30.0,
-            30.0,
-            29.5,
-            30.5,
-            27.5,
-            31.5,
-            28.0,
             26.5,
-            26.5
-          ],
-          [
-            30.0,
-            26.5,
-            24.5,
-            30.5,
-            28.5,
-            27.5,
+            22.0,
             29.0,
             26.0,
-            30.5,
-            26.0,
-            24.0,
-            29.5,
+            28.5
+          ],
+          [
+            27.0,
+            28.0,
+            28.0,
+            28.5,
+            27.0,
+            25.0,
+            28.0,
             28.0,
             25.0,
+            24.5,
+            22.0,
+            23.0,
+            23.5,
+            28.0,
+            27.0
+          ],
+          [
+            23.5,
+            27.0,
+            24.5,
+            26.5,
+            25.0,
+            26.5,
+            24.5,
+            26.5,
+            24.5,
+            24.5,
+            27.0,
+            24.5,
+            25.0,
+            25.0,
+            27.0
+          ],
+          [
+            26.0,
+            30.0,
+            25.5,
+            27.0,
+            28.0,
+            26.0,
+            29.5,
+            28.0,
+            24.0,
+            26.5,
+            27.0,
+            27.0,
+            25.0,
+            27.5,
+            29.5
+          ],
+          [
+            34.5,
+            28.5,
+            27.0,
+            26.0,
+            27.5,
+            26.0,
+            26.5,
+            26.5,
+            26.0,
+            26.0,
+            28.5,
+            25.0,
+            27.0,
+            30.0,
             27.5
           ],
           [
-            29.0,
-            29.5,
-            26.5,
-            29.5,
-            26.0,
-            26.5,
-            28.5,
-            30.0,
-            29.0,
             27.5,
             26.5,
+            28.0,
+            26.5,
+            24.0,
+            26.0,
+            25.0,
+            25.0,
+            23.5,
+            28.0,
+            26.5,
+            21.5,
+            25.0,
             25.5,
-            28.5,
+            27.0
+          ],
+          [
+            32.0,
+            29.0,
+            26.5,
+            25.0,
+            26.0,
+            24.5,
+            25.0,
+            25.5,
+            26.0,
+            29.0,
+            24.0,
+            25.5,
+            25.0,
+            29.5,
+            27.0
+          ],
+          [
+            23.5,
+            30.5,
             27.0,
+            26.0,
+            27.0,
+            24.5,
+            26.0,
+            26.5,
+            26.0,
+            25.5,
+            23.5,
+            23.5,
+            24.5,
+            23.0,
+            25.0
+          ],
+          [
+            26.5,
+            30.0,
+            28.0,
+            29.0,
+            26.5,
+            28.5,
+            28.0,
+            27.0,
+            20.5,
+            24.0,
+            28.0,
+            28.0,
+            24.5,
+            25.0,
             26.5
           ],
           [
-            28.0,
-            29.0,
-            26.0,
-            29.0,
-            32.0,
             30.5,
-            27.5,
-            28.5,
-            25.5,
-            32.0,
-            25.0,
-            25.0,
-            27.5,
             24.5,
+            26.5,
+            28.5,
+            24.5,
+            28.5,
+            27.0,
+            27.0,
+            27.5,
+            28.0,
+            24.0,
+            26.5,
+            25.0,
+            25.0,
             25.0
           ],
           [
             26.5,
             29.0,
-            25.5,
-            24.0,
-            27.5,
-            29.0,
-            32.0,
-            25.5,
             26.5,
-            25.5,
-            30.5,
-            25.0,
+            28.5,
             27.0,
             26.5,
-            20.5
+            23.5,
+            28.5,
+            25.5,
+            25.5,
+            26.0,
+            23.0,
+            24.5,
+            24.0,
+            26.0
           ],
           [
-            23.5,
+            27.0,
+            29.5,
+            29.0,
+            28.0,
+            26.0,
+            28.0,
+            28.5,
+            28.0,
+            25.5,
+            27.0,
             25.0,
             25.5,
+            25.0,
+            25.5,
+            25.5
+          ],
+          [
             28.0,
-            24.5,
+            27.0,
             28.5,
-            27.5,
-            29.0,
-            29.5,
-            27.5,
-            29.5,
-            30.5,
+            26.0,
+            28.5,
             23.5,
             28.0,
-            28.0
+            28.5,
+            29.5,
+            27.5,
+            26.0,
+            27.0,
+            28.0,
+            25.0,
+            24.0
+          ],
+          [
+            28.5,
+            25.5,
+            25.5,
+            25.5,
+            30.0,
+            26.0,
+            29.0,
+            26.5,
+            27.5,
+            27.5,
+            27.5,
+            29.0,
+            26.0,
+            26.5,
+            26.0
+          ],
+          [
+            26.0,
+            26.0,
+            23.5,
+            29.0,
+            29.5,
+            28.0,
+            28.5,
+            28.5,
+            28.0,
+            27.5,
+            27.5,
+            27.5,
+            25.0,
+            25.5,
+            26.0
           ]
         ]
       },
       "open_event": {
         "start_utc": "2027-01-02T03:55:00Z",
-        "end_utc": "2027-01-02T04:45:00Z",
-        "last_rain_utc": "2027-01-02T04:45:00Z",
-        "frames": 11,
-        "rain_frames": 11,
-        "wet_frames": 8,
+        "end_utc": "2027-01-02T05:05:00Z",
+        "last_rain_utc": "2027-01-02T05:05:00Z",
+        "frames": 15,
+        "rain_frames": 15,
+        "wet_frames": 12,
         "peak_dbz": 31.5,
         "peak_dbz_distribution": [
           {
@@ -1184922,22 +1184922,22 @@
             "label": "20\u2013<25 dBZ",
             "minimum_dbz": 20.0,
             "maximum_dbz_exclusive": 25.0,
-            "percent": 3.6,
-            "area_sq_mi": 0.16
+            "percent": 5.3,
+            "area_sq_mi": 0.236
           },
           {
             "label": "25\u2013<30 dBZ",
             "minimum_dbz": 25.0,
             "maximum_dbz_exclusive": 30.0,
-            "percent": 71.8,
-            "area_sq_mi": 3.193
+            "percent": 87.6,
+            "area_sq_mi": 3.895
           },
           {
             "label": "30\u2013<35 dBZ",
             "minimum_dbz": 30.0,
             "maximum_dbz_exclusive": 35.0,
-            "percent": 24.6,
-            "area_sq_mi": 1.093
+            "percent": 7.1,
+            "area_sq_mi": 0.315
           },
           {
             "label": "35\u2013<40 dBZ",
@@ -1185006,590 +1185006,590 @@
           "55": 0.0,
           "60": 0.0
         },
-        "basin_rain_inches": 0.0348,
-        "radar_rain_volume_ft3": 358693,
+        "basin_rain_inches": 0.0483,
+        "radar_rain_volume_ft3": 497389,
         "spatial_gate_seen": false,
-        "max_pixel_storm_inches": 0.055,
+        "max_pixel_storm_inches": 0.081,
         "accumulated_rain_grid_inches": [
           [
-            0.0368,
-            0.0321,
+            0.0433,
+            0.046,
+            0.063,
+            0.0482,
+            0.0519,
+            0.0483,
+            0.0586,
+            0.0587,
+            0.0688,
+            0.0632,
+            0.0549,
+            0.0557,
+            0.0579,
+            0.0642,
+            0.0713
+          ],
+          [
+            0.0541,
+            0.0491,
+            0.0634,
+            0.0567,
             0.049,
-            0.0373,
-            0.0385,
-            0.0424,
-            0.0422,
-            0.0423,
-            0.044,
-            0.0432,
-            0.0345,
-            0.0423,
-            0.0427,
-            0.0427,
-            0.0539
+            0.0525,
+            0.0592,
+            0.0666,
+            0.0559,
+            0.059,
+            0.0612,
+            0.0578,
+            0.0578,
+            0.081,
+            0.0632
           ],
           [
-            0.0471,
-            0.033,
-            0.0456,
-            0.0374,
-            0.035,
-            0.0377,
-            0.0409,
-            0.0412,
-            0.0381,
-            0.039,
-            0.0409,
-            0.0407,
-            0.0407,
-            0.0531,
-            0.055
+            0.0438,
+            0.0486,
+            0.0512,
+            0.0567,
+            0.0495,
+            0.053,
+            0.0601,
+            0.059,
+            0.0484,
+            0.0577,
+            0.0568,
+            0.0544,
+            0.0608,
+            0.0667,
+            0.0696
           ],
           [
-            0.0342,
-            0.0308,
-            0.0411,
-            0.0366,
-            0.0322,
-            0.0356,
-            0.0353,
-            0.0435,
-            0.0363,
-            0.0462,
-            0.0455,
-            0.0393,
-            0.0417,
-            0.0488,
-            0.039
-          ],
-          [
-            0.038,
-            0.0389,
-            0.0355,
-            0.0449,
-            0.0336,
-            0.0336,
-            0.03,
-            0.03,
-            0.0457,
-            0.0341,
-            0.0461,
-            0.0425,
-            0.0426,
-            0.03,
-            0.0403
-          ],
-          [
-            0.0379,
-            0.0551,
-            0.0339,
-            0.0455,
-            0.0303,
-            0.0375,
-            0.0351,
-            0.0331,
-            0.0293,
-            0.0467,
-            0.0404,
-            0.0471,
-            0.0362,
-            0.0319,
-            0.0399
-          ],
-          [
-            0.0328,
-            0.0365,
-            0.043,
-            0.0363,
-            0.0364,
-            0.0357,
-            0.0336,
-            0.0554,
-            0.0356,
-            0.0352,
-            0.0385,
-            0.0389,
-            0.0407,
-            0.0363,
-            0.039
-          ],
-          [
-            0.035,
-            0.032,
-            0.0334,
-            0.0292,
-            0.0393,
-            0.0351,
-            0.0333,
-            0.0334,
-            0.0326,
-            0.0341,
-            0.0399,
-            0.0395,
-            0.0485,
-            0.0371,
-            0.0297
-          ],
-          [
-            0.0364,
-            0.0307,
-            0.0373,
-            0.0353,
-            0.0309,
-            0.0337,
-            0.0311,
-            0.0314,
-            0.0315,
-            0.0397,
-            0.0367,
-            0.031,
-            0.0278,
-            0.0341,
-            0.0382
+            0.0546,
+            0.0535,
+            0.0569,
+            0.0599,
+            0.049,
+            0.0466,
+            0.048,
+            0.048,
+            0.0555,
+            0.0476,
+            0.0495,
+            0.0511,
+            0.0514,
+            0.0556,
+            0.0577
           ],
           [
             0.0492,
-            0.0329,
-            0.0444,
-            0.0311,
-            0.0302,
-            0.0316,
-            0.0328,
-            0.0366,
-            0.0338,
-            0.0357,
-            0.0307,
-            0.0304,
-            0.0339,
-            0.0351,
-            0.0377
+            0.0593,
+            0.0479,
+            0.052,
+            0.0509,
+            0.0535,
+            0.0421,
+            0.0425,
+            0.0465,
+            0.0521,
+            0.0528,
+            0.054,
+            0.049,
+            0.0466,
+            0.0632
           ],
           [
-            0.0325,
-            0.0402,
-            0.0381,
-            0.0376,
-            0.0326,
-            0.0348,
-            0.0315,
-            0.0283,
-            0.0397,
-            0.0316,
-            0.0374,
-            0.0374,
-            0.0266,
-            0.0495,
-            0.0347
-          ],
-          [
-            0.0339,
-            0.0403,
-            0.0341,
-            0.0506,
-            0.0327,
-            0.0324,
-            0.0326,
-            0.0325,
-            0.0426,
-            0.0335,
-            0.0388,
-            0.0388,
-            0.03,
-            0.0366,
-            0.036
-          ],
-          [
-            0.0322,
-            0.035,
-            0.0365,
-            0.0347,
+            0.0505,
             0.048,
-            0.0292,
-            0.0374,
-            0.0374,
-            0.0374,
-            0.0385,
-            0.0359,
-            0.0408,
-            0.0351,
-            0.0303,
-            0.033
-          ],
-          [
-            0.035,
-            0.0293,
-            0.0292,
-            0.0401,
-            0.033,
-            0.0379,
-            0.0347,
-            0.029,
-            0.0383,
-            0.0323,
-            0.0257,
-            0.0354,
-            0.0358,
-            0.0315,
-            0.034
-          ],
-          [
-            0.0357,
-            0.0378,
-            0.0293,
-            0.0352,
-            0.0284,
-            0.0287,
-            0.0335,
-            0.0372,
-            0.0409,
-            0.0307,
-            0.0301,
-            0.0284,
-            0.0368,
-            0.0329,
-            0.0371
-          ],
-          [
-            0.0337,
-            0.0339,
-            0.028,
-            0.0338,
+            0.0473,
+            0.0474,
+            0.0592,
+            0.0488,
+            0.0503,
+            0.0541,
+            0.0417,
             0.0411,
-            0.0376,
-            0.0321,
-            0.0335,
-            0.0275,
-            0.0427,
-            0.0309,
-            0.0282,
-            0.0373,
-            0.0339,
-            0.0272
+            0.0554,
+            0.0558,
+            0.051,
+            0.0528,
+            0.0632
           ],
           [
-            0.0284,
-            0.0278,
-            0.0233,
-            0.0245,
-            0.0323,
-            0.0346,
+            0.0619,
+            0.0455,
+            0.0457,
+            0.0409,
+            0.0479,
+            0.049,
+            0.0465,
+            0.0466,
+            0.0475,
+            0.0465,
+            0.0519,
+            0.0525,
+            0.05,
+            0.054,
+            0.0513
+          ],
+          [
+            0.048,
             0.0458,
-            0.0276,
-            0.0321,
-            0.0332,
+            0.0453,
+            0.0416,
+            0.0397,
+            0.0482,
+            0.0419,
+            0.0422,
+            0.0446,
+            0.054,
+            0.0453,
+            0.0482,
             0.0431,
-            0.0355,
-            0.034,
-            0.0322,
-            0.0252
+            0.0597,
+            0.0594
           ],
           [
-            0.0221,
-            0.0236,
-            0.0225,
-            0.0313,
-            0.0279,
-            0.0323,
-            0.0331,
-            0.0359,
-            0.037,
-            0.0349,
-            0.0394,
-            0.0431,
-            0.0312,
-            0.0369,
-            0.0355
+            0.0568,
+            0.0461,
+            0.0445,
+            0.0377,
+            0.0417,
+            0.0422,
+            0.0426,
+            0.0534,
+            0.0462,
+            0.0564,
+            0.044,
+            0.0505,
+            0.0464,
+            0.0567,
+            0.0641
+          ],
+          [
+            0.042,
+            0.0511,
+            0.0429,
+            0.05,
+            0.0432,
+            0.042,
+            0.0452,
+            0.045,
+            0.0564,
+            0.0473,
+            0.0522,
+            0.0522,
+            0.0465,
+            0.0507,
+            0.0564
+          ],
+          [
+            0.046,
+            0.0463,
+            0.0475,
+            0.0522,
+            0.0507,
+            0.0536,
+            0.049,
+            0.051,
+            0.0543,
+            0.048,
+            0.0459,
+            0.0459,
+            0.0497,
+            0.0532,
+            0.058
+          ],
+          [
+            0.049,
+            0.0459,
+            0.0487,
+            0.0514,
+            0.0536,
+            0.0515,
+            0.0481,
+            0.0481,
+            0.0506,
+            0.0472,
+            0.0541,
+            0.0498,
+            0.052,
+            0.0482,
+            0.0547
+          ],
+          [
+            0.0427,
+            0.0497,
+            0.0483,
+            0.0508,
+            0.0471,
+            0.0605,
+            0.0438,
+            0.044,
+            0.0464,
+            0.0507,
+            0.0422,
+            0.0454,
+            0.0522,
+            0.051,
+            0.0489
+          ],
+          [
+            0.049,
+            0.0529,
+            0.0497,
+            0.0432,
+            0.0483,
+            0.0459,
+            0.0449,
+            0.0503,
+            0.057,
+            0.0495,
+            0.0438,
+            0.0443,
+            0.0489,
+            0.0464,
+            0.0543
+          ],
+          [
+            0.0495,
+            0.047,
+            0.0443,
+            0.0435,
+            0.05,
+            0.0403,
+            0.0492,
+            0.0449,
+            0.047,
+            0.044,
+            0.0462,
+            0.0556,
+            0.0587,
+            0.0506,
+            0.043
+          ],
+          [
+            0.0474,
+            0.0362,
+            0.0386,
+            0.0424,
+            0.0521,
+            0.0402,
+            0.0507,
+            0.0451,
+            0.0477,
+            0.0511,
+            0.0499,
+            0.0569,
+            0.052,
+            0.0493,
+            0.0443
+          ],
+          [
+            0.0381,
+            0.0417,
+            0.0351,
+            0.0463,
+            0.0451,
+            0.0452,
+            0.0503,
+            0.0515,
+            0.0504,
+            0.0517,
+            0.0505,
+            0.0499,
+            0.0502,
+            0.0553,
+            0.0449
           ]
         ],
         "peak_grid_dbz": [
           [
-            29.0,
-            26.5,
-            30.5,
-            28.5,
-            30.0,
-            31.5,
-            28.5,
-            28.5,
-            30.0,
-            27.0,
-            26.0,
-            30.5,
-            29.0,
-            27.0,
-            30.0
-          ],
-          [
-            32.5,
-            25.5,
-            30.0,
-            26.5,
-            29.0,
-            29.0,
-            28.5,
-            28.5,
-            28.0,
-            26.5,
-            27.0,
-            29.0,
-            29.0,
-            30.5,
-            33.0
-          ],
-          [
-            28.0,
-            27.0,
-            29.5,
-            28.0,
-            27.5,
-            28.5,
-            26.5,
-            30.5,
-            28.5,
-            31.5,
-            30.5,
-            28.5,
-            29.0,
-            32.0,
-            27.5
-          ],
-          [
-            28.0,
-            29.5,
-            26.0,
-            30.0,
-            29.5,
-            29.0,
-            27.5,
-            27.5,
-            32.0,
-            28.5,
-            32.0,
-            30.5,
-            30.5,
-            23.5,
-            29.5
-          ],
-          [
-            29.0,
-            33.0,
-            26.5,
-            31.5,
-            27.0,
-            30.0,
-            30.5,
-            30.5,
-            26.0,
-            31.5,
-            30.0,
-            32.5,
-            28.5,
-            28.0,
-            29.5
-          ],
-          [
-            27.5,
-            29.0,
-            31.5,
-            28.5,
-            27.5,
-            29.0,
-            27.5,
-            34.0,
-            30.5,
-            30.0,
-            28.5,
-            28.5,
-            30.5,
-            28.0,
-            27.5
-          ],
-          [
-            27.5,
-            27.0,
-            28.0,
-            27.0,
-            30.5,
-            28.5,
-            27.5,
-            27.5,
-            27.5,
-            28.5,
-            30.5,
-            30.0,
-            32.5,
-            29.0,
-            24.0
-          ],
-          [
-            29.0,
-            27.5,
-            29.5,
-            29.5,
-            27.0,
-            27.0,
-            27.5,
-            27.5,
-            27.0,
-            28.5,
-            29.5,
-            25.0,
-            25.0,
-            22.0,
-            27.0
-          ],
-          [
-            33.0,
-            30.0,
-            32.5,
-            29.0,
-            27.5,
-            27.5,
-            29.5,
-            28.0,
-            28.5,
-            27.0,
-            27.0,
+            24.0,
             24.5,
             28.5,
-            26.0,
+            26.5,
+            24.5,
+            27.5,
+            23.5,
+            23.5,
+            27.5,
+            26.5,
+            24.5,
+            26.5,
+            24.0,
+            24.0,
+            29.5
+          ],
+          [
+            32.0,
+            23.0,
+            28.5,
+            28.0,
+            29.5,
+            24.5,
+            24.0,
+            29.5,
+            23.5,
+            23.0,
+            24.0,
+            28.5,
+            28.5,
+            31.5,
+            27.5
+          ],
+          [
+            23.5,
+            28.5,
+            22.5,
+            28.5,
+            28.5,
+            28.0,
+            29.5,
+            27.0,
+            24.5,
+            25.0,
+            21.5,
+            24.0,
+            23.0,
+            28.0,
+            26.0
+          ],
+          [
+            29.0,
+            30.0,
+            29.5,
+            28.0,
+            26.5,
+            27.0,
+            24.0,
+            24.0,
+            30.5,
+            25.5,
+            25.5,
+            26.5,
+            26.5,
+            25.5,
             25.0
           ],
           [
+            25.0,
+            28.0,
+            27.0,
+            26.5,
+            30.5,
+            29.0,
+            24.5,
+            29.0,
+            27.5,
+            26.0,
+            25.5,
+            27.5,
+            25.5,
+            24.0,
+            28.5
+          ],
+          [
+            31.5,
+            26.5,
+            29.0,
             29.0,
             31.5,
-            30.5,
-            29.5,
-            28.5,
-            28.5,
-            26.5,
-            26.0,
-            29.5,
             27.0,
+            27.0,
+            27.5,
+            27.0,
+            25.0,
+            30.0,
+            30.0,
+            25.5,
+            22.5,
+            26.0
+          ],
+          [
             28.5,
+            27.5,
+            29.0,
+            24.5,
+            28.0,
             28.5,
-            24.0,
-            33.0,
+            25.0,
+            25.0,
+            28.0,
+            28.5,
+            28.0,
+            28.5,
+            26.0,
+            23.5,
             26.0
           ],
           [
             29.5,
-            32.0,
             29.0,
-            33.0,
+            25.0,
+            28.5,
             25.5,
-            26.5,
             27.0,
-            27.0,
-            30.5,
-            27.5,
-            31.5,
-            31.5,
-            26.5,
-            28.5,
-            29.0
-          ],
-          [
-            28.0,
-            29.0,
-            29.0,
-            26.5,
-            31.5,
-            24.5,
-            30.0,
-            30.0,
-            29.5,
-            30.5,
-            27.5,
-            31.5,
+            25.5,
+            25.5,
+            25.5,
+            26.0,
+            26.0,
             28.0,
             26.5,
-            26.5
-          ],
-          [
-            30.0,
-            26.5,
-            24.5,
-            30.5,
-            28.5,
-            27.5,
-            29.0,
-            26.0,
-            30.5,
-            26.0,
             24.0,
+            27.5
+          ],
+          [
+            30.0,
+            29.5,
+            29.5,
+            26.0,
+            25.5,
+            25.0,
+            28.0,
+            28.5,
+            27.5,
+            27.5,
+            25.5,
+            27.5,
+            26.0,
+            27.0,
+            28.5
+          ],
+          [
+            28.0,
+            28.5,
+            26.5,
+            28.5,
+            26.5,
+            25.0,
+            25.0,
+            28.0,
+            28.0,
+            24.5,
+            27.5,
+            27.5,
+            28.0,
+            26.5,
+            27.0
+          ],
+          [
             29.5,
             28.0,
+            29.0,
+            27.0,
+            27.5,
+            30.5,
+            25.5,
+            29.5,
+            27.0,
+            28.0,
+            26.0,
+            26.0,
+            29.0,
+            28.5,
+            28.0
+          ],
+          [
+            25.5,
+            28.0,
+            27.0,
+            27.5,
+            27.0,
+            28.0,
+            29.0,
+            29.0,
+            26.5,
+            24.5,
+            26.0,
+            28.0,
+            26.5,
             25.0,
             27.5
           ],
           [
-            29.0,
-            29.5,
-            26.5,
-            29.5,
-            26.0,
-            26.5,
-            28.5,
-            30.0,
-            29.0,
+            28.0,
             27.5,
-            26.5,
-            25.5,
-            28.5,
             27.0,
-            26.5
+            25.5,
+            28.0,
+            30.0,
+            26.0,
+            25.5,
+            26.0,
+            27.0,
+            26.0,
+            25.0,
+            26.0,
+            24.5,
+            23.0
           ],
           [
+            25.5,
+            27.0,
+            27.5,
+            25.0,
+            30.5,
+            29.5,
+            25.5,
+            29.5,
+            25.0,
+            29.0,
+            25.5,
+            25.0,
+            25.5,
+            22.5,
+            23.5
+          ],
+          [
+            26.5,
+            28.5,
             28.0,
             29.0,
-            26.0,
-            29.0,
             32.0,
-            30.5,
-            27.5,
-            28.5,
+            28.0,
+            27.0,
             25.5,
-            32.0,
-            25.0,
-            25.0,
             27.5,
+            25.5,
             24.5,
+            24.5,
+            26.5,
+            27.0,
+            23.5
+          ],
+          [
+            27.5,
+            27.0,
+            26.5,
+            28.5,
+            27.0,
+            24.5,
+            26.0,
+            26.0,
+            24.5,
+            25.0,
+            25.5,
+            25.0,
+            27.0,
+            27.0,
             25.0
           ],
           [
-            26.5,
-            29.0,
-            25.5,
-            24.0,
-            27.5,
-            29.0,
-            32.0,
-            25.5,
-            26.5,
-            25.5,
-            30.5,
-            25.0,
             27.0,
-            26.5,
-            20.5
-          ],
-          [
-            23.5,
-            25.0,
-            25.5,
-            28.0,
-            24.5,
             28.5,
+            28.0,
+            28.0,
+            26.5,
+            27.0,
+            28.5,
+            25.0,
+            27.5,
+            27.0,
+            26.0,
+            25.5,
             27.5,
             29.0,
-            29.5,
-            27.5,
-            29.5,
-            30.5,
-            23.5,
-            28.0,
-            28.0
+            24.5
           ]
         ],
         "grid_bbox": [
@@ -1185598,8 +1185598,8 @@
           -113.4325,
           37.2925
         ],
-        "peak_frame_utc": "2027-01-02T04:45:00Z",
-        "peak_frame_rain_volume_ft3": 63099,
+        "peak_frame_utc": "2027-01-02T05:00:00Z",
+        "peak_frame_rain_volume_ft3": 52002,
         "peak_frame_maximum_dbz": 31.5
       },
       "last_rain_event": {
@@ -1268538,7 +1268538,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-11-17T18:00:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1268572,13 +1268572,13 @@
       "cumulative_refill_evidence": {
         "event_count": 136,
         "period_start_utc": "2026-07-16T00:00:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
-        "balance_ft3": 19081,
+        "through_utc": "2027-01-02T05:28:43Z",
+        "balance_ft3": 19078,
         "ratio": 0.68,
         "percent": 68,
         "overflow_ft3": 18645636,
-        "modeled_loss_ft3": 43143,
-        "loss_since_latest_event_ft3": 343,
+        "modeled_loss_ft3": 43146,
+        "loss_since_latest_event_ft3": 346,
         "milestones_utc": {
           "25": "2026-07-17T03:45:00Z",
           "50": "2026-07-17T03:45:00Z",
@@ -1268607,7 +1268607,7 @@
       "model_signature": "c5774006d8524ec9",
       "area_sq_mi": 1.359,
       "latest_analysis": {
-        "frame_utc": "2027-01-02T04:45:00Z",
+        "frame_utc": "2027-01-02T05:05:00Z",
         "maximum_dbz": null,
         "coverage_percent": {},
         "spatial_rules": [],
@@ -1273234,7 +1273234,7 @@
         "window_days": 7,
         "percent": 0,
         "ratio": 0.0,
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "last_meaningful_event_utc": "2026-08-30T21:50:00Z",
         "trend": "no recent evidence",
         "description": "Age-weighted modeled refill evidence; not observed pool level."
@@ -1273268,7 +1273268,7 @@
       "cumulative_refill_evidence": {
         "event_count": 39,
         "period_start_utc": "2026-07-17T02:55:00Z",
-        "through_utc": "2027-01-02T05:09:59Z",
+        "through_utc": "2027-01-02T05:28:43Z",
         "balance_ft3": 0,
         "ratio": 0.0,
         "percent": 0,
@@ -1273298,1173 +1273298,8 @@
       }
     }
   },
-  "earliest_missing_archive_frame_utc": "2027-01-02T04:30:00Z",
+  "earliest_missing_archive_frame_utc": null,
   "frame_ledger": {
-    "2026-12-30T04:45:00Z": {
-      "frame_utc": "2026-12-30T04:45:00Z",
-      "source": "historical",
-      "confirmed": true,
-      "processed_utc": "2026-12-30T08:50:12Z",
-      "summary": {
-        "zerog": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "black-hole-white-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "leprechaun": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "woody": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hog-canyons": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "no-kidding": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "angel-cove": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "constrychnine": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "alcatraz": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "poe": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "entrajo": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "pool-arch": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "the-squeeze": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "cable-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "eardley": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "north-fork-iron-wash": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "upper-greasewood": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "wonderland-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hogwarts": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "neon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "quandary": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "yankee-doodle": {
-          "maximum_dbz": -3.5,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        }
-      },
-      "wet_canyons": {}
-    },
-    "2026-12-30T04:50:00Z": {
-      "frame_utc": "2026-12-30T04:50:00Z",
-      "source": "historical",
-      "confirmed": true,
-      "processed_utc": "2026-12-30T08:50:18Z",
-      "summary": {
-        "zerog": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "black-hole-white-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "leprechaun": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "woody": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hog-canyons": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "no-kidding": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "angel-cove": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "constrychnine": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "alcatraz": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "poe": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "entrajo": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "pool-arch": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "the-squeeze": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "cable-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "eardley": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "north-fork-iron-wash": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "upper-greasewood": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "wonderland-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hogwarts": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "neon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "quandary": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "yankee-doodle": {
-          "maximum_dbz": 7.0,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 160,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        }
-      },
-      "wet_canyons": {}
-    },
-    "2026-12-30T04:55:00Z": {
-      "frame_utc": "2026-12-30T04:55:00Z",
-      "source": "historical",
-      "confirmed": true,
-      "processed_utc": "2026-12-30T08:50:18Z",
-      "summary": {
-        "zerog": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "black-hole-white-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "leprechaun": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "woody": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hog-canyons": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "no-kidding": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "angel-cove": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "constrychnine": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "alcatraz": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "poe": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "entrajo": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "pool-arch": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "the-squeeze": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "cable-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "eardley": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "north-fork-iron-wash": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "upper-greasewood": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "wonderland-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hogwarts": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "neon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "quandary": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "yankee-doodle": {
-          "maximum_dbz": 5.5,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 1,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        }
-      },
-      "wet_canyons": {}
-    },
-    "2026-12-30T05:00:00Z": {
-      "frame_utc": "2026-12-30T05:00:00Z",
-      "source": "historical",
-      "confirmed": true,
-      "processed_utc": "2026-12-30T09:09:53Z",
-      "summary": {
-        "zerog": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "black-hole-white-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "leprechaun": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "woody": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hog-canyons": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "no-kidding": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "angel-cove": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "constrychnine": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "alcatraz": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "poe": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "entrajo": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "pool-arch": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "the-squeeze": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "cable-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "eardley": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "north-fork-iron-wash": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "upper-greasewood": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "wonderland-canyon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "hogwarts": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "neon": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "quandary": {
-          "maximum_dbz": null,
-          "frame_basin_rain_inches": 0.0,
-          "frame_rain_volume_ft3": 0,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        },
-        "yankee-doodle": {
-          "maximum_dbz": 12.0,
-          "frame_basin_rain_inches": 0.0001,
-          "frame_rain_volume_ft3": 992,
-          "spatial_gate": false,
-          "unknown_watershed_percent": 0.0,
-          "wet": false,
-          "rain_detected": false,
-          "radar_data_quality": "valid",
-          "radar_data_sufficient": true
-        }
-      },
-      "wet_canyons": {
-        "yankee-doodle": {
-          "analysis": {
-            "maximum_dbz": 12.0,
-            "dbz_distribution": [
-              {
-                "label": "No echo / <5 dBZ",
-                "minimum_dbz": null,
-                "maximum_dbz_exclusive": 5.0,
-                "percent": 47.9,
-                "area_sq_mi": 2.131
-              },
-              {
-                "label": "5\u2013<10 dBZ",
-                "minimum_dbz": 5.0,
-                "maximum_dbz_exclusive": 10.0,
-                "percent": 48.4,
-                "area_sq_mi": 2.154
-              },
-              {
-                "label": "10\u2013<15 dBZ",
-                "minimum_dbz": 10.0,
-                "maximum_dbz_exclusive": 15.0,
-                "percent": 3.6,
-                "area_sq_mi": 0.161
-              },
-              {
-                "label": "15\u2013<20 dBZ",
-                "minimum_dbz": 15.0,
-                "maximum_dbz_exclusive": 20.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "20\u2013<25 dBZ",
-                "minimum_dbz": 20.0,
-                "maximum_dbz_exclusive": 25.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "25\u2013<30 dBZ",
-                "minimum_dbz": 25.0,
-                "maximum_dbz_exclusive": 30.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "30\u2013<35 dBZ",
-                "minimum_dbz": 30.0,
-                "maximum_dbz_exclusive": 35.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "35\u2013<40 dBZ",
-                "minimum_dbz": 35.0,
-                "maximum_dbz_exclusive": 40.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "40\u2013<45 dBZ",
-                "minimum_dbz": 40.0,
-                "maximum_dbz_exclusive": 45.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "45\u2013<50 dBZ",
-                "minimum_dbz": 45.0,
-                "maximum_dbz_exclusive": 50.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "50\u2013<55 dBZ",
-                "minimum_dbz": 50.0,
-                "maximum_dbz_exclusive": 55.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "55\u2013<60 dBZ",
-                "minimum_dbz": 55.0,
-                "maximum_dbz_exclusive": 60.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "60\u2013<65 dBZ",
-                "minimum_dbz": 60.0,
-                "maximum_dbz_exclusive": 65.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "65\u2013<70 dBZ",
-                "minimum_dbz": 65.0,
-                "maximum_dbz_exclusive": 70.0,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              },
-              {
-                "label": "70+ dBZ",
-                "minimum_dbz": 70.0,
-                "maximum_dbz_exclusive": null,
-                "percent": 0.0,
-                "area_sq_mi": 0.0
-              }
-            ],
-            "coverage_percent": {
-              "50": 0.0,
-              "55": 0.0,
-              "60": 0.0
-            },
-            "spatial_rules": [
-              {
-                "dbz": 50.0,
-                "minimum_area_sq_mi": 2.223,
-                "minimum_coverage_percent": 50.0,
-                "coverage_percent": 0.0,
-                "covered_area_sq_mi": 0.0,
-                "qualified": false
-              },
-              {
-                "dbz": 55.0,
-                "minimum_area_sq_mi": 1.111,
-                "minimum_coverage_percent": 25.0,
-                "coverage_percent": 0.0,
-                "covered_area_sq_mi": 0.0,
-                "qualified": false
-              },
-              {
-                "dbz": 60.0,
-                "minimum_area_sq_mi": 0.445,
-                "minimum_coverage_percent": 10.0,
-                "coverage_percent": 0.0,
-                "covered_area_sq_mi": 0.0,
-                "qualified": false
-              }
-            ],
-            "spatial_gate": false,
-            "frame_basin_rain_inches": 0.0001,
-            "frame_rain_volume_ft3": 992,
-            "wet": false,
-            "rain_detected": false,
-            "unknown_watershed_percent": 0.0,
-            "radar_data_quality": "valid",
-            "radar_data_sufficient": true,
-            "grid_bbox": [
-              -113.5075,
-              37.207499999999996,
-              -113.4325,
-              37.2925
-            ],
-            "frame_utc": "2026-12-30T05:00:00Z"
-          },
-          "grid_dbz_zlib": "eNqtU0FuwzAM+1BSSLYVJ28J+oNit/1/Ek052YAVGLCDDNUuKYpSzrM9bDGP/pCleGyea+NF58XuUT0Xj9XiKMyey3kkSki1EXnP1fNgXTWACq7xyxmqp4VlWvw56mjcagVPcNi4NlQbFYlzho0CG1+hRctQauPQlCLUMvUYOBrwhlLBsTNPI0CSjnQWoyTAbQkrjiilxCekTn30CcdGY1ZhEwGSWw1Du0ZfjzmmayLU4uh0uPOl/kA3KjbKqulLRfFOb0vOR3mh+L+gt5ZzSwLayC3ILtM1I1Qppdzk1LkcgdZ8UqorpLtymXlhDpc34I3eRghn/X3dKsE7TTuujYn6WAwbazcmsLNn4Uqlfwd92S9PgwCTxWdgEzw6rBxXZzQW6NQ7Nlix+NgZmfuVn4RxsW35+Hy9fj2c5u37n47/JXt+AQ55/W8=",
-          "rain_grid_zlib": "eNqlVEEOwyAM+1A0Eeja7i2o///GJtGO2iTAtEMUFRrHOIacwyPIJ0LQkqJ8V2JJK3wZieOQbPyaoI3CntoUbGAiCOhPSDpJoCEtrMpZuzAjBKdSky6zcvTsCg3YfL5kI2F9aiW5izCkyDLqsHetd6foAtNmx2tqjEH8bi6SNwaPTsu3ingBLw7FUVRZYTxzpdF26YX0KusbXBvXkiojP9+xz3djhxbRNt7kPWjhtWzr2nf99KPya/xZfbwBYXQJiA=="
-        }
-      }
-    },
     "2026-12-30T05:05:00Z": {
       "frame_utc": "2026-12-30T05:05:00Z",
       "source": "historical",
@@ -1496318,7 +1495153,7 @@
       "frame_utc": "2027-01-02T01:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:55:30Z",
+      "processed_utc": "2027-01-02T05:15:23Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1496569,7 +1495404,7 @@
       "frame_utc": "2027-01-02T01:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:56:54Z",
+      "processed_utc": "2027-01-02T05:15:24Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1496820,7 +1495655,7 @@
       "frame_utc": "2027-01-02T01:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:56:54Z",
+      "processed_utc": "2027-01-02T05:15:28Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1497071,7 +1495906,7 @@
       "frame_utc": "2027-01-02T01:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:56:59Z",
+      "processed_utc": "2027-01-02T05:15:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1497322,7 +1496157,7 @@
       "frame_utc": "2027-01-02T01:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:57:00Z",
+      "processed_utc": "2027-01-02T05:15:49Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1497573,7 +1496408,7 @@
       "frame_utc": "2027-01-02T01:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:57:20Z",
+      "processed_utc": "2027-01-02T05:16:09Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1497824,7 +1496659,7 @@
       "frame_utc": "2027-01-02T01:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:57:40Z",
+      "processed_utc": "2027-01-02T05:16:29Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1498075,7 +1496910,7 @@
       "frame_utc": "2027-01-02T01:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:01Z",
+      "processed_utc": "2027-01-02T05:16:50Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1498326,7 +1497161,7 @@
       "frame_utc": "2027-01-02T01:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:06Z",
+      "processed_utc": "2027-01-02T05:17:09Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1498577,7 +1497412,7 @@
       "frame_utc": "2027-01-02T01:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:07Z",
+      "processed_utc": "2027-01-02T05:18:03Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1498828,7 +1497663,7 @@
       "frame_utc": "2027-01-02T01:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:27Z",
+      "processed_utc": "2027-01-02T05:18:05Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1499079,7 +1497914,7 @@
       "frame_utc": "2027-01-02T02:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:38Z",
+      "processed_utc": "2027-01-02T05:18:12Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1499330,7 +1498165,7 @@
       "frame_utc": "2027-01-02T02:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:39Z",
+      "processed_utc": "2027-01-02T05:18:13Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1499581,7 +1498416,7 @@
       "frame_utc": "2027-01-02T02:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:58:59Z",
+      "processed_utc": "2027-01-02T05:18:16Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1499832,7 +1498667,7 @@
       "frame_utc": "2027-01-02T02:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:59:18Z",
+      "processed_utc": "2027-01-02T05:18:17Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1500083,7 +1498918,7 @@
       "frame_utc": "2027-01-02T02:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T04:59:38Z",
+      "processed_utc": "2027-01-02T05:18:37Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1500334,7 +1499169,7 @@
       "frame_utc": "2027-01-02T02:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:00:32Z",
+      "processed_utc": "2027-01-02T05:18:57Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1500836,7 +1499671,7 @@
       "frame_utc": "2027-01-02T02:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:01:33Z",
+      "processed_utc": "2027-01-02T05:20:20Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1501087,7 +1499922,7 @@
       "frame_utc": "2027-01-02T02:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:01:53Z",
+      "processed_utc": "2027-01-02T05:20:39Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1501338,7 +1500173,7 @@
       "frame_utc": "2027-01-02T02:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:02:12Z",
+      "processed_utc": "2027-01-02T05:21:41Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1501589,7 +1500424,7 @@
       "frame_utc": "2027-01-02T02:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:02:13Z",
+      "processed_utc": "2027-01-02T05:21:44Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1501840,7 +1500675,7 @@
       "frame_utc": "2027-01-02T02:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:02:17Z",
+      "processed_utc": "2027-01-02T05:21:45Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1502091,7 +1500926,7 @@
       "frame_utc": "2027-01-02T03:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:03:10Z",
+      "processed_utc": "2027-01-02T05:21:45Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1502342,7 +1501177,7 @@
       "frame_utc": "2027-01-02T03:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:03:11Z",
+      "processed_utc": "2027-01-02T05:22:05Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1502593,7 +1501428,7 @@
       "frame_utc": "2027-01-02T03:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:03:30Z",
+      "processed_utc": "2027-01-02T05:22:25Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1502844,7 +1501679,7 @@
       "frame_utc": "2027-01-02T03:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:05:05Z",
+      "processed_utc": "2027-01-02T05:22:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1503095,7 +1501930,7 @@
       "frame_utc": "2027-01-02T03:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:05:24Z",
+      "processed_utc": "2027-01-02T05:22:33Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1503346,7 +1502181,7 @@
       "frame_utc": "2027-01-02T03:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:05:25Z",
+      "processed_utc": "2027-01-02T05:22:34Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1503597,7 +1502432,7 @@
       "frame_utc": "2027-01-02T03:30:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:05:31Z",
+      "processed_utc": "2027-01-02T05:22:54Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1503848,7 +1502683,7 @@
       "frame_utc": "2027-01-02T03:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:05:51Z",
+      "processed_utc": "2027-01-02T05:23:14Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1504099,7 +1502934,7 @@
       "frame_utc": "2027-01-02T03:40:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:11Z",
+      "processed_utc": "2027-01-02T05:23:35Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1504350,7 +1503185,7 @@
       "frame_utc": "2027-01-02T03:45:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:31Z",
+      "processed_utc": "2027-01-02T05:23:54Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1504601,7 +1503436,7 @@
       "frame_utc": "2027-01-02T03:50:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:51Z",
+      "processed_utc": "2027-01-02T05:24:56Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1504852,7 +1503687,7 @@
       "frame_utc": "2027-01-02T03:55:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:51Z",
+      "processed_utc": "2027-01-02T05:24:57Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1505264,7 +1504099,7 @@
       "frame_utc": "2027-01-02T04:00:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:54Z",
+      "processed_utc": "2027-01-02T05:25:16Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1505676,7 +1504511,7 @@
       "frame_utc": "2027-01-02T04:05:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:06:55Z",
+      "processed_utc": "2027-01-02T05:26:18Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1506088,7 +1504923,7 @@
       "frame_utc": "2027-01-02T04:10:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:07:15Z",
+      "processed_utc": "2027-01-02T05:26:19Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1506500,7 +1505335,7 @@
       "frame_utc": "2027-01-02T04:15:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:07:35Z",
+      "processed_utc": "2027-01-02T05:26:30Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1506912,7 +1505747,7 @@
       "frame_utc": "2027-01-02T04:20:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:07:56Z",
+      "processed_utc": "2027-01-02T05:26:31Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1507324,7 +1506159,7 @@
       "frame_utc": "2027-01-02T04:25:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:08:01Z",
+      "processed_utc": "2027-01-02T05:26:51Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1507734,9 +1506569,9 @@
     },
     "2027-01-02T04:30:00Z": {
       "frame_utc": "2027-01-02T04:30:00Z",
-      "source": "provisional",
-      "confirmed": false,
-      "processed_utc": "2027-01-02T04:49:01Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2027-01-02T05:28:06Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1507970,9 +1506805,9 @@
           "radar_data_sufficient": true
         },
         "yankee-doodle": {
-          "maximum_dbz": 31.5,
-          "frame_basin_rain_inches": 0.0046,
-          "frame_rain_volume_ft3": 47214,
+          "maximum_dbz": 28.0,
+          "frame_basin_rain_inches": 0.0037,
+          "frame_rain_volume_ft3": 37886,
           "spatial_gate": false,
           "unknown_watershed_percent": 0.0,
           "wet": true,
@@ -1507984,7 +1506819,7 @@
       "wet_canyons": {
         "yankee-doodle": {
           "analysis": {
-            "maximum_dbz": 31.5,
+            "maximum_dbz": 28.0,
             "dbz_distribution": [
               {
                 "label": "No echo / <5 dBZ",
@@ -1508018,22 +1506853,22 @@
                 "label": "20\u2013<25 dBZ",
                 "minimum_dbz": 20.0,
                 "maximum_dbz_exclusive": 25.0,
-                "percent": 20.0,
-                "area_sq_mi": 0.89
+                "percent": 38.4,
+                "area_sq_mi": 1.707
               },
               {
                 "label": "25\u2013<30 dBZ",
                 "minimum_dbz": 25.0,
                 "maximum_dbz_exclusive": 30.0,
-                "percent": 77.2,
-                "area_sq_mi": 3.431
+                "percent": 61.6,
+                "area_sq_mi": 2.739
               },
               {
                 "label": "30\u2013<35 dBZ",
                 "minimum_dbz": 30.0,
                 "maximum_dbz_exclusive": 35.0,
-                "percent": 2.8,
-                "area_sq_mi": 0.125
+                "percent": 0.0,
+                "area_sq_mi": 0.0
               },
               {
                 "label": "35\u2013<40 dBZ",
@@ -1508124,8 +1506959,8 @@
               }
             ],
             "spatial_gate": false,
-            "frame_basin_rain_inches": 0.0046,
-            "frame_rain_volume_ft3": 47214,
+            "frame_basin_rain_inches": 0.0037,
+            "frame_rain_volume_ft3": 37886,
             "wet": true,
             "rain_detected": true,
             "unknown_watershed_percent": 0.0,
@@ -1508139,8 +1506974,8 @@
             ],
             "frame_utc": "2027-01-02T04:30:00Z"
           },
-          "grid_dbz_zlib": "eNpdVFsSxCAIu9BOx6r4OEun97/GVtFA/GF0hQBJus8T4xV+MV3yi3mcZojjmvRhh8J5ZZwKHvol7+/RQhk/WFhgs/ALFSlthMo4baUMsNn2RrWFokk7PeIq7mFhp6BgWduKn0d0YfGhIM+uM8xW3U2WQFfFtQExYX/Dydy0Oc6SMhWwIZ0KagScVZ0n8GRRNwxeTZtReDnhDY3Rbw0F29VzlBtXYbDKunZWc4EZjjDjB46sbfyubYdPzaACiHdphSMFrBScGMKpCQECE+Im5+rdygezhq1Z8NQdGDHV0Ko7NVeXbVpBH0uXZWrPuLUyFzYItQTo7rvYQjYOg5p0syGqAzPOGtsgO5cS4sFU5uHzBttfZD1tSW4/pOiOYG0/wAr/BVWHQ1K00x+05ofyvn9OiQBV",
-          "rain_grid_zlib": "eNp1VVGuwzAIu9D0VB4EmrNUvf81Ji2g4cz9qRWaYgNOel3H33H8y+sDsWAC6IJBwMhnZu3Veobcr6vlUiNQPCuZLkVD+pbhPdgZvLYX0dInEwQClM7oCVJEBjX6CtlPS6pUmnu3KqwXg5D8GiRoUFVsVRXMri6DKTLTZRBlGIqClW+TKirwh/0uWMoBI3TnJSkQTAI4DOyXBmkbjnR4USHH2iRnD6oRqsGsmOUYZwKKTbE8U+QqWBsdIM6iCnJILYjDSjHop8nRfV9LsAK2BpCkGbQgsNFv/bNn/7gwiwncOf1VgJbv2WWGga6dxu4hkIQnrw6goSXcSTOyTvxywJzmJM7GC6nmW3NCBYqX8zMvnYwK60IxOVwLgx5JMifqj4CelqYkMvbDwN9AEHu4EK9vcyq19/0GEOpaTg=="
+          "grid_dbz_zlib": "eNp1U1tyxDAIu1Cmw9oG0rNk9v7X6CY8LGj7wxDAQgJyXWN90fExfIzzNuM2esfEYuTGY1Sz7N4n9j6uwZaPlCbiU/SdYJzYau3DeIwTjLMZGw6ltwmQe2ymlIgxe/zVU+1NUa2JLZmYxuzMopbf9FZ+6h/Tm15nzAiZrVyAgrh42NiuVKUhM/osEBwP9T8cMVIRm7BNrkNaABFGsx/XRAzmBsNFM3r6a1/YT6oMgZlhedBv0gW6ME7U2W5mDPsqVHYr7Q0Yx7pgAYoHs/8QPHSGROBMmLL/AYWKwt9VwPZ8Rj3zZTHqYIE4oKh4Mz030KWeRlvpzMr2eiMyXkKCPeKpjmaALkIWUi9TAKxRmZXUK0khLOOaz5D5/gG1h/8m",
+          "rain_grid_zlib": "eNqFlVGOwyAMRC9UrWLAQZyl6v2vsW1id3lkuv2yIMbjGQ/kft9+tq2M2ytUO8J+hlKP0PoZ2hF8n0N+E4lRpOW3x+1AqlEGSE7AKACk2gVutB0hWzNCRYiqde64yo7nRWRUld8CJ5apIXOaKtOUojM6Ekpql2rtnzIJZmI2Yl7F41TSEWyyVr+2yolIonE6SjYCqZRF7v4VIYWa94ovPlDn3z2pouC+UKL6yQi2XDiZYCHnxuEPblI7HIcIUvl5z+06y6TayQd3xu0KTT+riiYGWgbJdJqez4e479TQAUEr1PeTIGSnqcPOROIQ4pliF5n5AQk2xXm9cqwiLHdE2lt6L8uNf6oCkbejLi9qiGsuxlBwW7K4sqHw1h+QbN8FGRuqb/5PxGv7VO/xC2k4Vvc="
         }
       }
     },
@@ -1508148,7 +1506983,7 @@
       "frame_utc": "2027-01-02T04:35:00Z",
       "source": "historical",
       "confirmed": true,
-      "processed_utc": "2027-01-02T05:08:55Z",
+      "processed_utc": "2027-01-02T05:28:07Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1508558,9 +1507393,9 @@
     },
     "2027-01-02T04:40:00Z": {
       "frame_utc": "2027-01-02T04:40:00Z",
-      "source": "provisional",
-      "confirmed": false,
-      "processed_utc": "2027-01-02T05:09:14Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2027-01-02T05:28:26Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1508794,9 +1507629,9 @@
           "radar_data_sufficient": true
         },
         "yankee-doodle": {
-          "maximum_dbz": 31.5,
-          "frame_basin_rain_inches": 0.0061,
-          "frame_rain_volume_ft3": 63099,
+          "maximum_dbz": 30.0,
+          "frame_basin_rain_inches": 0.0047,
+          "frame_rain_volume_ft3": 48489,
           "spatial_gate": false,
           "unknown_watershed_percent": 0.0,
           "wet": true,
@@ -1508808,7 +1507643,7 @@
       "wet_canyons": {
         "yankee-doodle": {
           "analysis": {
-            "maximum_dbz": 31.5,
+            "maximum_dbz": 30.0,
             "dbz_distribution": [
               {
                 "label": "No echo / <5 dBZ",
@@ -1508842,22 +1507677,22 @@
                 "label": "20\u2013<25 dBZ",
                 "minimum_dbz": 20.0,
                 "maximum_dbz_exclusive": 25.0,
-                "percent": 3.6,
-                "area_sq_mi": 0.16
+                "percent": 12.3,
+                "area_sq_mi": 0.547
               },
               {
                 "label": "25\u2013<30 dBZ",
                 "minimum_dbz": 25.0,
                 "maximum_dbz_exclusive": 30.0,
-                "percent": 71.8,
-                "area_sq_mi": 3.193
+                "percent": 87.6,
+                "area_sq_mi": 3.893
               },
               {
                 "label": "30\u2013<35 dBZ",
                 "minimum_dbz": 30.0,
                 "maximum_dbz_exclusive": 35.0,
-                "percent": 24.6,
-                "area_sq_mi": 1.093
+                "percent": 0.1,
+                "area_sq_mi": 0.006
               },
               {
                 "label": "35\u2013<40 dBZ",
@@ -1508948,8 +1507783,8 @@
               }
             ],
             "spatial_gate": false,
-            "frame_basin_rain_inches": 0.0061,
-            "frame_rain_volume_ft3": 63099,
+            "frame_basin_rain_inches": 0.0047,
+            "frame_rain_volume_ft3": 48489,
             "wet": true,
             "rain_detected": true,
             "unknown_watershed_percent": 0.0,
@@ -1508963,16 +1507798,428 @@
             ],
             "frame_utc": "2027-01-02T04:40:00Z"
           },
-          "grid_dbz_zlib": "eNptVG2ywyAIvFCmY1Q0niWT+1+jrwLL0tc/TKK4wf3Ifdf1KkcdLzla+Sv10qdytNNfY61ObS7WvHzts/scd6ufVUH7QNMuFyH67sTuctjWNpg22b6fmYD4GvlMrwpW7QTAlh4sNt6iO4gWPXP5k86zYZs2b7CN3kDc6RdR4uLMcB51o+b7G9jEvMH4TJO1TrAli0LEAGxqU2iTYKMAgsbbH+0qQFCzUCZEYbAC2rf+xYoJsK3RwE/9TzspfOWvdBJcYSFASL6SVdVYAwrP7L1O4hmY6x66CnBm5nHCbCda3HHkMy/hjw6e4b0vRErF2GpSiHq2d/gjwjhMOSZTyBqLEiCUhbiDT+bKDE8ziTJSnAp4LhQYSqmAW+F5TFdTM34T4gJRKmrWQ8CE0B9JjtMEaGRBp6H/IG4l71HGzYXled6UYgCG",
-          "rain_grid_zlib": "eNp1lOsNwzAIhBeqqthg48xSZf81qsYQ+UvJL+QH3AEHn8/23rbeXz+jepoxTS+nsXGafV8v+aY2Dbz7+mTjeP2QSplnMfjDJQyQGhh6VDpM4FJtQl0uDoU4DcHTvD1hXk6osg2PQijH0DU3Wx0Dd5oI03EaIFODvSM5Ab924k5VUVTGwcf5I3rBCl9IDcTZ/pYkVdqKZyNpor9dPSCS02fbWP6WGQa/5TaD1R3lC0+DCRVbgqEolTuIrqbGT1d6tWc+DE5p9oyNUK+Oy6QoWCtJA3QVg2Wpuak7ZOZARtlCimLJgLKJDYMVor3NFyeKE065C3YQxy1FvO2QKyssISnPugsa/4NV96STotR555bQ/52h2ealZoKmZWLRtHqarC4WyMPMoPGF8vafUqg9rm5n5dVo2c6kTgQCEYpnnoo4VAgNnlHq8twuy4aN6zU2Uj+OL30XXO0="
+          "grid_dbz_zlib": "eNptVNsRwyAMWyjXo4ADzJLL/msU4zf0hyNgy5Js8jwZPunKDZf+gSvfuPBung3cHYsEY1pJ9Jne65kHArEWkCC64MTkcCi7UZyEzFwEMyrFwZ5gjeIEbEhaKRyHYBWvFp9KJSw7yGx6a/V8USCZcgAa2fZdqLL4fJ1n8zMTMyYlzOqfLmyOdudjMh8dWELPjKN14Vx67EJ3Mm/1DBQRFNEvAlaDdFSoYF5h8qRKoLIxs+bq4KjMVTZHa4qaGb0P/QASjP1wMhNnM46cdWU7tNRw3vPkTq3MTEhtw1bjoHftqzVSmQXPIvO9ff5C2mcKE+8cGEQ+1o8gafsXGLMuLwCO7FvH155GD6+iVEVsTqaNd3NlbUjO117/vrgFljWoxC6oZ8uVABtmZjD59/0B8OQAeg==",
+          "rain_grid_zlib": "eNp9VFGOxSAIvNDLpgiinuWl97/GZi1sHDvtT4mNzsAw8P0eP8eh9vkL1mZwuU4Gp/lt8hzc4f6F1foM1c/PZKqAHUHb+qQCXHXCkahCHpgFFeZfGhA/MyUoMCX9DKI93gVTGWsZcbIVJtUAweKn3ROD9JpkQaCP4rvGTvdEQo0x1nt9XpGjB1EUorLWo8+uoN2soKo79g+ZgqJUKBBc8RYqc4Xv6q2gIV4Q5k8aQFHobaqGPKgaWiNRKsmeloRm/J+FrU9RjJIuFGgls8JqktSsh0lQOgNEKEUBWcHt6Rh0wDq6Ii0rglLYQMUBRz8lNGY5wUHGNpHqudPWG+gwJOi2OVzu410G8ZQa0YeuYiR02VYrQ7XVBbhAULvrtbiyXS64WQ3WlDELvG1YlZfNlUu8QMqb9wZpVGer3eU+BS1VOM9fDWhZ5A=="
         }
       }
     },
     "2027-01-02T04:45:00Z": {
       "frame_utc": "2027-01-02T04:45:00Z",
-      "source": "provisional",
-      "confirmed": false,
-      "processed_utc": "2027-01-02T05:09:57Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2027-01-02T05:28:27Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": 30.0,
+          "frame_basin_rain_inches": 0.0034,
+          "frame_rain_volume_ft3": 34839,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": true,
+          "rain_detected": true,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {
+        "yankee-doodle": {
+          "analysis": {
+            "maximum_dbz": 30.0,
+            "dbz_distribution": [
+              {
+                "label": "No echo / <5 dBZ",
+                "minimum_dbz": null,
+                "maximum_dbz_exclusive": 5.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "5\u2013<10 dBZ",
+                "minimum_dbz": 5.0,
+                "maximum_dbz_exclusive": 10.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "10\u2013<15 dBZ",
+                "minimum_dbz": 10.0,
+                "maximum_dbz_exclusive": 15.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "15\u2013<20 dBZ",
+                "minimum_dbz": 15.0,
+                "maximum_dbz_exclusive": 20.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "20\u2013<25 dBZ",
+                "minimum_dbz": 20.0,
+                "maximum_dbz_exclusive": 25.0,
+                "percent": 60.8,
+                "area_sq_mi": 2.702
+              },
+              {
+                "label": "25\u2013<30 dBZ",
+                "minimum_dbz": 25.0,
+                "maximum_dbz_exclusive": 30.0,
+                "percent": 38.0,
+                "area_sq_mi": 1.688
+              },
+              {
+                "label": "30\u2013<35 dBZ",
+                "minimum_dbz": 30.0,
+                "maximum_dbz_exclusive": 35.0,
+                "percent": 1.3,
+                "area_sq_mi": 0.056
+              },
+              {
+                "label": "35\u2013<40 dBZ",
+                "minimum_dbz": 35.0,
+                "maximum_dbz_exclusive": 40.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "40\u2013<45 dBZ",
+                "minimum_dbz": 40.0,
+                "maximum_dbz_exclusive": 45.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "45\u2013<50 dBZ",
+                "minimum_dbz": 45.0,
+                "maximum_dbz_exclusive": 50.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "50\u2013<55 dBZ",
+                "minimum_dbz": 50.0,
+                "maximum_dbz_exclusive": 55.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "55\u2013<60 dBZ",
+                "minimum_dbz": 55.0,
+                "maximum_dbz_exclusive": 60.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "60\u2013<65 dBZ",
+                "minimum_dbz": 60.0,
+                "maximum_dbz_exclusive": 65.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "65\u2013<70 dBZ",
+                "minimum_dbz": 65.0,
+                "maximum_dbz_exclusive": 70.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "70+ dBZ",
+                "minimum_dbz": 70.0,
+                "maximum_dbz_exclusive": null,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              }
+            ],
+            "coverage_percent": {
+              "50": 0.0,
+              "55": 0.0,
+              "60": 0.0
+            },
+            "spatial_rules": [
+              {
+                "dbz": 50.0,
+                "minimum_area_sq_mi": 2.223,
+                "minimum_coverage_percent": 50.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 55.0,
+                "minimum_area_sq_mi": 1.111,
+                "minimum_coverage_percent": 25.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 60.0,
+                "minimum_area_sq_mi": 0.445,
+                "minimum_coverage_percent": 10.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              }
+            ],
+            "spatial_gate": false,
+            "frame_basin_rain_inches": 0.0034,
+            "frame_rain_volume_ft3": 34839,
+            "wet": true,
+            "rain_detected": true,
+            "unknown_watershed_percent": 0.0,
+            "radar_data_quality": "valid",
+            "radar_data_sufficient": true,
+            "grid_bbox": [
+              -113.5075,
+              37.207499999999996,
+              -113.4325,
+              37.2925
+            ],
+            "frame_utc": "2027-01-02T04:45:00Z"
+          },
+          "grid_dbz_zlib": "eNptVG2uxCAIvFCzUSlqz9Ls/a/xRGRA9/0hVJhh+Ejft7RPuko9DV/lEa+JJ4aKeF0D4zON6DDLG4H0vd5Cmq4Py3sMMxkHzwJqSg9kwwgB5Q8L2UJvpoEMUlRegmTIs3qTrIfMhLhhOhg7lP0XeLTNhoe2jytitiFUK29YzRMyH/sM3WJmOofPtLxbPIJhaOAwM9rRTdEbsJ55RmalhMxrs5h5AQWfNwrcoQMrcAOxlDGGNF8JaEb6wcih4YDAzDrk173DAtqGaA1dG2M+F1CDFMvMamwpLs8NL6zeWYqZZe8rw/gWGGprnElYgPO4qEMFRynO2MM2GzLrPnbX41VaGIclU2gzLuh3SxxWkWK0AVbC0dKux2eWNfOgNTRhuXQerR8oobnDlLAKY/Sxyl/j+wfvG/8S",
+          "rain_grid_zlib": "eNqFlFuuwyAMRDdUVTEGHNZSdf/buFIwqg9xdH86gmLPjB/5fI73cVR7XXD/ndD7BU0CiMygPi/N4bzgrPHU+vd18RTnMb+OJ0OeySgH0nlAB9UE0Xkaw6k8qysnNFLh5P+dME5zrk3MqToiIYt21ktC6/8+6auADderbTWziuQstQegnb/irgKGMfAnKjFcDZfxUMaEFkHRfDU2qliW1J7T1STMH6pBkhNRqIfrBImXKomXCkENupSOFKO3KGBs0Y9nQloqrBKb5L2G7a1mGmmbPKz7ej0TyUhGgdlBIqeHYUokCxhRTl3D3bNASUrkFDLuA7EGqCa5tG6jUCPFZiYVLIl8MrqJX4csWx1UkTaoptp9uxTNWp44NlvZOT31ma9sS4oeGD/jdFGyDm3Dj51dxHYfwH1nuZjFks/BBgoVINw6q9/vH+47WTU="
+        }
+      }
+    },
+    "2027-01-02T04:50:00Z": {
+      "frame_utc": "2027-01-02T04:50:00Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2027-01-02T05:28:32Z",
       "summary": {
         "zerog": {
           "maximum_dbz": null,
@@ -1509207,8 +1508454,8 @@
         },
         "yankee-doodle": {
           "maximum_dbz": 31.5,
-          "frame_basin_rain_inches": 0.0061,
-          "frame_rain_volume_ft3": 63099,
+          "frame_basin_rain_inches": 0.0046,
+          "frame_rain_volume_ft3": 47214,
           "spatial_gate": false,
           "unknown_watershed_percent": 0.0,
           "wet": true,
@@ -1509254,22 +1508501,22 @@
                 "label": "20\u2013<25 dBZ",
                 "minimum_dbz": 20.0,
                 "maximum_dbz_exclusive": 25.0,
-                "percent": 3.6,
-                "area_sq_mi": 0.16
+                "percent": 20.0,
+                "area_sq_mi": 0.89
               },
               {
                 "label": "25\u2013<30 dBZ",
                 "minimum_dbz": 25.0,
                 "maximum_dbz_exclusive": 30.0,
-                "percent": 71.8,
-                "area_sq_mi": 3.193
+                "percent": 77.2,
+                "area_sq_mi": 3.431
               },
               {
                 "label": "30\u2013<35 dBZ",
                 "minimum_dbz": 30.0,
                 "maximum_dbz_exclusive": 35.0,
-                "percent": 24.6,
-                "area_sq_mi": 1.093
+                "percent": 2.8,
+                "area_sq_mi": 0.125
               },
               {
                 "label": "35\u2013<40 dBZ",
@@ -1509360,8 +1508607,8 @@
               }
             ],
             "spatial_gate": false,
-            "frame_basin_rain_inches": 0.0061,
-            "frame_rain_volume_ft3": 63099,
+            "frame_basin_rain_inches": 0.0046,
+            "frame_rain_volume_ft3": 47214,
             "wet": true,
             "rain_detected": true,
             "unknown_watershed_percent": 0.0,
@@ -1509373,32 +1508620,1268 @@
               -113.4325,
               37.2925
             ],
-            "frame_utc": "2027-01-02T04:45:00Z"
+            "frame_utc": "2027-01-02T04:50:00Z"
           },
-          "grid_dbz_zlib": "eNptVFmygzAMuxDTMVnJWRjuf43XxrYst+/HA4kjHC3cd1kvOcp49aPKu5RLn+Sop7/GWpnaLNa8fO2z+xx3LZ/VjvaBpl0uQvTdid3lsLVuMG2yfT8zAfE18pleFazYCYAtPSg23qI7dC165vInnWfDVm3eYBu9grjTL6LExZnhPOpGyfc3sIl5g/GZJquNYCWLQsQAbGpTaJNgowCCxtsfbSpAULNQJkRhMAHtW3+xYgJsa1TwU35pJ4Wv/JVGgissBAjJV7KqGmtA4Zm910g8A3PdQ9cOnJl5nDDbiRZ3HPnMS/ijgWd47wuRUjG2mhSilu0d/ogwDlOOyexkjUUJ6JSFuINP5soMTzOJMlKcBDwLBYZS2sFt53lMV1MzfhPdBaJUlKxHBxOd/kjvV9HJKlnQaWj/ELeS9yjj5kJ5nj+TYwCD",
-          "rain_grid_zlib": "eNp1lOsNwzAIhBeqqmBj48xSZf81qsYQ+UvJL+QH3AEHn8/23rbeXz+jepoxTZfT2DjNvq+XfFObBt59fbJxvH5IIvNcDf5wCQOkBoYelQ4TWIpNqMvFoRCnIXiatyfMywkl2/AohHIMXXOz1TFwp4kwHacBMiXYO5IT8Gsn7lQVRWUcfJw/ohes8IXUQJztb0lS0lY8G0kT/e3qAZGcPtvG8rfMMPgttxms7ChfeBpMqNgSDEWp3KHqakr8dKUXe+bD4JRmz9hU6tVxmRQFa5I0QFcxWJaam7JDZg5klC2kWC0ZUDaxYbBCtLf54kRxwin3ih3EcUsRbzvkygpLqMqz7oLG/2CVPelkVeq8c0vo/87QbPNSM0HTMrFoWj1NVhcL5GFm0PhCefvPKtQeV7ez8mq0bGdSJxUCqRTPPElIIoQGzyi1PLfLsmHjeo2N1I/jC35hXPA="
+          "grid_dbz_zlib": "eNpdVFsSxCAIu9BOx6r4OEun97/GVtFA/GF0hQBJus8T4xV+MV3yi3mcZojjmvRhh8J5ZZwKHvol7+/RQhk/WFhgs/ALFSlthMo4baUMsNn2RrWFokk7PeIq7mFhp6BgWduKn0d0YfGhIM+uM8xW3U2WQFfFtQExYX/Dydy0Oc6SMhWwIZ0KagScVZ0n8GRRNwxeTZtReDnhDY3Rbw0F29VzlBtXYbDKunZWc4EZjjDjB46sbfyubYdPzaACiHdphSMFrBScGMKpCQECE+Im5+rdygezhq1Z8NQdGDHV0Ko7NVeXbVpBH0uXZWrPuLUyFzYItQTo7rvYQjYOg5p0syGqAzPOGtsgO5cS4sFU5uHzBttfZD1tSW4/pOiOYG0/wAr/BVWHQ1K00x+05ofyvn9OiQBV",
+          "rain_grid_zlib": "eNp1VVGuwzAIu9D0VB4EmrNUvf81Ji2g4cz9qRWaYgNOel3H33H8y+sDsWAC6IJBwMhnZu3Veobcr6vlUiNQPCuZLkVD+pbhPdgZvLYX0dInEwQClM7oCVJEBjX6CtlPS6pUmnu3KqwXg5D8GiRoUFVsVRXMri6DKTLTZRBlGIqClW+TKirwh/0uWMoBI3TnJSkQTAI4DOyXBmkbjnR4USHH2iRnD6oRqsGsmOUYZwKKTbE8U+QqWBsdIM6iCnJILYjDSjHop8nRfV9LsAK2BpCkGbQgsNFv/bNn/7gwiwncOf1VgJbv2WWGga6dxu4hkIQnrw6goSXcSTOyTvxywJzmJM7GC6nmW3NCBYqX8zMvnYwK60IxOVwLgx5JMifqj4CelqYkMvbDwN9AEHu4EK9vcyq19/0GEOpaTg=="
+        }
+      }
+    },
+    "2027-01-02T04:55:00Z": {
+      "frame_utc": "2027-01-02T04:55:00Z",
+      "source": "historical",
+      "confirmed": true,
+      "processed_utc": "2027-01-02T05:28:34Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": 31.5,
+          "frame_basin_rain_inches": 0.0046,
+          "frame_rain_volume_ft3": 47214,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": true,
+          "rain_detected": true,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {
+        "yankee-doodle": {
+          "analysis": {
+            "maximum_dbz": 31.5,
+            "dbz_distribution": [
+              {
+                "label": "No echo / <5 dBZ",
+                "minimum_dbz": null,
+                "maximum_dbz_exclusive": 5.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "5\u2013<10 dBZ",
+                "minimum_dbz": 5.0,
+                "maximum_dbz_exclusive": 10.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "10\u2013<15 dBZ",
+                "minimum_dbz": 10.0,
+                "maximum_dbz_exclusive": 15.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "15\u2013<20 dBZ",
+                "minimum_dbz": 15.0,
+                "maximum_dbz_exclusive": 20.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "20\u2013<25 dBZ",
+                "minimum_dbz": 20.0,
+                "maximum_dbz_exclusive": 25.0,
+                "percent": 20.0,
+                "area_sq_mi": 0.89
+              },
+              {
+                "label": "25\u2013<30 dBZ",
+                "minimum_dbz": 25.0,
+                "maximum_dbz_exclusive": 30.0,
+                "percent": 77.2,
+                "area_sq_mi": 3.431
+              },
+              {
+                "label": "30\u2013<35 dBZ",
+                "minimum_dbz": 30.0,
+                "maximum_dbz_exclusive": 35.0,
+                "percent": 2.8,
+                "area_sq_mi": 0.125
+              },
+              {
+                "label": "35\u2013<40 dBZ",
+                "minimum_dbz": 35.0,
+                "maximum_dbz_exclusive": 40.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "40\u2013<45 dBZ",
+                "minimum_dbz": 40.0,
+                "maximum_dbz_exclusive": 45.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "45\u2013<50 dBZ",
+                "minimum_dbz": 45.0,
+                "maximum_dbz_exclusive": 50.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "50\u2013<55 dBZ",
+                "minimum_dbz": 50.0,
+                "maximum_dbz_exclusive": 55.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "55\u2013<60 dBZ",
+                "minimum_dbz": 55.0,
+                "maximum_dbz_exclusive": 60.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "60\u2013<65 dBZ",
+                "minimum_dbz": 60.0,
+                "maximum_dbz_exclusive": 65.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "65\u2013<70 dBZ",
+                "minimum_dbz": 65.0,
+                "maximum_dbz_exclusive": 70.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "70+ dBZ",
+                "minimum_dbz": 70.0,
+                "maximum_dbz_exclusive": null,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              }
+            ],
+            "coverage_percent": {
+              "50": 0.0,
+              "55": 0.0,
+              "60": 0.0
+            },
+            "spatial_rules": [
+              {
+                "dbz": 50.0,
+                "minimum_area_sq_mi": 2.223,
+                "minimum_coverage_percent": 50.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 55.0,
+                "minimum_area_sq_mi": 1.111,
+                "minimum_coverage_percent": 25.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 60.0,
+                "minimum_area_sq_mi": 0.445,
+                "minimum_coverage_percent": 10.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              }
+            ],
+            "spatial_gate": false,
+            "frame_basin_rain_inches": 0.0046,
+            "frame_rain_volume_ft3": 47214,
+            "wet": true,
+            "rain_detected": true,
+            "unknown_watershed_percent": 0.0,
+            "radar_data_quality": "valid",
+            "radar_data_sufficient": true,
+            "grid_bbox": [
+              -113.5075,
+              37.207499999999996,
+              -113.4325,
+              37.2925
+            ],
+            "frame_utc": "2027-01-02T04:55:00Z"
+          },
+          "grid_dbz_zlib": "eNpdVFsSxCAIu9BOx6r4OEun97/GVtFA/GF0hQBJus8T4xV+MV3yi3mcZojjmvRhh8J5ZZwKHvol7+/RQhk/WFhgs/ALFSlthMo4baUMsNn2RrWFokk7PeIq7mFhp6BgWduKn0d0YfGhIM+uM8xW3U2WQFfFtQExYX/Dydy0Oc6SMhWwIZ0KagScVZ0n8GRRNwxeTZtReDnhDY3Rbw0F29VzlBtXYbDKunZWc4EZjjDjB46sbfyubYdPzaACiHdphSMFrBScGMKpCQECE+Im5+rdygezhq1Z8NQdGDHV0Ko7NVeXbVpBH0uXZWrPuLUyFzYItQTo7rvYQjYOg5p0syGqAzPOGtsgO5cS4sFU5uHzBttfZD1tSW4/pOiOYG0/wAr/BVWHQ1K00x+05ofyvn9OiQBV",
+          "rain_grid_zlib": "eNp1VVGuwzAIu9D0VB4EmrNUvf81Ji2g4cz9qRWaYgNOel3H33H8y+sDsWAC6IJBwMhnZu3Veobcr6vlUiNQPCuZLkVD+pbhPdgZvLYX0dInEwQClM7oCVJEBjX6CtlPS6pUmnu3KqwXg5D8GiRoUFVsVRXMri6DKTLTZRBlGIqClW+TKirwh/0uWMoBI3TnJSkQTAI4DOyXBmkbjnR4USHH2iRnD6oRqsGsmOUYZwKKTbE8U+QqWBsdIM6iCnJILYjDSjHop8nRfV9LsAK2BpCkGbQgsNFv/bNn/7gwiwncOf1VgJbv2WWGga6dxu4hkIQnrw6goSXcSTOyTvxywJzmJM7GC6nmW3NCBYqX8zMvnYwK60IxOVwLgx5JMifqj4CelqYkMvbDwN9AEHu4EK9vcyq19/0GEOpaTg=="
+        }
+      }
+    },
+    "2027-01-02T05:00:00Z": {
+      "frame_utc": "2027-01-02T05:00:00Z",
+      "source": "provisional",
+      "confirmed": false,
+      "processed_utc": "2027-01-02T05:28:41Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": 31.5,
+          "frame_basin_rain_inches": 0.005,
+          "frame_rain_volume_ft3": 52002,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": true,
+          "rain_detected": true,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {
+        "yankee-doodle": {
+          "analysis": {
+            "maximum_dbz": 31.5,
+            "dbz_distribution": [
+              {
+                "label": "No echo / <5 dBZ",
+                "minimum_dbz": null,
+                "maximum_dbz_exclusive": 5.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "5\u2013<10 dBZ",
+                "minimum_dbz": 5.0,
+                "maximum_dbz_exclusive": 10.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "10\u2013<15 dBZ",
+                "minimum_dbz": 10.0,
+                "maximum_dbz_exclusive": 15.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "15\u2013<20 dBZ",
+                "minimum_dbz": 15.0,
+                "maximum_dbz_exclusive": 20.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "20\u2013<25 dBZ",
+                "minimum_dbz": 20.0,
+                "maximum_dbz_exclusive": 25.0,
+                "percent": 5.3,
+                "area_sq_mi": 0.236
+              },
+              {
+                "label": "25\u2013<30 dBZ",
+                "minimum_dbz": 25.0,
+                "maximum_dbz_exclusive": 30.0,
+                "percent": 87.6,
+                "area_sq_mi": 3.895
+              },
+              {
+                "label": "30\u2013<35 dBZ",
+                "minimum_dbz": 30.0,
+                "maximum_dbz_exclusive": 35.0,
+                "percent": 7.1,
+                "area_sq_mi": 0.315
+              },
+              {
+                "label": "35\u2013<40 dBZ",
+                "minimum_dbz": 35.0,
+                "maximum_dbz_exclusive": 40.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "40\u2013<45 dBZ",
+                "minimum_dbz": 40.0,
+                "maximum_dbz_exclusive": 45.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "45\u2013<50 dBZ",
+                "minimum_dbz": 45.0,
+                "maximum_dbz_exclusive": 50.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "50\u2013<55 dBZ",
+                "minimum_dbz": 50.0,
+                "maximum_dbz_exclusive": 55.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "55\u2013<60 dBZ",
+                "minimum_dbz": 55.0,
+                "maximum_dbz_exclusive": 60.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "60\u2013<65 dBZ",
+                "minimum_dbz": 60.0,
+                "maximum_dbz_exclusive": 65.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "65\u2013<70 dBZ",
+                "minimum_dbz": 65.0,
+                "maximum_dbz_exclusive": 70.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "70+ dBZ",
+                "minimum_dbz": 70.0,
+                "maximum_dbz_exclusive": null,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              }
+            ],
+            "coverage_percent": {
+              "50": 0.0,
+              "55": 0.0,
+              "60": 0.0
+            },
+            "spatial_rules": [
+              {
+                "dbz": 50.0,
+                "minimum_area_sq_mi": 2.223,
+                "minimum_coverage_percent": 50.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 55.0,
+                "minimum_area_sq_mi": 1.111,
+                "minimum_coverage_percent": 25.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 60.0,
+                "minimum_area_sq_mi": 0.445,
+                "minimum_coverage_percent": 10.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              }
+            ],
+            "spatial_gate": false,
+            "frame_basin_rain_inches": 0.005,
+            "frame_rain_volume_ft3": 52002,
+            "wet": true,
+            "rain_detected": true,
+            "unknown_watershed_percent": 0.0,
+            "radar_data_quality": "valid",
+            "radar_data_sufficient": true,
+            "grid_bbox": [
+              -113.5075,
+              37.207499999999996,
+              -113.4325,
+              37.2925
+            ],
+            "frame_utc": "2027-01-02T05:00:00Z"
+          },
+          "grid_dbz_zlib": "eNplVFsShDAIu5Czg1b6OIvj/a+xViBA/WHQSkhS8LqO80fbE3g7+gx1hvexzVAQWj7VjDSMH9/bVY6Zlxm6IMqR1px4VFir7ta+7NrqAZOP3qMD2QLbQJ5ntqOLcqBJlCbYePJCKNQjh9DwfPKCWagI+u4FY6A3w5HCAT5DTt9q0uoGHFM9PdvRYgg9gg2EYI9sMkQLwx2V2dFnhHs1i9kgwjvPqhjHwTPD4QDhVBanSIN7eyr5KdO9H9mVhU/LTrmFzT1LpNPkfhRSnOb2uXrI7Oa9Ox5mwYetQ2ZFhfkoo8FxNFouxA2nTUqesXtmOMnxjst3C2sYRdNfIb0EZk6KMe0jy2Rw5OCozVkRZnVdxgfsyFvxGfn062g6bBPMFTqsb3bNajgza6EfCdgy2WnRe7Q4e7Yuzn3/AcUuAIA=",
+          "rain_grid_zlib": "eNptlFuuwzAIRDdUXcUxNslaqux/G1VvIOK48xMUPxhmGPN+b3/btp+vb+jtP8w7mNXFcYfdaxjqZPxFzgjertcXqm3HvTwq1JhxqOZ5bgJ41L2Jgs8zirqh8krs7l1cIbB5xe83jwYegR/3LJBmpDlqtjxjNTdVOUI4ryEvcC+hoqpMjiuRLqrJbk60qiaNte7UNJBCTkPSCLnnNQyqaNDkAFSnfLAYyw+iEz2hCFOdtOqaBHIiGFKDS1fBypfd3Rfr0QkutNcUmugLOmfOJi2kTT1gpdmY4nEPbVyKN2AEtp5+5qvKrOU7l/6lxV1YfKhkNOUyhgSX1GBRbzEuIKKTJnxQf3rllQNskBCZdLxZb0K5zvcM4/Al7dkkOgAy5eilrnIU9CYGek6whKJqi/X8txUmhis5cZw8I89ccJLTlVNiKVDQfUbNdX0Axe1agw=="
+        }
+      }
+    },
+    "2027-01-02T05:05:00Z": {
+      "frame_utc": "2027-01-02T05:05:00Z",
+      "source": "provisional",
+      "confirmed": false,
+      "processed_utc": "2027-01-02T05:28:41Z",
+      "summary": {
+        "zerog": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "black-hole-white-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "leprechaun": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "woody": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hog-canyons": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "no-kidding": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "angel-cove": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "constrychnine": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "alcatraz": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "poe": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "entrajo": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "pool-arch": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "the-squeeze": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "cable-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "eardley": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "north-fork-iron-wash": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "upper-greasewood": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "wonderland-canyon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "hogwarts": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "neon": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "quandary": {
+          "maximum_dbz": null,
+          "frame_basin_rain_inches": 0.0,
+          "frame_rain_volume_ft3": 0,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": false,
+          "rain_detected": false,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        },
+        "yankee-doodle": {
+          "maximum_dbz": 30.0,
+          "frame_basin_rain_inches": 0.0043,
+          "frame_rain_volume_ft3": 44464,
+          "spatial_gate": false,
+          "unknown_watershed_percent": 0.0,
+          "wet": true,
+          "rain_detected": true,
+          "radar_data_quality": "valid",
+          "radar_data_sufficient": true
+        }
+      },
+      "wet_canyons": {
+        "yankee-doodle": {
+          "analysis": {
+            "maximum_dbz": 30.0,
+            "dbz_distribution": [
+              {
+                "label": "No echo / <5 dBZ",
+                "minimum_dbz": null,
+                "maximum_dbz_exclusive": 5.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "5\u2013<10 dBZ",
+                "minimum_dbz": 5.0,
+                "maximum_dbz_exclusive": 10.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "10\u2013<15 dBZ",
+                "minimum_dbz": 10.0,
+                "maximum_dbz_exclusive": 15.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "15\u2013<20 dBZ",
+                "minimum_dbz": 15.0,
+                "maximum_dbz_exclusive": 20.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "20\u2013<25 dBZ",
+                "minimum_dbz": 20.0,
+                "maximum_dbz_exclusive": 25.0,
+                "percent": 15.3,
+                "area_sq_mi": 0.68
+              },
+              {
+                "label": "25\u2013<30 dBZ",
+                "minimum_dbz": 25.0,
+                "maximum_dbz_exclusive": 30.0,
+                "percent": 84.7,
+                "area_sq_mi": 3.764
+              },
+              {
+                "label": "30\u2013<35 dBZ",
+                "minimum_dbz": 30.0,
+                "maximum_dbz_exclusive": 35.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.001
+              },
+              {
+                "label": "35\u2013<40 dBZ",
+                "minimum_dbz": 35.0,
+                "maximum_dbz_exclusive": 40.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "40\u2013<45 dBZ",
+                "minimum_dbz": 40.0,
+                "maximum_dbz_exclusive": 45.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "45\u2013<50 dBZ",
+                "minimum_dbz": 45.0,
+                "maximum_dbz_exclusive": 50.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "50\u2013<55 dBZ",
+                "minimum_dbz": 50.0,
+                "maximum_dbz_exclusive": 55.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "55\u2013<60 dBZ",
+                "minimum_dbz": 55.0,
+                "maximum_dbz_exclusive": 60.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "60\u2013<65 dBZ",
+                "minimum_dbz": 60.0,
+                "maximum_dbz_exclusive": 65.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "65\u2013<70 dBZ",
+                "minimum_dbz": 65.0,
+                "maximum_dbz_exclusive": 70.0,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              },
+              {
+                "label": "70+ dBZ",
+                "minimum_dbz": 70.0,
+                "maximum_dbz_exclusive": null,
+                "percent": 0.0,
+                "area_sq_mi": 0.0
+              }
+            ],
+            "coverage_percent": {
+              "50": 0.0,
+              "55": 0.0,
+              "60": 0.0
+            },
+            "spatial_rules": [
+              {
+                "dbz": 50.0,
+                "minimum_area_sq_mi": 2.223,
+                "minimum_coverage_percent": 50.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 55.0,
+                "minimum_area_sq_mi": 1.111,
+                "minimum_coverage_percent": 25.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              },
+              {
+                "dbz": 60.0,
+                "minimum_area_sq_mi": 0.445,
+                "minimum_coverage_percent": 10.0,
+                "coverage_percent": 0.0,
+                "covered_area_sq_mi": 0.0,
+                "qualified": false
+              }
+            ],
+            "spatial_gate": false,
+            "frame_basin_rain_inches": 0.0043,
+            "frame_rain_volume_ft3": 44464,
+            "wet": true,
+            "rain_detected": true,
+            "unknown_watershed_percent": 0.0,
+            "radar_data_quality": "valid",
+            "radar_data_sufficient": true,
+            "grid_bbox": [
+              -113.5075,
+              37.207499999999996,
+              -113.4325,
+              37.2925
+            ],
+            "frame_utc": "2027-01-02T05:05:00Z"
+          },
+          "grid_dbz_zlib": "eNptVFGuBCEIu9Bm41NRPMtk7n+NN4qWMtkfooiFUvS6snzlk/s0+k22KmluK3zTPL59mttcrdNM23R/rifycQjC120h7GSn5qvAaTBlI06wGqp4Iy6wgpXj5Lkd0zS7IROs4/Y2wvUoYTu5leBkOQwm2K+0YhmFfc7AgwVZNlgDOeelKH8gd0WCHpu5RBmLZtntOkEtitao2dQfr8dltp6dcCVy56ITKTHkj2jKoVlYFm/XqysC1oew4HQ42MpoU8o0XY/ENAWDVaBH2cWbAMLT5TVqnNwE/j4ulaWfNFOcAKUZDsr1H7oKt/VU9q6nY1vgE5iGoa2sFl7AAKLSBCTmKvFpSJRHbDS8K4q0SkWd7cDv0uiGvzP+NdiYHi3q0aPxN97o1/DJLggasSgNvx2ZMIX3/Q/phgAI",
+          "rain_grid_zlib": "eNp9lFFuxDAIRC+0qoIhODnLKve/RrVrqPxs1C/kGGeYYeD9Pn6OQ/vrE04ZwefTZd+gvBuhX3MmEptO39r9vL5APi7V8Hz8LIsYJ+tzZty1e4Ywm0MbKRZIkcOyS8BAajgRoo2T+8TJJZCsF8oEUbJgilKvCOdczJ8WAfVfjQo1ljuIwefK5wmFDlGpc5ahQ+BoUHamVyJIvBtA4loIZruv2G1DJ8iA1gw+JwRJCoaqCz2WRoyPchfeTOXkuGAWylspP1N26KhQrkvphst25RaH7MopTN+QHh7UHCWrppX0XIrZFXBZzM+eJdRVudfh3sUo1eaiC3UJZFXyyJ/DA1lG37uWignguR86dghmiDuj3E70ynJKQ1B+l31GaGcXjLDsBuKq2tZ4L0LYpFL3lCJgqaZHsYTYBS/WjkshYIm2zNzz/ALkNVi5"
         }
       }
     }
   },
   "health": {
     "ok": true,
-    "message": "All expected five-minute radar frames are archive-confirmed through 2027-01-02T04:25:00Z. 1 archive frame is missing. 3 newer live frames are awaiting archive confirmation.; 1 frame retrieval failure queued for retry",
-    "latest_iem_frame_utc": "2027-01-02T04:45:00Z",
+    "message": "All expected five-minute radar frames are archive-confirmed through 2027-01-02T04:55:00Z. 0 archive frames are missing. 2 newer live frames are awaiting archive confirmation.; 1 frame retrieval failure queued for retry",
+    "latest_iem_frame_utc": "2027-01-02T05:05:00Z",
     "archive_confirmation_delay_minutes": 10,
-    "missing_archive_frame_count": 1,
+    "missing_archive_frame_count": 0,
     "stale_missing_archive_frame_count": 0,
-    "provisional_frame_count": 3,
-    "earliest_missing_archive_frame_utc": "2027-01-02T04:30:00Z",
-    "manual_replay_from_utc": "2027-01-02T04:30:00Z",
+    "provisional_frame_count": 2,
+    "earliest_missing_archive_frame_utc": null,
+    "manual_replay_from_utc": null,
     "frame_ledger_count": 865,
     "frames_attempted": 49,
     "frames_processed": 48,
     "frames_replaced": 48,
     "current_run_failures": [
       {
-        "frame_utc": "2027-01-02T04:30:00Z",
-        "error": "Unable to retrieve radar frame 2027-01-02T04:30:00Z: cannot identify image file <_io.BytesIO object at 0x7f260d521c10>"
+        "frame_utc": "2027-01-02T02:30:00Z",
+        "error": "Unable to retrieve radar frame 2027-01-02T02:30:00Z: cannot identify image file <_io.BytesIO object at 0x7feef86df830>"
       }
     ]
   },
@@ -1701814,17 +1702297,15 @@
       "source_commit": "cd0cb928e2fb38ed47017c694fb748f6cdfc2951"
     }
   },
-  "last_checked_utc": "2027-01-02T05:09:57Z",
+  "last_checked_utc": "2027-01-02T05:28:42Z",
   "last_run_trigger": "workflow_dispatch",
   "last_scheduled_run_utc": "2026-12-31T07:33:56Z",
-  "latest_archive_confirmed_frame_utc": "2027-01-02T04:25:00Z",
-  "latest_frame_utc": "2027-01-02T04:45:00Z",
-  "latest_provisional_frame_utc": "2027-01-02T04:45:00Z",
-  "ledger_started_utc": "2026-12-30T04:45:00Z",
-  "manual_replay_from_utc": "2027-01-02T04:30:00Z",
-  "missing_archive_frames_utc": [
-    "2027-01-02T04:30:00Z"
-  ],
+  "latest_archive_confirmed_frame_utc": "2027-01-02T04:55:00Z",
+  "latest_frame_utc": "2027-01-02T05:05:00Z",
+  "latest_provisional_frame_utc": "2027-01-02T05:05:00Z",
+  "ledger_started_utc": "2026-12-30T05:05:00Z",
+  "manual_replay_from_utc": null,
+  "missing_archive_frames_utc": [],
   "monitoring_started_utc": "2026-07-22T22:15:00Z",
   "schema_version": 5,
   "stale_missing_archive_frames_utc": [],
